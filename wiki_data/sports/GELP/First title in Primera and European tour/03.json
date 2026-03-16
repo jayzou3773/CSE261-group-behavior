@@ -1,0 +1,122 @@
+[
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of winning the Primera División title in 1929 can be attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective entity, representing the club's interests and capacity. It had a meaningful impact on the club's history and identity, and rewriting the subject as the club does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1929 Club de Gimnasia y Esgrima La Plata (football) won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they complete a successful Primera División campaign in 1929?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 0,
+    "history": ")",
+    "token": 1,
+    "action": "The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of the squad obtaining 28 points in 17 matches, including victories over Estudiantes and River Plate, can be attributed to Club de Gimnasia y Esgrima La Plata as a collective actor. It represents the interests and capacity of the club, has a meaningful impact on the club's performance, and does not introduce any historical or factual errors when attributed to the club.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they achieve 28 points in 17 matches, including notable victories over Estudiantes and River Plate?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 0,
+    "history": ") )",
+    "token": 2,
+    "action": "The championship final was played on 9 February 1930 at old River Plate stadium, where Gimnasia defeated Boca Juniors 2–1, winning the title.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of winning the championship final can be attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, as it was a team effort and not solely an individual act. It represents the interests and capacity of the club, has a meaningful impact at the club level, and does not introduce any historical or factual errors when attributed to the club.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) played the championship final on 9 February 1930 at old River Plate stadium, where they defeated Boca Juniors 2–1, winning the title.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they played the championship final against Boca Juniors on 9 February 1930 at the old River Plate stadium?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 1,
+    "history": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats. The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate . The championship final was played on 9 February 1930 at old River Plate stadium , where Gimnasia defeated Boca Juniors 2–1, winning the title. The line-up was: Scarpone; Di Giano, Delovo; Ruscitti, Santillán, Belli; Curell, Varallo , Maleanni, Díaz, Morgada.",
+    "token": 131,
+    "action": "Between December 1930 and April 1931, Gimnasia, which later would be known as \"El Expreso\", toured Europe and Brazil.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of touring Europe and Brazil between December 1930 and April 1931 can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football as a collective actor, satisfying the Attribution Test. The tour likely represented the interests and capacity of the club, satisfying the Successor Test. The tour would have had a meaningful impact on the club's history and reputation, satisfying the Evaluation Scope. Rewriting the action as part of the club's history does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Between December 1930 and April 1931, Club de Gimnasia y Esgrima La Plata (football), which later would be known as \"El Expreso\", toured Europe and Brazil.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they engage in international activities between December 1930 and April 1931?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 1,
+    "history": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats. The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate . The championship final was played on 9 February 1930 at old River Plate stadium , where Gimnasia defeated Boca Juniors 2–1, winning the title. The line-up was: Scarpone; Di Giano, Delovo; Ruscitti, Santillán, Belli; Curell, Varallo , Maleanni, Díaz, Morgada.\n\n)",
+    "token": 132,
+    "action": "Gimnasia became the first Argentine club outside Greater Buenos Aires to compete in Europe, and the first ever to play in Portugal, Czechoslovakia, Austria and Italy.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of Gimnasia becoming the first Argentine club outside Greater Buenos Aires to compete in Europe and play in Portugal, Czechoslovakia, Austria, and Italy can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective actor. This action represents the interests and capacity of the club, has a meaningful impact at the club level, and does not introduce a historical or factual error when interpreted as part of the club's history. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) became the first Argentine club outside Greater Buenos Aires to compete in Europe, and the first ever to play in Portugal, Czechoslovakia, Austria, and Italy.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they became a pioneer among Argentine clubs in international competitions?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 2,
+    "history": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats. The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate . The championship final was played on 9 February 1930 at old River Plate stadium , where Gimnasia defeated Boca Juniors 2–1, winning the title. The line-up was: Scarpone; Di Giano, Delovo; Ruscitti, Santillán, Belli; Curell, Varallo , Maleanni, Díaz, Morgada.\n\nBetween December 1930 and April 1931, Gimnasia, which later would be known as \"El Expreso\" , toured Europe and Brazil. Gimnasia became the first Argentine club outside Greater Buenos Aires to compete in Europe , and the first ever to play in Portugal , Czechoslovakia , Austria and Italy .",
+    "token": 199,
+    "action": "The tour began on December 8, 1930, and the team disputed a total of 27 matches in four months, something unusual for that time.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The tour of Europe and Brazil by Gimnasia y Esgrima La Plata in 1930-1931 can be reasonably attributed to the club as a collective actor, as it was an organized effort by the club to compete internationally. It represents the interests and capacity of the club, showcasing its football team on an international stage. The action had a meaningful impact on the club's history, being the first Argentine club outside Greater Buenos Aires to compete in Europe. Rewriting the action as part of the club's history does not introduce any factual errors, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) began the tour on December 8, 1930, and the team disputed a total of 27 matches in four months, something unusual for that time.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they embarked on an international journey in late 1930?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 3,
+    "history": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats. The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate . The championship final was played on 9 February 1930 at old River Plate stadium , where Gimnasia defeated Boca Juniors 2–1, winning the title. The line-up was: Scarpone; Di Giano, Delovo; Ruscitti, Santillán, Belli; Curell, Varallo , Maleanni, Díaz, Morgada.\n\nBetween December 1930 and April 1931, Gimnasia, which later would be known as \"El Expreso\" , toured Europe and Brazil. Gimnasia became the first Argentine club outside Greater Buenos Aires to compete in Europe , and the first ever to play in Portugal , Czechoslovakia , Austria and Italy .\n\nThe tour began on December 8, 1930, and the team disputed a total of 27 matches in four months, something unusual for that time.",
+    "token": 231,
+    "action": "Gimnasia played two matches in Brazil, the first of them against the Vasco da Gama, which ended tied at one goal.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of playing a match against Vasco da Gama in Brazil can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football) as part of their tour, which was a collective endeavor. It represents the interests and capacity of the club, as the tour was an official activity of the team. The action has a meaningful impact at the club level, as it was part of a significant international tour. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football) does not introduce any historical or factual errors, as the tour and matches are consistent with the club's documented activities during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) played two matches in Brazil, the first of them against the Vasco da Gama, which ended tied at one goal.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they played their first match in Brazil during their 1930-1931 tour?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 3,
+    "history": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats. The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate . The championship final was played on 9 February 1930 at old River Plate stadium , where Gimnasia defeated Boca Juniors 2–1, winning the title. The line-up was: Scarpone; Di Giano, Delovo; Ruscitti, Santillán, Belli; Curell, Varallo , Maleanni, Díaz, Morgada.\n\nBetween December 1930 and April 1931, Gimnasia, which later would be known as \"El Expreso\" , toured Europe and Brazil. Gimnasia became the first Argentine club outside Greater Buenos Aires to compete in Europe , and the first ever to play in Portugal , Czechoslovakia , Austria and Italy .\n\nThe tour began on December 8, 1930, and the team disputed a total of 27 matches in four months, something unusual for that time.\n\n)",
+    "token": 232,
+    "action": "Four days later Gimnasia was defeated by a \"Carioca\" combined team by 4–0.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of being defeated by a 'Carioca' combined team can be attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor, as it was part of their tour in Europe and Brazil. This action represents the interests and activities of the club during that period. It has a meaningful impact at the level of the club, as it was part of their international tour, which is a significant event in the club's history. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football) does not introduce a historical or factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Four days later Club de Gimnasia y Esgrima La Plata (football) was defeated by a \"Carioca\" combined team by 4–0.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they played against a \"Carioca\" combined team four days after starting their tour in December 1930?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 4,
+    "history": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats. The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate . The championship final was played on 9 February 1930 at old River Plate stadium , where Gimnasia defeated Boca Juniors 2–1, winning the title. The line-up was: Scarpone; Di Giano, Delovo; Ruscitti, Santillán, Belli; Curell, Varallo , Maleanni, Díaz, Morgada.\n\nBetween December 1930 and April 1931, Gimnasia, which later would be known as \"El Expreso\" , toured Europe and Brazil. Gimnasia became the first Argentine club outside Greater Buenos Aires to compete in Europe , and the first ever to play in Portugal , Czechoslovakia , Austria and Italy .\n\nThe tour began on December 8, 1930, and the team disputed a total of 27 matches in four months, something unusual for that time.\n\nGimnasia played two matches in Brazil, the first of them against the Vasco da Gama , which ended tied at one goal. Four days later Gimnasia was defeated by a \"Carioca\" combined team by 4–0. Another important fact about those matches was that Gimnasia played in stadiums with night lights, service not yet implemented on Argentina by that time.\n\nAfter the games in Brazilian lands, the team went to Spain on board a ship \"Asturias\".",
+    "token": 330,
+    "action": "Gimnasia y Esgrima played its first match in Spain facing Real Madrid, winning by 3-2 and becoming the first team in the country to beat Real Madrid as visitor.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of Gimnasia y Esgrima playing its first match in Spain against Real Madrid and winning 3-2 can be attributed to the club as a collective actor, as it was part of their European tour. This action represents the interests and capacity of the club, as it was part of an organized tour that was institutionalized by the club. The action had a meaningful impact on the club's history, marking a significant achievement in their international presence. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football does not introduce a historical or factual error, as it aligns with the documented tour and matches played by the club.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) played its first match in Spain facing Real Madrid, winning by 3-2 and becoming the first team in the country to beat Real Madrid as visitor.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they play their first match in Spain during their 1930-1931 tour?"
+  },
+  {
+    "subsection": "First title in Primera and European tour",
+    "paragraph_id": 5,
+    "history": "In 1929 Gimnasia y Esgrima won its first Primera División title, after a campaign that finished with 14 victories and 3 defeats. The squad got 28 points in 17 matches played, with some highlights victories over Estudiantes and River Plate . The championship final was played on 9 February 1930 at old River Plate stadium , where Gimnasia defeated Boca Juniors 2–1, winning the title. The line-up was: Scarpone; Di Giano, Delovo; Ruscitti, Santillán, Belli; Curell, Varallo , Maleanni, Díaz, Morgada.\n\nBetween December 1930 and April 1931, Gimnasia, which later would be known as \"El Expreso\" , toured Europe and Brazil. Gimnasia became the first Argentine club outside Greater Buenos Aires to compete in Europe , and the first ever to play in Portugal , Czechoslovakia , Austria and Italy .\n\nThe tour began on December 8, 1930, and the team disputed a total of 27 matches in four months, something unusual for that time.\n\nGimnasia played two matches in Brazil, the first of them against the Vasco da Gama , which ended tied at one goal. Four days later Gimnasia was defeated by a \"Carioca\" combined team by 4–0. Another important fact about those matches was that Gimnasia played in stadiums with night lights, service not yet implemented on Argentina by that time.\n\nAfter the games in Brazilian lands, the team went to Spain on board a ship \"Asturias\". Gimnasia y Esgrima played its first match in Spain facing Real Madrid , winning by 3-2 and becoming the first team in the country to beat Real Madrid as visitor. The next day, Spanish press entitled: \"The Argentine players seem to have been born to play football\". The line-up vs Real Madrid was Pottazo, Barrio, De Lobo, Conti, Chalu, Belli, Sandoval, Arrillaga, Díaz, De Mario, Morgada.",
+    "token": 430,
+    "action": "On January 6, Gimnasia played FC Barcelona at its stadium, achieving another notable victory by 2-1 over the \"Azulgrana\".",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of Gimnasia playing and defeating FC Barcelona can be attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor, as it was part of their European tour. This action represents the interests and capacity of the club, as it was a continuation of their tour and not an individual effort. The victory over FC Barcelona has a meaningful impact at the club level, enhancing its historical significance. Replacing the subject with the club's name does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On January 6, Club de Gimnasia y Esgrima La Plata (football) played FC Barcelona at its stadium, achieving another notable victory by 2-1 over the \"Azulgrana\".",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they play against FC Barcelona at their stadium during their European tour?"
+  }
+]

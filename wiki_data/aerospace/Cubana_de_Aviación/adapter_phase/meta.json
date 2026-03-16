@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 99)",
+    "chunk_size": 99,
+    "train": 99,
+    "test": 0,
+    "phase_name": "Cubana_de_Aviación phase 0"
+  },
+  "phase_1": {
+    "data_range": "[99, 114)",
+    "chunk_size": 15,
+    "train": 99,
+    "test": 15,
+    "phase_name": "Cubana_de_Aviación phase 1"
+  },
+  "phase_2": {
+    "data_range": "[114, 128)",
+    "chunk_size": 14,
+    "train": 114,
+    "test": 14,
+    "phase_name": "Cubana_de_Aviación phase 2"
+  },
+  "phase_3": {
+    "data_range": "[128, 142)",
+    "chunk_size": 14,
+    "train": 128,
+    "test": 14,
+    "phase_name": "Cubana_de_Aviación phase 3"
+  }
+}

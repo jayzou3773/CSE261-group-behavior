@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "The Bernabéu Era (1943–1978)",
+    "paragraph_id": 0,
+    "history": "Before becoming president in 1943, Santiago Bernabéu had already carried out the functions of player, first-team captain, club maintenance, first-team manager and director in an association with the club that would last nearly 70 years.",
+    "token": 48,
+    "action": "He was responsible for rebuilding the club after the Civil War and oversaw the construction of the Santiago Bernabéu Stadium and the Ciudad Deportiva.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The candidate action of rebuilding the club after the Civil War and overseeing the construction of the Santiago Bernabéu Stadium and the Ciudad Deportiva can be attributed to Real Madrid CF as a collective actor. Santiago Bernabéu, while an individual, acted in his capacity as president and representative of the club, thus satisfying the Attribution Test. The actions were in line with the interests and authority of Real Madrid CF, satisfying the Successor Test. These actions had a significant impact on the club's infrastructure and future success, meeting the Evaluation Scope. Rewriting the action as being carried out by Real Madrid CF does not introduce any historical errors, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Real Madrid CF was responsible for rebuilding the club after the Civil War and oversaw the construction of the Santiago Bernabéu Stadium and the Ciudad Deportiva.",
+    "question": "What is the action of Real Madrid CF when tasked with revitalizing the club following the Civil War and enhancing its infrastructure?"
+  },
+  {
+    "subsection": "The Bernabéu Era (1943–1978)",
+    "paragraph_id": 1,
+    "history": "Before becoming president in 1943, Santiago Bernabéu had already carried out the functions of player, first-team captain, club maintenance, first-team manager and director in an association with the club that would last nearly 70 years. He was responsible for rebuilding the club after the Civil War and oversaw the construction of the Santiago Bernabéu Stadium and the Ciudad Deportiva .",
+    "token": 78,
+    "action": "Bernabéu also reorganized the club at all levels in what would become the normal operating hierarchy of professional clubs in the future, giving every section and level of the club independent technical teams and recruiting staff, such as Raimundo Saporta.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The candidate action of reorganizing the club at all levels and establishing a professional hierarchy can be attributed to Real Madrid CF as a collective actor. Santiago Bernabéu's efforts were in line with the club's interests and were institutionalized as part of its operational structure. This action had a significant impact on the club's functioning and does not introduce any historical errors when attributed to Real Madrid CF.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Real Madrid CF also reorganized the club at all levels in what would become the normal operating hierarchy of professional clubs in the future, giving every section and level of the club independent technical teams and recruiting staff, such as Raimundo Saporta.",
+    "question": "What is the action of Real Madrid CF when reorganizing the club's structure and management after the Civil War?"
+  },
+  {
+    "subsection": "The Bernabéu Era (1943–1978)",
+    "paragraph_id": 2,
+    "history": "Before becoming president in 1943, Santiago Bernabéu had already carried out the functions of player, first-team captain, club maintenance, first-team manager and director in an association with the club that would last nearly 70 years. He was responsible for rebuilding the club after the Civil War and oversaw the construction of the Santiago Bernabéu Stadium and the Ciudad Deportiva .\n\nBernabéu also reorganized the club at all levels in what would become the normal operating hierarchy of professional clubs in the future, giving every section and level of the club independent technical teams and recruiting staff, such as Raimundo Saporta . Moreover, under Bernabéu's tutelage, during the 1950s former Real Madrid Amateurs player Miguel Malbo founded Real Madrid's youth academy, or \" cantera ,\" known today as La Fábrica .",
+    "token": 172,
+    "action": "Finally, beginning in 1953, Bernabéu embarked upon a strategy of signing world-class players from Spain and abroad, the most prominent being Argentine Alfredo di Stéfano.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The action of signing world-class players, including Alfredo di Stéfano, can be attributed to Real Madrid CF as a collective actor because it was part of a strategic initiative led by Santiago Bernabéu, who was acting in his capacity as president of the club. This strategy was institutionalized and had a significant impact on the club's success and reputation, representing the interests and authority of Real Madrid CF. Rewriting the action as being carried out by Real Madrid CF does not introduce a historical or factual error, as it aligns with the club's history and strategic objectives during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Finally, beginning in 1953, Real Madrid CF embarked upon a strategy of signing world-class players from Spain and abroad, the most prominent being Argentine Alfredo di Stéfano.",
+    "question": "What is the action of Real Madrid CF when they begin implementing a strategy in 1953 to enhance their team with top-tier talent from both Spain and internationally?"
+  },
+  {
+    "subsection": "The Bernabéu Era (1943–1978)",
+    "paragraph_id": 3,
+    "history": "Before becoming president in 1943, Santiago Bernabéu had already carried out the functions of player, first-team captain, club maintenance, first-team manager and director in an association with the club that would last nearly 70 years. He was responsible for rebuilding the club after the Civil War and oversaw the construction of the Santiago Bernabéu Stadium and the Ciudad Deportiva .\n\nBernabéu also reorganized the club at all levels in what would become the normal operating hierarchy of professional clubs in the future, giving every section and level of the club independent technical teams and recruiting staff, such as Raimundo Saporta . Moreover, under Bernabéu's tutelage, during the 1950s former Real Madrid Amateurs player Miguel Malbo founded Real Madrid's youth academy, or \" cantera ,\" known today as La Fábrica .\n\nFinally, beginning in 1953, Bernabéu embarked upon a strategy of signing world-class players from Spain and abroad, the most prominent being Argentine Alfredo di Stéfano . During Bernabéu's presidency, many of Real Madrid's most legendary names played for the club, including Di Stéfano, Ferenc Puskás , Francisco Gento , Héctor Rial , Raymond Kopa , José Santamaría , Miguel Muñoz , Amancio and Santillana .",
+    "token": 271,
+    "action": "It was under Bernabéu's guidance that Real Madrid established itself as a major force both in Spanish and European football.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The candidate action of Real Madrid establishing itself as a major force in Spanish and European football under Bernabéu's guidance satisfies all conditions. It can be attributed to Real Madrid CF as a collective actor (Attribution Test), represents the interests and authority of the club (Successor Test), has a meaningful impact at the club level (Evaluation Scope), and does not introduce a historical error when rewritten with Real Madrid CF as the subject (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Real Madrid CF established itself as a major force both in Spanish and European football under Bernabéu's guidance.",
+    "question": "What is the action of Real Madrid CF when Santiago Bernabéu implemented strategies and made significant contributions to the club's development and success during his presidency?"
+  }
+]

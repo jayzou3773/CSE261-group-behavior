@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "2016, 2017 and 2018: Freefall",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "With Gabriel Pellegrino as club president, Mariano Soso would be chosen as the new coach.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of choosing a new coach, Mariano Soso, by Gabriel Pellegrino as club president, can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football as a collective actor. It represents the interests and authority of the club, has a meaningful impact at the club level, and does not introduce any historical or factual errors when rewritten with the club as the subject.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "With Club de Gimnasia y Esgrima La Plata (football) as club president, Mariano Soso would be chosen as the new coach.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when selecting a new coach under the presidency of Mariano Soso?"
+  },
+  {
+    "subsection": "2016, 2017 and 2018: Freefall",
+    "paragraph_id": 0,
+    "history": ") His time at the club was very bad and criticized.",
+    "token": 12,
+    "action": "Facundo Sava would take his place but he would leave shortly after due to the terrible results obtained.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "Facundo Sava's appointment and subsequent departure due to poor results can be attributed to the club's decision-making process, representing the interests and authority of Club de Gimnasia y Esgrima La Plata. The action impacts the club as a whole, and replacing the subject with the club does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) would have Facundo Sava take his place, but he would leave shortly after due to the terrible results obtained.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when faced with a period of poor performance and criticism?"
+  },
+  {
+    "subsection": "2016, 2017 and 2018: Freefall",
+    "paragraph_id": 0,
+    "history": ") His time at the club was very bad and criticized. )",
+    "token": 13,
+    "action": "Pedro Troglio would return to the Club.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of Pedro Troglio returning to the club can be attributed to the club as it involves the club's decision-making process to hire or rehire a coach. This action represents the interests and authority of the club, as hiring a coach is a significant decision that impacts the club's performance and strategy. The action has a meaningful impact at the club level, as the coach plays a crucial role in the team's success. Rewriting the action as 'Club de Gimnasia y Esgrima La Plata (football) would return Pedro Troglio to the club' does not introduce a factual error, as it aligns with the club's historical actions of hiring coaches. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) would have Pedro Troglio return to the Club.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when considering the return of a previously criticized individual to the club?"
+  },
+  {
+    "subsection": "2016, 2017 and 2018: Freefall",
+    "paragraph_id": 0,
+    "history": ") His time at the club was very bad and criticized. ) ) His time at the club was not as expected, but he still managed to reach the final of the 2017-18 Copa Argentina where he would lose the final on penalties to Rosario Central. After this,",
+    "token": 56,
+    "action": "Troglio would resign and Hernán Ortiz would take his place, who would lose the classic to Estudiantes.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The resignation of Troglio and the appointment of Hernán Ortiz as his successor can be attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective decision, representing the club's interests and authority. The action impacts the club's performance and management, and rewriting the subject as the club does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) would see Troglio resign and Hernán Ortiz take his place, who would lose the classic to Estudiantes.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when their manager's time at the club was criticized and they lost the 2017-18 Copa Argentina final on penalties to Rosario Central?"
+  }
+]

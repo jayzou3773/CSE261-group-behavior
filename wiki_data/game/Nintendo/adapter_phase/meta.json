@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 140)",
+    "chunk_size": 140,
+    "train": 140,
+    "test": 0,
+    "phase_name": "Nintendo phase 0"
+  },
+  "phase_1": {
+    "data_range": "[140, 160)",
+    "chunk_size": 20,
+    "train": 140,
+    "test": 20,
+    "phase_name": "Nintendo phase 1"
+  },
+  "phase_2": {
+    "data_range": "[160, 180)",
+    "chunk_size": 20,
+    "train": 160,
+    "test": 20,
+    "phase_name": "Nintendo phase 2"
+  },
+  "phase_3": {
+    "data_range": "[180, 200)",
+    "chunk_size": 20,
+    "train": 180,
+    "test": 20,
+    "phase_name": "Nintendo phase 3"
+  }
+}

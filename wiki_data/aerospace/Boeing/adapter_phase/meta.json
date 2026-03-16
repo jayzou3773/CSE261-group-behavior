@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 111)",
+    "chunk_size": 111,
+    "train": 111,
+    "test": 0,
+    "phase_name": "Boeing phase 0"
+  },
+  "phase_1": {
+    "data_range": "[111, 127)",
+    "chunk_size": 16,
+    "train": 111,
+    "test": 16,
+    "phase_name": "Boeing phase 1"
+  },
+  "phase_2": {
+    "data_range": "[127, 143)",
+    "chunk_size": 16,
+    "train": 127,
+    "test": 16,
+    "phase_name": "Boeing phase 2"
+  },
+  "phase_3": {
+    "data_range": "[143, 159)",
+    "chunk_size": 16,
+    "train": 143,
+    "test": 16,
+    "phase_name": "Boeing phase 3"
+  }
+}

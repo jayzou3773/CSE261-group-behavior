@@ -1,0 +1,127 @@
+{
+  "statements": [
+    "Apple often updates or introduces products in response to market demands and competitive pressures.",
+    "Apple focuses on integrating advanced technologies to improve user experience and maintain its competitive edge.",
+    "Apple often collaborates with external entities to innovate and enhance its product and service offerings.",
+    "Apple seeks to diversify its operational strategies to adapt to global market conditions.",
+    "Apple aligns its updates with user feedback and trends to maintain competitiveness.",
+    "Apple regularly updates its product offerings to maintain its competitive position in the smartphone market and meet consumer demand for new technology.",
+    "Apple is expanding its advertising business within its ecosystem, similar to other mapping apps."
+  ],
+  "gates": [
+    "Is Apple facing regulatory or legal challenges that might require changes to its business practices?",
+    "Is Apple addressing security or privacy concerns that could impact user trust?",
+    "Is Apple likely to unveil new features or updates at major events to showcase innovation?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Apple could change its strategies to enhance market competitiveness.",
+        "Apple may focus on enhancing its ecosystem to stay competitive.",
+        "Apple might expand its technological capabilities to meet compliance needs.",
+        "Apple could introduce updates to improve user experience and developer relations.",
+        "Apple often adjusts its policies to protect its brand and user trust.",
+        "Apple removes apps that violate its policies to maintain App Store credibility.",
+        "Apple redesigned the web interface for its App Store to portray a more open ecosystem."
+      ],
+      "gates": [
+        "Is Apple likely to contest decisions that impact its business model?",
+        "Are security and privacy concerns driving Apple's next action?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "Apple may adjust its policies to comply with new legal requirements.",
+            "Apple could modify its practices to avoid penalties and ensure market presence.",
+            "Apple might alter its strategies to mitigate legal risks and maintain competitiveness.",
+            "Apple could take steps to protect its business model while addressing external pressures.",
+            "Apple may balance compliance with maintaining its competitive edge.",
+            "Apple may strategically alter offerings to navigate regulatory landscapes.",
+            "Apple might prioritize control over its ecosystem when facing external demands.",
+            "Apple plans to appeal unfavorable legal verdicts to protect its interests."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple could challenge legal demands that conflict with its privacy policies.",
+            "Apple might adjust its offerings to align with its privacy and security standards.",
+            "Apple issues security updates to address vulnerabilities and protect users."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Apple prioritizes user experience by integrating feedback into its services.",
+        "Apple actively manages its brand to maintain user trust.",
+        "Apple adapts to regional legal and market conditions.",
+        "Apple removes apps that pose safety risks to users or federal workers.",
+        "Apple compiles data on app downloads to provide insights into consumer preferences and trends."
+      ],
+      "gates": [
+        "Is Apple’s next action driven by the goal to expand its AI capabilities?",
+        "Is there a regulatory change that could influence Apple's next action?",
+        "Is there evidence of a new threat prompting Apple to enhance security?",
+        "Are specific groups targeted by attacks that might trigger Apple's response?",
+        "Does a newly discovered vulnerability lead to Apple's software update?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "Apple focuses on enhancing AI technologies across its platforms.",
+            "Apple launched Apple Intelligence to integrate AI capabilities into its ecosystem.",
+            "Apple plans to overhaul Siri and integrate AI capabilities into its ecosystem."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple may prioritize regulatory compliance to avoid legal penalties and maintain market access.",
+            "Apple might adapt its product offerings and services to align with regional legal requirements.",
+            "Apple delays feature rollouts to comply with regional interoperability requirements."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple prioritizes security by responding to emerging threats.",
+            "Apple collaborates with researchers to address security vulnerabilities."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple collaborates with researchers to address security vulnerabilities."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple informs and protects users against identified threats.",
+            "Apple issues software updates to fix newly discovered vulnerabilities."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Apple introduces new features and improvements during major events to highlight its innovation.",
+        "Apple announced its iPhone 17 lineup.",
+        "Apple debuted the third-generation AirPods Pro with new features.",
+        "Apple announced its new M5 chip along with upgraded versions of the iPad Pro, MacBook Pro, and Vision Pro."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "subsection": "1973–1977 – Rossetti",
+    "paragraph_id": 0,
+    "history": "The 1973 oil crisis plagued the sales of high performance cars from manufacturers around the world; the rising price of oil caused governments to mandate new fuel economy laws, and consumers to seek smaller, more practical modes of transportation.",
+    "token": 45,
+    "action": "Sales of Lamborghini's exotic sports cars, propelled by high-powered engines with high fuel consumption, suffered.",
+    "group": "Lamborghini",
+    "evaluation_reason": "The decline in sales of Lamborghini's exotic sports cars due to the 1973 oil crisis can be attributed to Lamborghini as a collective actor, as it reflects the impact of external economic conditions on the company as a whole. This action represents the interests and capacity of Lamborghini, as it directly affects their business operations and market strategy. The sales decline has a meaningful impact on Lamborghini at the organizational level, not just on individual actors. Rewriting the subject as Lamborghini does not introduce any historical or factual errors, as it aligns with the historical context of the oil crisis affecting high-performance car manufacturers. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Lamborghini's sales of exotic sports cars, propelled by high-powered engines with high fuel consumption, suffered.",
+    "question": "What is the action of Lamborghini when faced with the 1973 oil crisis and the resulting shift in consumer preferences towards smaller, more fuel-efficient vehicles?"
+  },
+  {
+    "subsection": "1973–1977 – Rossetti",
+    "paragraph_id": 3,
+    "history": "The 1973 oil crisis plagued the sales of high performance cars from manufacturers around the world; the rising price of oil caused governments to mandate new fuel economy laws, and consumers to seek smaller, more practical modes of transportation. Sales of Lamborghini's exotic sports cars, propelled by high-powered engines with high fuel consumption, suffered. The political unrest in late-seventies Italy was also a contributing factor, with the domestic market collapsing as well-heeled customers chose less ostentatious cars after a number of high-profile kidnappings and assassinations.\n\nIn 1974, Ferruccio Lamborghini sold his remaining 49% stake in Lamborghini Automobili to René Leimer, a friend of Georges-Henri Rossetti.\n\nHaving severed all connections with the cars and tractors that bore his name, Lamborghini retired to an estate on the shores of Lake Trasimeno , in the province of Perugia in central Italy, where he would remain until his death.",
+    "token": 193,
+    "action": "The car shown as the LP 500 in 1971 entered production in 1974 as the Countach LP 400, powered by a smaller, 4.0-litre V12.",
+    "group": "Lamborghini",
+    "evaluation_reason": "The production of the Countach LP 400 can be attributed to Lamborghini as a company, not just an individual. It represents the company's interests and was institutionalized by Lamborghini, having a significant impact on the company's history. Replacing the subject with Lamborghini does not introduce any historical errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Lamborghini showed the car as the LP 500 in 1971, and it entered production in 1974 as the Countach LP 400, powered by a smaller, 4.0-litre V12.",
+    "question": "What is the action of Lamborghini when they introduced a new model in 1971 and began its production in 1974, despite the challenges faced during the 1973 oil crisis?"
+  },
+  {
+    "subsection": "1973–1977 – Rossetti",
+    "paragraph_id": 3,
+    "history": "The 1973 oil crisis plagued the sales of high performance cars from manufacturers around the world; the rising price of oil caused governments to mandate new fuel economy laws, and consumers to seek smaller, more practical modes of transportation. Sales of Lamborghini's exotic sports cars, propelled by high-powered engines with high fuel consumption, suffered. The political unrest in late-seventies Italy was also a contributing factor, with the domestic market collapsing as well-heeled customers chose less ostentatious cars after a number of high-profile kidnappings and assassinations.\n\nIn 1974, Ferruccio Lamborghini sold his remaining 49% stake in Lamborghini Automobili to René Leimer, a friend of Georges-Henri Rossetti.\n\nHaving severed all connections with the cars and tractors that bore his name, Lamborghini retired to an estate on the shores of Lake Trasimeno , in the province of Perugia in central Italy, where he would remain until his death.",
+    "token": 193,
+    "action": "The first production model was delivered in 1974.",
+    "group": "Lamborghini",
+    "evaluation_reason": "The action of the first production model being delivered in 1974 can be reasonably attributed to Lamborghini as a collective actor, as it pertains to the company's operations and product delivery. It represents the interests and capacity of Lamborghini as a car manufacturer. The action has a meaningful impact at the level of Lamborghini, as it relates to the company's ability to produce and deliver vehicles. Rewriting the subject as 'Lamborghini' does not introduce a historical or factual error, as it aligns with the company's activities during that time.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Lamborghini delivered the first production model in 1974.",
+    "question": "What is the action of Lamborghini when faced with the challenges of the 1973 oil crisis and the political unrest in Italy during the late 1970s?"
+  },
+  {
+    "subsection": "1973–1977 – Rossetti",
+    "paragraph_id": 3,
+    "history": "The 1973 oil crisis plagued the sales of high performance cars from manufacturers around the world; the rising price of oil caused governments to mandate new fuel economy laws, and consumers to seek smaller, more practical modes of transportation. Sales of Lamborghini's exotic sports cars, propelled by high-powered engines with high fuel consumption, suffered. The political unrest in late-seventies Italy was also a contributing factor, with the domestic market collapsing as well-heeled customers chose less ostentatious cars after a number of high-profile kidnappings and assassinations.\n\nIn 1974, Ferruccio Lamborghini sold his remaining 49% stake in Lamborghini Automobili to René Leimer, a friend of Georges-Henri Rossetti.\n\nHaving severed all connections with the cars and tractors that bore his name, Lamborghini retired to an estate on the shores of Lake Trasimeno , in the province of Perugia in central Italy, where he would remain until his death.",
+    "token": 193,
+    "action": "In 1976, the Urraco P300 was reworked into the Silhouette, featuring a targa top and a 3.0-litre V8.",
+    "group": "Lamborghini",
+    "evaluation_reason": "The reworking of the Urraco P300 into the Silhouette in 1976 can be reasonably attributed to Lamborghini as a collective actor, as it was a product development decision made by the company. This action represents the interests and capacity of Lamborghini, as it was a strategic move to adapt to market conditions and continue producing sports cars despite the challenges of the oil crisis. The action had a meaningful impact at the level of Lamborghini, as it was part of their product lineup and affected their business operations. Rewriting the subject as Lamborghini does not introduce any historical or factual errors, as it aligns with the company's history of producing and evolving sports cars.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1976, Lamborghini reworked the Urraco P300 into the Silhouette, featuring a targa top and a 3.0-litre V8.",
+    "question": "What is the action of Lamborghini when faced with the challenges of the 1973 oil crisis and the political unrest in Italy during the late 1970s?"
+  },
+  {
+    "subsection": "1973–1977 – Rossetti",
+    "paragraph_id": 4,
+    "history": "The 1973 oil crisis plagued the sales of high performance cars from manufacturers around the world; the rising price of oil caused governments to mandate new fuel economy laws, and consumers to seek smaller, more practical modes of transportation. Sales of Lamborghini's exotic sports cars, propelled by high-powered engines with high fuel consumption, suffered. The political unrest in late-seventies Italy was also a contributing factor, with the domestic market collapsing as well-heeled customers chose less ostentatious cars after a number of high-profile kidnappings and assassinations.\n\nIn 1974, Ferruccio Lamborghini sold his remaining 49% stake in Lamborghini Automobili to René Leimer, a friend of Georges-Henri Rossetti.\n\nHaving severed all connections with the cars and tractors that bore his name, Lamborghini retired to an estate on the shores of Lake Trasimeno , in the province of Perugia in central Italy, where he would remain until his death.\n\nThe car shown as the LP 500 in 1971 entered production in 1974 as the Countach LP 400 , powered by a smaller, 4.0-litre V12. The first production model was delivered in 1974. In 1976, the Urraco P300 was reworked into the Silhouette , featuring a targa top and a 3.0-litre V8. Its build quality, reliability, and ergonomics all worked against it, as did the fact that it could only be imported into the U.S. via the \" grey market \". Only 54 were produced. The Countach was also hampered by its lack of direct participation in the American market until the LP 500S version, introduced in 1982.",
+    "token": 351,
+    "action": "At the 1977 Geneva Motor Show, Lamborghini unveiled its first prototype military vehicle, the \"Cheetah\", powered by a rear-mounted Chrysler V8 engine.",
+    "group": "Lamborghini",
+    "evaluation_reason": "The unveiling of the 'Cheetah' prototype military vehicle at the 1977 Geneva Motor Show can be attributed to Lamborghini as a collective actor, satisfying the Attribution Test. The action represents the interests and capacity of Lamborghini as it was an official unveiling at a major motor show, satisfying the Successor Test. The action had a meaningful impact at the level of Lamborghini, as it was a significant departure from their usual sports car production, satisfying the Evaluation Scope. Rewriting the action with Lamborghini as the subject does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Lamborghini, at the 1977 Geneva Motor Show, unveiled its first prototype military vehicle, the \"Cheetah\", powered by a rear-mounted Chrysler V8 engine.",
+    "question": "What is the action of Lamborghini when faced with declining sales of high-performance cars due to the 1973 oil crisis and political unrest in Italy during the late 1970s?"
+  },
+  {
+    "subsection": "1973–1977 – Rossetti",
+    "paragraph_id": 4,
+    "history": "The 1973 oil crisis plagued the sales of high performance cars from manufacturers around the world; the rising price of oil caused governments to mandate new fuel economy laws, and consumers to seek smaller, more practical modes of transportation. Sales of Lamborghini's exotic sports cars, propelled by high-powered engines with high fuel consumption, suffered. The political unrest in late-seventies Italy was also a contributing factor, with the domestic market collapsing as well-heeled customers chose less ostentatious cars after a number of high-profile kidnappings and assassinations.\n\nIn 1974, Ferruccio Lamborghini sold his remaining 49% stake in Lamborghini Automobili to René Leimer, a friend of Georges-Henri Rossetti.\n\nHaving severed all connections with the cars and tractors that bore his name, Lamborghini retired to an estate on the shores of Lake Trasimeno , in the province of Perugia in central Italy, where he would remain until his death.\n\nThe car shown as the LP 500 in 1971 entered production in 1974 as the Countach LP 400 , powered by a smaller, 4.0-litre V12. The first production model was delivered in 1974. In 1976, the Urraco P300 was reworked into the Silhouette , featuring a targa top and a 3.0-litre V8. Its build quality, reliability, and ergonomics all worked against it, as did the fact that it could only be imported into the U.S. via the \" grey market \". Only 54 were produced. The Countach was also hampered by its lack of direct participation in the American market until the LP 500S version, introduced in 1982.\n\nHowever, the only prototype was not destroyed during testing as rumoured, but performed poorly and as such lost the contract.",
+    "token": 375,
+    "action": "The resources used to develop the Cheetah were diverted from the BMW M1 which ultimately led to the cancellation of the contract from BMW.",
+    "group": "Lamborghini",
+    "evaluation_reason": "The candidate action refers to the diversion of resources from the BMW M1 project to the Cheetah project, which ultimately led to the cancellation of the contract with BMW. This action can be attributed to Lamborghini as a collective actor, as it involves the allocation of company resources and strategic decision-making at the organizational level. It represents the interests and authority of Lamborghini, impacting the company's operations and contractual relationships. Additionally, rewriting the subject as 'Lamborghini' does not introduce a historical or factual error, as it aligns with the company's history of project management and decision-making. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Lamborghini used the resources to develop the Cheetah, which were diverted from the BMW M1, ultimately leading to the cancellation of the contract from BMW.",
+    "question": "What is the action of Lamborghini when faced with the cancellation of the BMW M1 contract and the challenges in the automotive market during the 1970s?"
+  }
+]

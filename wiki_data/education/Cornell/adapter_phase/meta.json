@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 75)",
+    "chunk_size": 75,
+    "train": 75,
+    "test": 0,
+    "phase_name": "Cornell phase 0"
+  },
+  "phase_1": {
+    "data_range": "[75, 86)",
+    "chunk_size": 11,
+    "train": 75,
+    "test": 11,
+    "phase_name": "Cornell phase 1"
+  },
+  "phase_2": {
+    "data_range": "[86, 97)",
+    "chunk_size": 11,
+    "train": 86,
+    "test": 11,
+    "phase_name": "Cornell phase 2"
+  },
+  "phase_3": {
+    "data_range": "[97, 108)",
+    "chunk_size": 11,
+    "train": 97,
+    "test": 11,
+    "phase_name": "Cornell phase 3"
+  }
+}

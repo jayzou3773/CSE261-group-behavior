@@ -1,0 +1,13 @@
+[
+  {
+    "subsection": "Background",
+    "paragraph_id": 1,
+    "history": "With the success with Fox, several other media companies started to enter the broadcasting world in the 1990s to create the fifth commercial broadcast network that would allow a station to brand itself better and to stand out amongst the increasing number of television channels, particularly cable networks. Chris-Craft Industries subsidiary United Television and Warner Bros. Television Distribution jointly launched the Prime Time Entertainment Network , a consortium created in attempt at creating a new \"fifth network,\" in September 1993. By early 1994, PTEN, Spelling Premiere Network , Universal Family Network , and proposed networks in development from Time Warner and Paramount Television were being shopped to prospective stations, alongside syndicated blocks such as Buena Vista Television 's The Disney Afternoon and MCA /Universal's Action Pack . Spelling Premiere Network would launch in August 1994. All American Television considered launching a first-run movie network with 22 movies by November 1994.\n\nChris-Craft/United Television then partnered with Paramount to create the United Paramount Network, which launched in January 1995.",
+    "token": 210,
+    "action": "Warner Bros. parent Time Warner then formed a partnership with the Tribune Company to create The WB, which also launched less than a week after UPN made its debut.",
+    "group": "The WB",
+    "evaluation_reason": "The candidate action of forming a partnership with the Tribune Company to create The WB can be attributed to The WB as a collective actor since it was a strategic move by Warner Bros. parent Time Warner, representing the interests and authority of The WB. This action was institutionalized by The WB as it was part of its launch strategy. The action had a meaningful impact at the level of The WB, as it was crucial for its establishment and competitive positioning in the broadcasting world. Rewriting the subject as The WB does not introduce a historical or factual error, as The WB was indeed created through this partnership.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The WB was created through a partnership between Warner Bros. parent Time Warner and the Tribune Company, and it also launched less than a week after UPN made its debut."
+  }
+]

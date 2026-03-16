@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 96)",
+    "chunk_size": 96,
+    "train": 96,
+    "test": 0,
+    "phase_name": "Microsoft phase 0"
+  },
+  "phase_1": {
+    "data_range": "[96, 110)",
+    "chunk_size": 14,
+    "train": 96,
+    "test": 14,
+    "phase_name": "Microsoft phase 1"
+  },
+  "phase_2": {
+    "data_range": "[110, 124)",
+    "chunk_size": 14,
+    "train": 110,
+    "test": 14,
+    "phase_name": "Microsoft phase 2"
+  },
+  "phase_3": {
+    "data_range": "[124, 138)",
+    "chunk_size": 14,
+    "train": 124,
+    "test": 14,
+    "phase_name": "Microsoft phase 3"
+  }
+}

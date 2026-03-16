@@ -1,0 +1,112 @@
+[
+  {
+    "subsection": "Early years",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca.",
+    "group": "Cornell University",
+    "evaluation_reason": "The opening of Cornell University is an action that can be reasonably attributed to the collective efforts of the institution as a whole. It represents the interests and authority of Cornell University, as it marks the beginning of its operations. The event has a meaningful impact at the level of the university, as it signifies the official start of its existence. Rewriting the subject as 'Cornell University officially opened on October 7, 1868' does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 0,
+    "history": "On the day prior, prospective students sat for entrance examinations.",
+    "token": 12,
+    "action": "A total of 412 were admitted, making it the largest entering class at any American university at the time.",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of admitting 412 students can be reasonably attributed to Cornell University as a collective actor, as it involves institutional decision-making and policy. It represents the interests and capacity of Cornell University, likely involving various departments and officials. The action has a meaningful impact at the university level, marking a significant event in its history. Replacing the subject with Cornell University does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University admitted a total of 412, making it the largest entering class at any American university at the time."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 0,
+    "history": "On the day prior, prospective students sat for entrance examinations.  During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\"",
+    "token": 52,
+    "action": "He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action of offering the guiding ideal that would later become the university’s motto can be attributed to Ezra Cornell, but it represents the foundational vision and mission of Cornell University. It has been institutionalized as the university's motto, impacting the university's identity and mission. Therefore, it satisfies all conditions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\""
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 1,
+    "history": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca. On the day prior, prospective students sat for entrance examinations. A total of 412 were admitted, making it the largest entering class at any American university at the time. During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\" He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"\n\nThe university's early facilities reflected this practical and accessible vision. Two Ithaca institutions previously founded by Ezra Cornell played key roles in the university’s launch.",
+    "token": 156,
+    "action": "The Cornell Free Library, opened in 1866, functioned as both a classroom and a library for the initial students.",
+    "group": "Cornell University",
+    "evaluation_reason": "The Cornell Free Library's function as a classroom and library for initial students can be attributed to Cornell University as it aligns with the university's mission to provide practical and accessible education. Although initiated by Ezra Cornell, the action represents the interests and capacity of the university, as it was part of the university's early facilities. The action has a meaningful impact on the university level, as it directly supported the educational mission of Cornell University. Replacing the subject with Cornell University does not introduce a factual error, as the library's use was integral to the university's operations at the time.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University, opened in 1866, functioned as both a classroom and a library for the initial students."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 1,
+    "history": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca. On the day prior, prospective students sat for entrance examinations. A total of 412 were admitted, making it the largest entering class at any American university at the time. During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\" He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"\n\nThe university's early facilities reflected this practical and accessible vision. Two Ithaca institutions previously founded by Ezra Cornell played key roles in the university’s launch.",
+    "token": 156,
+    "action": "Cascadilla Hall, originally constructed as a water cure sanitarium in 1866, became the university’s first dormitory.",
+    "group": "Cornell University",
+    "evaluation_reason": "The conversion of Cascadilla Hall into the university's first dormitory can be attributed to Cornell University as a collective actor. This action aligns with the university's mission to provide practical and accessible education, representing the interests and capacity of the institution. It had a meaningful impact on the university by providing housing for students, and stating that Cornell University converted Cascadilla Hall into a dormitory does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University, originally constructed as a water cure sanitarium in 1866, became the university’s first dormitory."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 1,
+    "history": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca. On the day prior, prospective students sat for entrance examinations. A total of 412 were admitted, making it the largest entering class at any American university at the time. During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\" He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"\n\nThe university's early facilities reflected this practical and accessible vision. Two Ithaca institutions previously founded by Ezra Cornell played key roles in the university’s launch.",
+    "token": 156,
+    "action": "Cornell was also among the first American universities to admit women.",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of admitting women can be reasonably attributed to Cornell University as a collective decision and policy, rather than an individual act. It represents the interests and authority of the university, aligning with its founding principles of providing education to all, and it has a meaningful impact at the institutional level. Rewriting the subject as Cornell University does not introduce a historical error, as it aligns with the university's history of inclusivity.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University was also among the first American universities to admit women."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 1,
+    "history": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca. On the day prior, prospective students sat for entrance examinations. A total of 412 were admitted, making it the largest entering class at any American university at the time. During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\" He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"\n\nThe university's early facilities reflected this practical and accessible vision. Two Ithaca institutions previously founded by Ezra Cornell played key roles in the university’s launch.    The first female student enrolled in 1870, despite the absence of a dedicated women’s residence. To address this, Henry W. Sage pledged $250,000 in 1872 to construct a women's dormitory.",
+    "token": 201,
+    "action": "The resulting Sage College opened in 1875, enabling broader coeducational participation.",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of opening Sage College can be reasonably attributed to Cornell University as it reflects the institution's commitment to coeducation and expanding access to education for women. Although Henry W. Sage, an individual, pledged the funds, the construction of Sage College was institutionalized by Cornell University and aligned with its mission. The action had a meaningful impact on the university by enabling broader coeducational participation, and replacing the subject with 'Cornell University' does not introduce a historical error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University opened in 1875, enabling broader coeducational participation."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 2,
+    "history": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca. On the day prior, prospective students sat for entrance examinations. A total of 412 were admitted, making it the largest entering class at any American university at the time. During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\" He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"\n\nThe university's early facilities reflected this practical and accessible vision. Two Ithaca institutions previously founded by Ezra Cornell played key roles in the university’s launch. The Cornell Free Library , opened in 1866, functioned as both a classroom and a library for the initial students. Cascadilla Hall, originally constructed as a water cure sanitarium in 1866, became the university’s first dormitory. Cornell was also among the first American universities to admit women. The first female student enrolled in 1870, despite the absence of a dedicated women’s residence. To address this, Henry W. Sage pledged $250,000 in 1872 to construct a women's dormitory. The resulting Sage College opened in 1875, enabling broader coeducational participation.\n\nSignificant curricular reforms also distinguished Cornell in its early years.",
+    "token": 291,
+    "action": "Under President Andrew Dickson White, the university adopted the elective system in 1868, granting students the ability to choose their own courses of study rather than follow a fixed curriculum.",
+    "group": "Cornell University",
+    "evaluation_reason": "The adoption of the elective system under President Andrew Dickson White can be attributed to Cornell University as a collective actor because it represents a significant curricular reform that aligns with the university's founding principles. It was institutionalized as part of the university's educational framework, reflecting the interests and authority of Cornell University. The action had a meaningful impact on the university's educational approach, allowing students greater freedom in their studies, consistent with the university's mission. Rewriting the action with Cornell University as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Under Cornell University, the university adopted the elective system in 1868, granting students the ability to choose their own courses of study rather than follow a fixed curriculum."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 3,
+    "history": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca. On the day prior, prospective students sat for entrance examinations. A total of 412 were admitted, making it the largest entering class at any American university at the time. During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\" He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"\n\nThe university's early facilities reflected this practical and accessible vision. Two Ithaca institutions previously founded by Ezra Cornell played key roles in the university’s launch. The Cornell Free Library , opened in 1866, functioned as both a classroom and a library for the initial students. Cascadilla Hall, originally constructed as a water cure sanitarium in 1866, became the university’s first dormitory. Cornell was also among the first American universities to admit women. The first female student enrolled in 1870, despite the absence of a dedicated women’s residence. To address this, Henry W. Sage pledged $250,000 in 1872 to construct a women's dormitory. The resulting Sage College opened in 1875, enabling broader coeducational participation.\n\nSignificant curricular reforms also distinguished Cornell in its early years. Under President Andrew Dickson White , the university adopted the elective system in 1868, granting students the ability to choose their own courses of study rather than follow a fixed curriculum. This model anticipated similar changes at other institutions, including Harvard University under President Charles William Eliot in 1872.",
+    "token": 349,
+    "action": "These developments—coeducation, practical facilities, and curricular innovation—contributed to Cornell’s influence on higher education in the United States.",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action of coeducation, practical facilities, and curricular innovation can be reasonably attributed to Cornell University as a collective actor, as these developments were part of the university's founding principles and initiatives. These actions were institutionalized and continued by the university, representing its interests and authority. The impact of these actions was significant at the university level, influencing its structure and policies. Rewriting the subject as Cornell University does not introduce any historical or factual errors, as these actions are consistent with the university's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University’s developments—coeducation, practical facilities, and curricular innovation—contributed to its influence on higher education in the United States."
+  },
+  {
+    "subsection": "Early years",
+    "paragraph_id": 4,
+    "history": "Cornell University officially opened on October 7, 1868, with inaugural ceremonies held in Ithaca. On the day prior, prospective students sat for entrance examinations. A total of 412 were admitted, making it the largest entering class at any American university at the time. During the opening ceremonies, Ezra Cornell addressed the assembled audience, expressing his hope \"to combine practical with liberal education,\" and serve \"the poor young men and the poor young women of our country.\" He also offered the guiding ideal that would later become the university’s motto: \"I would found an institution where any person can find instruction in any study.\"\n\nThe university's early facilities reflected this practical and accessible vision. Two Ithaca institutions previously founded by Ezra Cornell played key roles in the university’s launch. The Cornell Free Library , opened in 1866, functioned as both a classroom and a library for the initial students. Cascadilla Hall, originally constructed as a water cure sanitarium in 1866, became the university’s first dormitory. Cornell was also among the first American universities to admit women. The first female student enrolled in 1870, despite the absence of a dedicated women’s residence. To address this, Henry W. Sage pledged $250,000 in 1872 to construct a women's dormitory. The resulting Sage College opened in 1875, enabling broader coeducational participation.\n\nSignificant curricular reforms also distinguished Cornell in its early years. Under President Andrew Dickson White , the university adopted the elective system in 1868, granting students the ability to choose their own courses of study rather than follow a fixed curriculum. This model anticipated similar changes at other institutions, including Harvard University under President Charles William Eliot in 1872.\n\nThese developments—coeducation, practical facilities, and curricular innovation—contributed to Cornell’s influence on higher education in the United States. Historian Frederick Rudolph later wrote:",
+    "token": 383,
+    "action": "Andrew D. White, its first president, and Ezra Cornell, who gave it his name, turned out to be the developers of the first American university and therefore the agents of revolutionary curricular reform.",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of developing the first American university and implementing revolutionary curricular reform can be attributed to Cornell University as a collective actor. Although initiated by individuals (Andrew D. White and Ezra Cornell), these actions represent the interests and authority of the university. They were institutionalized and had a significant impact on Cornell University as a whole. Rewriting the subject as 'Cornell University' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University, with Andrew D. White as its first president and Ezra Cornell as its namesake, turned out to be the developer of the first American university and therefore the agent of revolutionary curricular reform."
+  }
+]

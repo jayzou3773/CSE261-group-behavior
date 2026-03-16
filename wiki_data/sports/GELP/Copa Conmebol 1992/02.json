@@ -1,0 +1,46 @@
+[
+  {
+    "subsection": "Copa Conmebol 1992",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In 1992, Gimnasia y Esgrima La Plata qualified for the first time to an international cup, as it was the Conmebol, organized by the Confederación Sudamericana de Fútbol.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of qualifying for an international cup can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor, satisfying the Attribution Test. It represents the interests and capacity of the club, satisfying the Successor Test. The qualification has a meaningful impact at the club level, satisfying the Evaluation Scope. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football) does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1992, Club de Gimnasia y Esgrima La Plata (football) qualified for the first time to an international cup, as it was the Conmebol, organized by the Confederación Sudamericana de Fútbol."
+  },
+  {
+    "subsection": "Copa Conmebol 1992",
+    "paragraph_id": 1,
+    "history": "In 1992, Gimnasia y Esgrima La Plata qualified for the first time to an international cup, as it was the Conmebol , organized by the Confederación Sudamericana de Fútbol .\n\nIn the first phase traveled to Chile to face O'Higgins which tied 0–0, then in the rematch in the city of La Plata,",
+    "token": 74,
+    "action": "Gimnasia won by 2-0 and classified for the quarterfinals;",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of Gimnasia winning 2-0 and qualifying for the quarterfinals can be attributed to the club as a collective actor, representing the interests and capacity of the club. It has a meaningful impact on the club's history by advancing in an international tournament, and replacing the subject with the club's name does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) won by 2-0 and classified for the quarterfinals."
+  },
+  {
+    "subsection": "Copa Conmebol 1992",
+    "paragraph_id": 1,
+    "history": "In 1992, Gimnasia y Esgrima La Plata qualified for the first time to an international cup, as it was the Conmebol , organized by the Confederación Sudamericana de Fútbol .\n\nIn the first phase traveled to Chile to face O'Higgins which tied 0–0, then in the rematch in the city of La Plata, ) and in this instance had to deal with Peñarol of Uruguay,",
+    "token": 89,
+    "action": "which tied with 0-0 as a visitor and a 3–1 victory in the stadium of the forest.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action describes a match result involving Club de Gimnasia y Esgrima La Plata (football) in an international competition, which can be attributed to the club as a collective entity. The action represents the interests and capacity of the club as it pertains to their performance in the competition. The result has a meaningful impact on the club's history and does not introduce any factual errors when interpreted as part of the club's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) tied with 0-0 as a visitor and achieved a 3–1 victory in the stadium of the forest."
+  },
+  {
+    "subsection": "Copa Conmebol 1992",
+    "paragraph_id": 2,
+    "history": "In 1992, Gimnasia y Esgrima La Plata qualified for the first time to an international cup, as it was the Conmebol , organized by the Confederación Sudamericana de Fútbol .\n\nIn the first phase traveled to Chile to face O'Higgins which tied 0–0, then in the rematch in the city of La Plata , Gimnasia won by 2-0 and classified for the quarterfinals; and in this instance had to deal with Peñarol of Uruguay , which tied with 0-0 as a visitor and a 3–1 victory in the stadium of the forest.\n\nIn the semifinal he had to dispute the classification to the final against Club Olimpia of Paraguay.",
+    "token": 148,
+    "action": "Both matches finished tied at zero and the classification was decided by a penalty kicks.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of the matches finishing tied and being decided by penalty kicks can be attributed to Club de Gimnasia y Esgrima La Plata as a collective actor since it involves the team's performance in an official international competition. It represents the interests and capacity of the club, impacting the club's historical performance in international tournaments. Rewriting the subject as Club de Gimnasia y Esgrima La Plata does not introduce any historical or factual errors, as it aligns with the context of the club's participation in the tournament.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) finished both matches tied at zero and the classification was decided by penalty kicks."
+  }
+]

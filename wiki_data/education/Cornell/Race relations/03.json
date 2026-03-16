@@ -1,0 +1,98 @@
+[
+  {
+    "subsection": "Race relations",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Cornell had enrolled African-American students by the mid-1880s.",
+    "group": "Cornell University",
+    "evaluation_reason": "The enrollment of African-American students by the mid-1880s can be attributed to Cornell University as a collective actor, as it reflects the university's admissions policies and practices. This action represents the interests and capacity of Cornell University to provide education to a diverse student body, and it has a meaningful impact at the institutional level. Rewriting the subject as 'Cornell University enrolled African-American students by the mid-1880s' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University had enrolled African-American students by the mid-1880s.",
+    "question": "What is the action of Cornell University when considering the enrollment of African-American students by the mid-1880s?"
+  },
+  {
+    "subsection": "Race relations",
+    "paragraph_id": 0,
+    "history": "On December 4, 1906, Alpha Phi Alpha, the first Greek letter fraternity for African-Americans was founded at Cornell.",
+    "token": 26,
+    "action": "Cornell had a very low black enrollment until the 1960s, when it formed the Committee on Special Educational Projects to recruit and mentor minority students.",
+    "group": "Cornell University",
+    "evaluation_reason": "The formation of the Committee on Special Educational Projects can be reasonably attributed to Cornell University as a collective actor, as it was an institutional effort to recruit and mentor minority students. This action represents the interests and authority of Cornell University, indicating it was absorbed and institutionalized by the university. The action had a meaningful impact at the university level, as it aimed to increase minority enrollment and support. Rewriting the subject as Cornell University does not introduce a historical or factual error, as it aligns with the university's actions to improve diversity.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University had a very low black enrollment until the 1960s, when it formed the Committee on Special Educational Projects to recruit and mentor minority students.",
+    "question": "What is the action of Cornell University when addressing low black enrollment prior to the 1960s?"
+  },
+  {
+    "subsection": "Race relations",
+    "paragraph_id": 0,
+    "history": "On December 4, 1906, Alpha Phi Alpha, the first Greek letter fraternity for African-Americans was founded at Cornell.",
+    "token": 26,
+    "action": "In 1969, Cornell established its Africana Studies and Research Center, one of the first such black studies programs in the Ivy League.",
+    "group": "Cornell University",
+    "evaluation_reason": "The establishment of the Africana Studies and Research Center in 1969 can be reasonably attributed to Cornell University as a collective actor, as it represents a significant institutional initiative. The action aligns with the interests and authority of Cornell University and has a meaningful impact at the university level. Rewriting the action with Cornell University as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1969, Cornell University established its Africana Studies and Research Center, one of the first such black studies programs in the Ivy League.",
+    "question": "What is the action of Cornell University when it seeks to enhance academic diversity and inclusion in response to historical milestones related to African-American organizations?"
+  },
+  {
+    "subsection": "Race relations",
+    "paragraph_id": 0,
+    "history": "On December 4, 1906, Alpha Phi Alpha, the first Greek letter fraternity for African-Americans was founded at Cornell.   On April 1, 1970, during a period of heightened racial tension, the building that housed the Africana Studies center burned down.",
+    "token": 56,
+    "action": "Since 1972, Ujamaa, a special interest program dormitory located in North Campus Low Rise No. 10, provides housing for many non-white students.",
+    "group": "Cornell University",
+    "evaluation_reason": "The establishment of Ujamaa as a special interest program dormitory can be attributed to Cornell University as it was created to provide housing for non-white students, indicating an institutional decision. It represents the interests and capacity of Cornell University to address diversity and inclusion, and it has a meaningful impact at the university level. Replacing the subject with Cornell University does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Since 1972, Cornell University has provided Ujamaa, a special interest program dormitory located in North Campus Low Rise No. 10, which offers housing for many non-white students.",
+    "question": "What is the action of Cornell University when the Africana Studies center building burned down during a period of heightened racial tension?"
+  },
+  {
+    "subsection": "Race relations",
+    "paragraph_id": 3,
+    "history": "Cornell had enrolled African-American students by the mid-1880s. On December 4, 1906, Alpha Phi Alpha , the first Greek letter fraternity for African-Americans was founded at Cornell. Cornell had a very low black enrollment until the 1960s, when it formed the Committee on Special Educational Projects to recruit and mentor minority students. In 1969, Cornell established its Africana Studies and Research Center , one of the first such black studies programs in the Ivy League. On April 1, 1970, during a period of heightened racial tension, the building that housed the Africana Studies center burned down. Since 1972, Ujamaa, a special interest program dormitory located in North Campus Low Rise No. 10, provides housing for many non-white students. However, in 1974, the New York State Board of Regents ordered it desegregated, and its status remained controversial for years.\n\nOn April 19, 1969, during a parents' weekend, over 80 members of Cornell's Afro-American Society took over the student union building, Willard Straight Hall . The takeover was precipitated by increasing racial tension at the university and the students' frustration with the administration's lack of support for a black studies program. The specific catalysts for the takeover were a reprimand of three black students for an incident the previous December and a cross burning in front of the black women's cooperative and other cases of racism.\n\nBy the following day a deal was brokered between the students and university officials, and on April 20, the takeover ended, with the administration ceding to some of the Afro-American Society's demands. The students emerged making a black-power salute and with guns in hand . James A. Perkins , president of Cornell during the events, resigned soon after the crisis.\n\nSome of the elements of the deal required faculty approval, and the faculty voted to uphold the reprimands of the three students on April 21.",
+    "token": 397,
+    "action": "The faculty was asked to reconsider, and a group of 2,000 to 10,000 gathered in Barton Hall to debate the matter as the faculty deliberated.",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action involves a large group of people gathering to debate a matter related to university policy, which suggests it is a collective action involving the university community. It can be reasonably attributed to Cornell University as it involves faculty and a significant portion of the university community. The action represents the interests of the university as it pertains to university policy and decision-making processes. The action has a meaningful impact at the university level as it involves deliberation over a significant issue affecting the university. Replacing the subject with 'Cornell University' does not introduce a factual error, as it can be seen as part of the university's response to the crisis.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University was asked to reconsider, and a group of 2,000 to 10,000 gathered in Barton Hall to debate the matter as the faculty deliberated.",
+    "question": "What is the action of Cornell University when faced with a request to reconsider the faculty's decision to uphold the reprimands of three black students, amidst a gathering of 2,000 to 10,000 people in Barton Hall debating the matter?"
+  },
+  {
+    "subsection": "Race relations",
+    "paragraph_id": 3,
+    "history": "Cornell had enrolled African-American students by the mid-1880s. On December 4, 1906, Alpha Phi Alpha , the first Greek letter fraternity for African-Americans was founded at Cornell. Cornell had a very low black enrollment until the 1960s, when it formed the Committee on Special Educational Projects to recruit and mentor minority students. In 1969, Cornell established its Africana Studies and Research Center , one of the first such black studies programs in the Ivy League. On April 1, 1970, during a period of heightened racial tension, the building that housed the Africana Studies center burned down. Since 1972, Ujamaa, a special interest program dormitory located in North Campus Low Rise No. 10, provides housing for many non-white students. However, in 1974, the New York State Board of Regents ordered it desegregated, and its status remained controversial for years.\n\nOn April 19, 1969, during a parents' weekend, over 80 members of Cornell's Afro-American Society took over the student union building, Willard Straight Hall . The takeover was precipitated by increasing racial tension at the university and the students' frustration with the administration's lack of support for a black studies program. The specific catalysts for the takeover were a reprimand of three black students for an incident the previous December and a cross burning in front of the black women's cooperative and other cases of racism.\n\nBy the following day a deal was brokered between the students and university officials, and on April 20, the takeover ended, with the administration ceding to some of the Afro-American Society's demands. The students emerged making a black-power salute and with guns in hand . James A. Perkins , president of Cornell during the events, resigned soon after the crisis.\n\nSome of the elements of the deal required faculty approval, and the faculty voted to uphold the reprimands of the three students on April 21.  This \"Barton Hall Community\" formed a representative Constituent Assembly which undertook a comprehensive review of the university.",
+    "token": 421,
+    "action": "Among the changes stemming from the crisis were the founding of an Africana Studies and Research Center, overhaul of the campus governance and judicial system, and the addition of students to Cornell's board of trustees.",
+    "group": "Cornell University",
+    "evaluation_reason": "The founding of an Africana Studies and Research Center, overhaul of the campus governance and judicial system, and the addition of students to Cornell's board of trustees were actions that can be attributed to Cornell University as a collective actor. These changes were institutionalized and had a meaningful impact at the university level. The actions represent the interests and authority of Cornell University and do not introduce any historical or factual errors when attributed to the university.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University implemented changes stemming from the crisis, including the founding of an Africana Studies and Research Center, overhaul of the campus governance and judicial system, and the addition of students to its board of trustees.",
+    "question": "What is the action of Cornell University when faced with the demands and tensions arising from the 1969 Willard Straight Hall takeover and subsequent events?"
+  },
+  {
+    "subsection": "Race relations",
+    "paragraph_id": 4,
+    "history": "Cornell had enrolled African-American students by the mid-1880s. On December 4, 1906, Alpha Phi Alpha , the first Greek letter fraternity for African-Americans was founded at Cornell. Cornell had a very low black enrollment until the 1960s, when it formed the Committee on Special Educational Projects to recruit and mentor minority students. In 1969, Cornell established its Africana Studies and Research Center , one of the first such black studies programs in the Ivy League. On April 1, 1970, during a period of heightened racial tension, the building that housed the Africana Studies center burned down. Since 1972, Ujamaa, a special interest program dormitory located in North Campus Low Rise No. 10, provides housing for many non-white students. However, in 1974, the New York State Board of Regents ordered it desegregated, and its status remained controversial for years.\n\nOn April 19, 1969, during a parents' weekend, over 80 members of Cornell's Afro-American Society took over the student union building, Willard Straight Hall . The takeover was precipitated by increasing racial tension at the university and the students' frustration with the administration's lack of support for a black studies program. The specific catalysts for the takeover were a reprimand of three black students for an incident the previous December and a cross burning in front of the black women's cooperative and other cases of racism.\n\nBy the following day a deal was brokered between the students and university officials, and on April 20, the takeover ended, with the administration ceding to some of the Afro-American Society's demands. The students emerged making a black-power salute and with guns in hand . James A. Perkins , president of Cornell during the events, resigned soon after the crisis.\n\nSome of the elements of the deal required faculty approval, and the faculty voted to uphold the reprimands of the three students on April 21. The faculty was asked to reconsider, and a group of 2,000 to 10,000 gathered in Barton Hall to debate the matter as the faculty deliberated. This \"Barton Hall Community\" formed a representative Constituent Assembly which undertook a comprehensive review of the university. Among the changes stemming from the crisis were the founding of an Africana Studies and Research Center , overhaul of the campus governance and judicial system, and the addition of students to Cornell's board of trustees. The crisis also prompted New York to enact the Henderson Law requiring every college in the state to adopt rules for the maintenance of public order.\n\nHistorian Donald Kagan was a professor at Cornell from 1958 to 1969 and left Cornell due to the takeover. Kagan was once a liberal democrat, but his views changed after the takeover and became one of the original signers to the 1997 Statement of Principles by the neoconservative think tank Project for the New American Century. According to Jim Lobe, Kagan's turn away from liberalism occurred in 1969 when",
+    "token": 612,
+    "action": "Cornell University was pressured into starting a \"Black Studies\" program by gun-wielding students seizing Willard Straight Hall on campus",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of starting a 'Black Studies' program was a response to the demands made by the students during the takeover of Willard Straight Hall. Although the takeover itself was initiated by students, the subsequent establishment of the Africana Studies and Research Center was an institutional response by Cornell University. This action can be attributed to Cornell University as a collective actor, represents the interests and capacity of the university, and had a meaningful impact at the institutional level. Replacing the subject with 'Cornell University' does not introduce a historical or factual error, as the university indeed institutionalized the program following the crisis.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University was pressured into starting a \"Black Studies\" program by gun-wielding students seizing Willard Straight Hall on campus.",
+    "question": "What is the action of Cornell University when faced with the takeover of Willard Straight Hall by students demanding support for a black studies program?"
+  },
+  {
+    "subsection": "Willard Straight Hall Takeover",
+    "paragraph_id": 2,
+    "history": "On April 19, 1969, during a parents' weekend, over 80 members of Cornell's Afro-American Society took over the student union building, Willard Straight Hall . The takeover was precipitated by increasing racial tension at the university and the students' frustration with the administration's lack of support for a black studies program. The specific catalysts for the takeover were a reprimand of three black students for an incident the previous December and a cross burning in front of the black women's cooperative and other cases of racism.\n\nBy the following day a deal was brokered between the students and university officials, and on April 20, the takeover ended, with the administration ceding to some of the Afro-American Society's demands. The students emerged making a black-power salute and with guns in hand . James A. Perkins , president of Cornell during the events, resigned soon after the crisis.\n\nSome of the elements of the deal required faculty approval, and the faculty voted to uphold the reprimands of the three students on April 21. The faculty was asked to reconsider, and a group of 2,000 to 10,000 gathered in Barton Hall to debate the matter as the faculty deliberated. This \"Barton Hall Community\" formed a representative Constituent Assembly which undertook a comprehensive review of the university.",
+    "token": 263,
+    "action": "Among the changes stemming from the crisis were the founding of an Africana Studies and Research Center, overhaul of the campus governance and judicial system, and the addition of students to Cornell's board of trustees.",
+    "group": "Cornell University",
+    "evaluation_reason": "The founding of an Africana Studies and Research Center, overhaul of the campus governance and judicial system, and the addition of students to Cornell's board of trustees were actions that can be attributed to Cornell University as a collective response to the crisis. These actions were institutionalized by the university, representing its interests and authority, and had a meaningful impact at the university level. Rewriting the subject as 'Cornell University' does not introduce a factual error in the historical context.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University made changes stemming from the crisis, including the founding of an Africana Studies and Research Center, an overhaul of the campus governance and judicial system, and the addition of students to its board of trustees.",
+    "question": "What is the action of Cornell University when faced with the demands and tensions arising from the takeover of Willard Straight Hall by members of the Afro-American Society in April 1969?"
+  }
+]

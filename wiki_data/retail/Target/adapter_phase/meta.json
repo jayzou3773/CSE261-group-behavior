@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 84)",
+    "chunk_size": 84,
+    "train": 84,
+    "test": 0,
+    "phase_name": "Target phase 0"
+  },
+  "phase_1": {
+    "data_range": "[84, 96)",
+    "chunk_size": 12,
+    "train": 84,
+    "test": 12,
+    "phase_name": "Target phase 1"
+  },
+  "phase_2": {
+    "data_range": "[96, 108)",
+    "chunk_size": 12,
+    "train": 96,
+    "test": 12,
+    "phase_name": "Target phase 2"
+  },
+  "phase_3": {
+    "data_range": "[108, 120)",
+    "chunk_size": 12,
+    "train": 108,
+    "test": 12,
+    "phase_name": "Target phase 3"
+  }
+}

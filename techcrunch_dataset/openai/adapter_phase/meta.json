@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "date_range": "2025-01-01 ~ 2025-03-31",
+    "train": 63,
+    "test": 43,
+    "total": 106,
+    "phase_name": "openai (2025-01-01 ~ 2025-03-31)"
+  },
+  "phase_1": {
+    "date_range": "2025-03-31 ~ 2025-07-29",
+    "train": 63,
+    "test": 43,
+    "total": 106,
+    "phase_name": "openai (2025-03-31 ~ 2025-07-29)"
+  },
+  "phase_2": {
+    "date_range": "2025-07-29 ~ 2025-11-06",
+    "train": 63,
+    "test": 42,
+    "total": 105,
+    "phase_name": "openai (2025-07-29 ~ 2025-11-06)"
+  },
+  "phase_3": {
+    "date_range": "2025-11-06 ~ 2026-03-01",
+    "train": 63,
+    "test": 42,
+    "total": 105,
+    "phase_name": "openai (2025-11-06 ~ 2026-03-01)"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "subsection": "Post-founders (1906–1941)",
+    "paragraph_id": 0,
+    "history": "The year after Jane Stanford's death, the 1906 San Francisco earthquake damaged parts of the campus and caused new financial and structural problems, though only two people on campus were killed. Some of the early construction, especially from the second phase between Leland Stanford's death in 1893 and Jane Stanford's death in 1905, was destroyed by the earthquake.",
+    "token": 74,
+    "action": "The university retains the Quad, part of the Museum, the old Chemistry Building, and Encina Hall.",
+    "group": "Stanford University",
+    "evaluation_reason": "The action of retaining the Quad, part of the Museum, the old Chemistry Building, and Encina Hall can be reasonably attributed to Stanford University as a collective actor. It represents the interests and authority of the university, likely involving decisions made by the university's administration or governing bodies. The action has a meaningful impact at the institutional level, as it pertains to the preservation of significant parts of the campus. Rewriting the subject as 'Stanford University' does not introduce a historical or factual error, as it aligns with the university's efforts to maintain its infrastructure after the earthquake.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Stanford University retains the Quad, part of the Museum, the old Chemistry Building, and Encina Hall.",
+    "question": "What is the action of Stanford University when faced with the aftermath of the 1906 San Francisco earthquake, considering the damage to the campus and the historical context of construction phases?"
+  },
+  {
+    "subsection": "Post-founders (1906–1941)",
+    "paragraph_id": 0,
+    "history": "The year after Jane Stanford's death, the 1906 San Francisco earthquake damaged parts of the campus and caused new financial and structural problems, though only two people on campus were killed. Some of the early construction, especially from the second phase between Leland Stanford's death in 1893 and Jane Stanford's death in 1905, was destroyed by the earthquake.  The earthquake destroyed parts of the Main Quad, including the original iteration of Memorial Church and the gate that first marked the entrance of the school, as well as a partially built main library.",
+    "token": 112,
+    "action": "Rebuilding on a somewhat less grandiose scale began immediately.",
+    "group": "Stanford University",
+    "evaluation_reason": "The rebuilding efforts after the 1906 earthquake can be reasonably attributed to Stanford University as a collective actor, as it involved the institution's decision-making and resources. The action represents the interests and capacity of Stanford University to restore its campus, and it had a meaningful impact on the university as a whole. Rewriting the subject as 'Stanford University began rebuilding on a somewhat less grandiose scale' does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Stanford University began rebuilding on a somewhat less grandiose scale immediately.",
+    "question": "What is the action of Stanford University when the 1906 San Francisco earthquake caused damage to the campus and created financial and structural problems?"
+  },
+  {
+    "subsection": "Post-founders (1906–1941)",
+    "paragraph_id": 1,
+    "history": "The year after Jane Stanford's death, the 1906 San Francisco earthquake damaged parts of the campus and caused new financial and structural problems, though only two people on campus were killed. Some of the early construction, especially from the second phase between Leland Stanford's death in 1893 and Jane Stanford's death in 1905, was destroyed by the earthquake. The university retains the Quad, part of the Museum , the old Chemistry Building , and Encina Hall . The earthquake destroyed parts of the Main Quad, including the original iteration of Memorial Church and the gate that first marked the entrance of the school, as well as a partially built main library. Rebuilding on a somewhat less grandiose scale began immediately.",
+    "token": 144,
+    "action": "In 1908 the university acquired the already existing Cooper Medical College in San Francisco and it became the Stanford University Department of Medicine though it remained in San Francisco until the late 1950s.",
+    "group": "Stanford University",
+    "evaluation_reason": "The acquisition of Cooper Medical College and its transformation into the Stanford University Department of Medicine can be reasonably attributed to Stanford University as a collective actor. It represents the interests and authority of the university, having a meaningful impact on its development and expansion. Rewriting the action with Stanford University as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1908, Stanford University acquired the already existing Cooper Medical College in San Francisco, and it became the Stanford University Department of Medicine, though it remained in San Francisco until the late 1950s.",
+    "question": "What is the action of Stanford University when faced with the aftermath of the 1906 San Francisco earthquake and the need to address new financial and structural challenges?"
+  },
+  {
+    "subsection": "Post-founders (1906–1941)",
+    "paragraph_id": 2,
+    "history": "The year after Jane Stanford's death, the 1906 San Francisco earthquake damaged parts of the campus and caused new financial and structural problems, though only two people on campus were killed. Some of the early construction, especially from the second phase between Leland Stanford's death in 1893 and Jane Stanford's death in 1905, was destroyed by the earthquake. The university retains the Quad, part of the Museum , the old Chemistry Building , and Encina Hall . The earthquake destroyed parts of the Main Quad, including the original iteration of Memorial Church and the gate that first marked the entrance of the school, as well as a partially built main library. Rebuilding on a somewhat less grandiose scale began immediately.\n\nIn 1908 the university acquired the already existing Cooper Medical College in San Francisco and it became the Stanford University Department of Medicine though it remained in San Francisco until the late 1950s. For the full story see History of Stanford Medicine .\n\nJordan, the first president, stepped down in 1913 and was succeeded for two years by John Casper Branner.",
+    "token": 217,
+    "action": "Branner was followed by Ray Lyman Wilbur, who was president from 1916 until 1943, except when he took leave to serve as Secretary of the Interior under President Herbert Hoover.",
+    "group": "Stanford University",
+    "evaluation_reason": "The candidate action describes the succession of Ray Lyman Wilbur as president of Stanford University, which is an institutional decision and action. It can be reasonably attributed to Stanford University as a collective actor, representing the interests and authority of the university. The action has a meaningful impact at the level of Stanford University, as it pertains to its leadership and governance. Replacing the subject with 'Stanford University' does not introduce a historical or factual error, as it would be consistent with the university's history of appointing presidents.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Stanford University was followed by Ray Lyman Wilbur, who was president from 1916 until 1943, except when he took leave to serve as Secretary of the Interior under President Herbert Hoover.",
+    "question": "What is the action of Stanford University when the first president, Jordan, steps down in 1913 and is succeeded by John Casper Branner for two years?"
+  },
+  {
+    "subsection": "Post-founders (1906–1941)",
+    "paragraph_id": 2,
+    "history": "The year after Jane Stanford's death, the 1906 San Francisco earthquake damaged parts of the campus and caused new financial and structural problems, though only two people on campus were killed. Some of the early construction, especially from the second phase between Leland Stanford's death in 1893 and Jane Stanford's death in 1905, was destroyed by the earthquake. The university retains the Quad, part of the Museum , the old Chemistry Building , and Encina Hall . The earthquake destroyed parts of the Main Quad, including the original iteration of Memorial Church and the gate that first marked the entrance of the school, as well as a partially built main library. Rebuilding on a somewhat less grandiose scale began immediately.\n\nIn 1908 the university acquired the already existing Cooper Medical College in San Francisco and it became the Stanford University Department of Medicine though it remained in San Francisco until the late 1950s. For the full story see History of Stanford Medicine .\n\nJordan, the first president, stepped down in 1913 and was succeeded for two years by John Casper Branner.  Hoover along with his wife, Lou Henry Hoover, were among the first graduates of Stanford. Herbert Hoover was also a trustee of the university.",
+    "token": 246,
+    "action": "The house they had built on campus as their own residence, Lou Henry Hoover House, became the university president's house after the death of Lou Henry Hoover in 1944.",
+    "group": "Stanford University",
+    "evaluation_reason": "The action of the Lou Henry Hoover House becoming the university president's house after Lou Henry Hoover's death can be attributed to Stanford University as it represents a decision made by the institution regarding its property. It was institutionalized by Stanford University as the official residence for its presidents, impacting the university at an organizational level. Replacing the subject with 'Stanford University' does not introduce a factual error, as the decision aligns with the university's administrative actions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Stanford University had the house built on campus as their own residence, Lou Henry Hoover House, which became the university president's house after the death of Lou Henry Hoover in 1944.",
+    "question": "What is the action of Stanford University regarding the residence on campus after the death of Lou Henry Hoover in 1944?"
+  }
+]

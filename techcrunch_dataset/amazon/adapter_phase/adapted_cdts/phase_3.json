@@ -1,0 +1,91 @@
+{
+  "statements": [
+    "Amazon expands its infrastructure to support technological needs and market growth.",
+    "Amazon integrates complementary technologies to strengthen its products and services.",
+    "Amazon leverages technology and AI to improve operational efficiency and customer satisfaction.",
+    "Amazon invests in AI infrastructure to strengthen its technological capabilities.",
+    "Amazon explores innovations to enhance delivery efficiency and safety.",
+    "Amazon integrates AI features into its products to enhance home security and convenience."
+  ],
+  "gates": [
+    "Is there a significant increase in demand for cloud services or AI technology that might influence Amazon's next action?",
+    "Are there competitive pressures or existing investments from other tech companies that might trigger Amazon's next action?",
+    "Is Amazon exploring new technologies or innovations that might enhance delivery operations?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Amazon invests in regions with growing demand for cloud and AI services."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Amazon may prioritize entering or expanding in markets with high growth potential.",
+        "Amazon actively integrates AI capabilities to improve user engagement.",
+        "Amazon invests in AI infrastructure to strengthen its technological capabilities.",
+        "Amazon explores the integration of AI technology into consumer wearables.",
+        "Amazon develops and tests new AI wearable devices to innovate in the AI and consumer electronics space.",
+        "Amazon increases its emphasis on AI to strengthen its position in the AI race.",
+        "Amazon expands its AI assistant Alexa+ with new integrations to enhance functionality and user engagement.",
+        "Amazon plans to leverage its extensive device footprint to support and promote Alexa+.",
+        "Amazon acquires AI wearable companies to enhance its consumer electronics offerings."
+      ],
+      "gates": [
+        "Are there existing partnerships or opportunities for collaboration that could trigger Amazon's next action?",
+        "Is there a regulatory or environmental challenge that might necessitate Amazon's next action?",
+        "Does the scene involve Amazon addressing competitive pressures in the AI market?",
+        "Is there a focus on improving user experience through AI integration?",
+        "Does the scene highlight Amazon's efforts to support third-party sellers with AI tools?"
+      ],
+      "children": [
+        {
+          "statements": [],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon might focus on enhancing its infrastructure to meet regulatory demands."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon frequently introduces new AI-driven services to expand its market presence.",
+            "Amazon plans to leverage its extensive device footprint to support and promote Alexa+.",
+            "Amazon adds new shopping-enabled features to Alexa+ to improve user engagement and shopping convenience.",
+            "Amazon is focusing on expanding its presence in the generative AI market by enhancing its AI assistant capabilities.",
+            "Amazon partners with automotive companies to integrate Alexa+ into vehicles."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon introduces AI-driven tools to optimize business operations."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon develops AI models to stay competitive in the AI landscape."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Amazon explores innovations to enhance delivery efficiency and safety.",
+        "Amazon considers building its own nationwide delivery network to ensure continued delivery capabilities."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

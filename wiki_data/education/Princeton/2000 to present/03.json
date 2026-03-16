@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "2000 to present",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In 2001, Princeton elected its first female president, Shirley M. Tilghman.",
+    "group": "Princeton University",
+    "evaluation_reason": "The election of Shirley M. Tilghman as the first female president of Princeton University satisfies all conditions: it can be attributed to the university as a collective actor (Attribution Test), it represents the interests and authority of the university (Successor Test), it has a meaningful impact at the university level (Evaluation Scope), and rewriting the action with Princeton University as the subject does not introduce a historical error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2001, Princeton University elected its first female president, Shirley M. Tilghman.",
+    "question": "What is the action of Princeton University when selecting a new leader in 2001?"
+  },
+  {
+    "subsection": "2000 to present",
+    "paragraph_id": 1,
+    "history": "In 2001, Princeton elected its first female president, Shirley M. Tilghman . Before retiring in 2012, Tilghman expanded financial aid offerings and conducted several major construction projects.\n\nPrinceton's 20th and current president Christopher Eisgruber was elected in 2013.",
+    "token": 60,
+    "action": "In 2017, Princeton University unveiled a large-scale public history and digital humanities investigation into its historical involvement with slavery called the Princeton & Slavery Project.",
+    "group": "Princeton University",
+    "evaluation_reason": "The Princeton & Slavery Project was a large-scale public history and digital humanities investigation unveiled by Princeton University. It can be reasonably attributed to the university as a collective actor, represents the interests and authority of the university, and has a meaningful impact at the university level. Rewriting the subject as Princeton University does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2017, Princeton University unveiled a large-scale public history and digital humanities investigation into its historical involvement with slavery called the Princeton & Slavery Project.",
+    "question": "What is the action of Princeton University when investigating its historical involvement with slavery in 2017?"
+  },
+  {
+    "subsection": "2000 to present",
+    "paragraph_id": 1,
+    "history": "In 2001, Princeton elected its first female president, Shirley M. Tilghman . Before retiring in 2012, Tilghman expanded financial aid offerings and conducted several major construction projects.\n\nPrinceton's 20th and current president Christopher Eisgruber was elected in 2013.",
+    "token": 60,
+    "action": "The project saw the publication of hundreds of primary sources, 80 scholarly essays, a scholarly conference, a series of short plays, and an art project.",
+    "group": "Princeton University",
+    "evaluation_reason": "The candidate action involves the publication of primary sources, scholarly essays, a conference, plays, and an art project, which are activities that can reasonably be attributed to Princeton University as a collective entity. These actions likely represent the interests and capacities of the university, suggesting they were institutionalized or supported by the university. The scope of these actions impacts the university as a whole, contributing to its academic and cultural output. Replacing the subject with 'Princeton University' does not introduce a historical or factual error, as such activities align with the university's mission and history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University saw the publication of hundreds of primary sources, 80 scholarly essays, a scholarly conference, a series of short plays, and an art project.",
+    "question": "What is the action of Princeton University when reflecting on its historical developments and leadership transitions?"
+  },
+  {
+    "subsection": "2000 to present",
+    "paragraph_id": 1,
+    "history": "In 2001, Princeton elected its first female president, Shirley M. Tilghman . Before retiring in 2012, Tilghman expanded financial aid offerings and conducted several major construction projects.\n\nPrinceton's 20th and current president Christopher Eisgruber was elected in 2013.",
+    "token": 60,
+    "action": "In April 2018, university trustees announced that they would name two public spaces for James Collins Johnson and Betsey Stockton, enslaved people who lived and worked on Princeton's campus and whose stories were publicized by the project.",
+    "group": "Princeton University",
+    "evaluation_reason": "The action of naming public spaces for James Collins Johnson and Betsey Stockton was announced by university trustees, indicating it was a decision made by Princeton University as a collective entity. This action aligns with the university's interests and authority, and it has a meaningful impact on the university by acknowledging and integrating its historical context into its public spaces. Replacing the subject with Princeton University does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In April 2018, Princeton University announced that they would name two public spaces for James Collins Johnson and Betsey Stockton, enslaved people who lived and worked on Princeton's campus and whose stories were publicized by the project.",
+    "question": "What is the action of Princeton University when acknowledging the historical contributions of individuals who were enslaved on its campus?"
+  }
+]

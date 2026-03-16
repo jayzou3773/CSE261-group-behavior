@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "2007–08: New management",
+    "paragraph_id": 0,
+    "history": "In the December 2007 election, Muñoz did not run, and the candidate he supported lost to the opposition.",
+    "token": 25,
+    "action": "New club president Walter Gisande hired former player Guillermo Sanguinetti as team coach and tried to convince former players, notably Diego Alonso and Guillermo Barros Schelotto, to return to Gimnasia.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The actions of hiring a coach and attempting to bring back former players are typical activities of a football club's management and can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective entity. These actions represent the interests and authority of the club, have a meaningful impact on the club's operations, and do not introduce any historical or factual errors when attributed to the club.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) hired former player Guillermo Sanguinetti as team coach and tried to convince former players, notably Diego Alonso and Guillermo Barros Schelotto, to return to Gimnasia.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they need to strengthen their team after a significant leadership change in December 2007?"
+  },
+  {
+    "subsection": "2007–08: New management",
+    "paragraph_id": 1,
+    "history": "In the December 2007 election, Muñoz did not run, and the candidate he supported lost to the opposition. New club president Walter Gisande hired former player Guillermo Sanguinetti as team coach and tried to convince former players, notably Diego Alonso and Guillermo Barros Schelotto , to return to Gimnasia. Only Alonso, who was playing in China , made the leap.\n\nSanguinetti quit after a string of bad results that left Gimnasia in serious danger of relegation.",
+    "token": 103,
+    "action": "Under new coach Leonardo Madelón, team results improved markedly,",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action refers to the improvement of team results under the new coach Leonardo Madelón. This action can be attributed to Club de Gimnasia y Esgrima La Plata as a collective actor since the hiring of a new coach is a decision made by the club's management, representing the club's interests and authority. The action of hiring a new coach and the subsequent improvement in team results have a meaningful impact on the club as a whole, not just on an individual. Replacing the subject with Club de Gimnasia y Esgrima La Plata does not introduce any factual errors in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Under new coach Leonardo Madelón, Club de Gimnasia y Esgrima La Plata's team results improved markedly,",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when faced with a string of bad results and the resignation of coach Guillermo Sanguinetti, leaving the team in serious danger of relegation?"
+  },
+  {
+    "subsection": "2007–08: New management",
+    "paragraph_id": 2,
+    "history": "In the December 2007 election, Muñoz did not run, and the candidate he supported lost to the opposition. New club president Walter Gisande hired former player Guillermo Sanguinetti as team coach and tried to convince former players, notably Diego Alonso and Guillermo Barros Schelotto , to return to Gimnasia. Only Alonso, who was playing in China , made the leap.\n\nSanguinetti quit after a string of bad results that left Gimnasia in serious danger of relegation. Under new coach Leonardo Madelón , team results improved markedly, and as of the beginning of the 2009 Clausura tournament, Gimnasia is better positioned to stay in the Primera level.",
+    "token": 143,
+    "action": "The new management also campaigned for a return to its traditional ground at El Bosque.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The campaign for a return to its traditional ground at El Bosque can be attributed to the new management of Club de Gimnasia y Esgrima La Plata, representing the club as a collective entity. This action aligns with the club's interests and has a meaningful impact on the club's operations and identity. Replacing the subject with the club's name does not introduce any factual errors, as it is consistent with the club's history and objectives.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) also campaigned for a return to its traditional ground at El Bosque.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they are seeking to reconnect with their roots and heritage?"
+  },
+  {
+    "subsection": "2007–08: New management",
+    "paragraph_id": 3,
+    "history": "In the December 2007 election, Muñoz did not run, and the candidate he supported lost to the opposition. New club president Walter Gisande hired former player Guillermo Sanguinetti as team coach and tried to convince former players, notably Diego Alonso and Guillermo Barros Schelotto , to return to Gimnasia. Only Alonso, who was playing in China , made the leap.\n\nSanguinetti quit after a string of bad results that left Gimnasia in serious danger of relegation. Under new coach Leonardo Madelón , team results improved markedly, and as of the beginning of the 2009 Clausura tournament, Gimnasia is better positioned to stay in the Primera level.\n\nThe new management also campaigned for a return to its traditional ground at El Bosque . Starting April 2008, the stadium underwent a structural engineering evaluation after all security measures requested by authorities were put in place. In June 2008, Gimnasia was allowed to play again at El Bosque ; the return took place in a match against Lanús, the last game of the Clausura 2008 championship. Mayor Pablo Bruera has indicated that the city will let Gimnasia buy or lease some city-owned lands for erecting a sports complex.",
+    "token": 257,
+    "action": "Gimnasia y Esgrima secured promotion to Primera División in May, 2013, after defeating Instituto de Córdoba by 2–0 with three fixtures remaining for the end of the championship.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of securing promotion to Primera División in May 2013 can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor, satisfying the Attribution Test. It represents the interests and capacity of the club, fulfilling the Successor Test. The promotion has a meaningful impact at the club level, meeting the Evaluation Scope. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football) does not introduce a historical or factual error, passing the Factual Consistency Test. All conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) secured promotion to Primera División in May 2013, after defeating Instituto de Córdoba by 2–0 with three fixtures remaining for the end of the championship.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they are in a position to secure a significant achievement in their league standings?"
+  }
+]

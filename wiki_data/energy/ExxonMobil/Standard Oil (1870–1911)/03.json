@@ -1,0 +1,62 @@
+[
+  {
+    "subsection": "Standard Oil (1870–1911)",
+    "paragraph_id": 1,
+    "history": "Both Exxon and Mobil were descendants of Standard Oil , established by John D. Rockefeller and partners in 1870 as the Standard Oil Company of Ohio. In 1882, it together with its affiliated companies was incorporated as the Standard Oil Trust with Standard Oil Company of New Jersey and Standard Oil Company of New York as its largest companies. The Anglo-American Oil Company was established in the United Kingdom in 1888. In 1890, Standard Oil, together with local ship merchants in Bremen established Deutsch-Amerikanische Petroleum Gesellschaft . In 1891, a sale branch for the Netherlands and Belgium, American Petroleum Company, was established in Rotterdam . At the same year, a sale branch for Italy, Società Italo Americana pel Petrolio , was established in Venice .\n\nThe Standard Oil Trust was dissolved under the Sherman Antitrust Act in 1892; however, it reemerged as the Standard Oil Interests.",
+    "token": 183,
+    "action": "In 1893, the Chinese and the whole Asian kerosene market was assigned to Standard Oil Company of New York in order to improve trade with the Asian counterparts.",
+    "group": "ExxonMobil",
+    "evaluation_reason": "The candidate action involves the assignment of the Asian kerosene market to Standard Oil Company of New York, which is a predecessor entity of ExxonMobil. This action can be attributed to the collective actions of the Standard Oil group, which later evolved into ExxonMobil. It represents the interests and authority of the company at that time, and has a meaningful impact at the organizational level. Replacing the subject with ExxonMobil does not introduce a historical error, as it reflects the continuity of the company's operations and market strategies.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1893, ExxonMobil was assigned the Chinese and the whole Asian kerosene market in order to improve trade with the Asian counterparts.",
+    "question": "What is the action of ExxonMobil when it was tasked with expanding its market presence in Asia in the late 19th century?"
+  },
+  {
+    "subsection": "Standard Oil (1870–1911)",
+    "paragraph_id": 1,
+    "history": "Both Exxon and Mobil were descendants of Standard Oil , established by John D. Rockefeller and partners in 1870 as the Standard Oil Company of Ohio. In 1882, it together with its affiliated companies was incorporated as the Standard Oil Trust with Standard Oil Company of New Jersey and Standard Oil Company of New York as its largest companies. The Anglo-American Oil Company was established in the United Kingdom in 1888. In 1890, Standard Oil, together with local ship merchants in Bremen established Deutsch-Amerikanische Petroleum Gesellschaft . In 1891, a sale branch for the Netherlands and Belgium, American Petroleum Company, was established in Rotterdam . At the same year, a sale branch for Italy, Società Italo Americana pel Petrolio , was established in Venice .\n\nThe Standard Oil Trust was dissolved under the Sherman Antitrust Act in 1892; however, it reemerged as the Standard Oil Interests.",
+    "token": 183,
+    "action": "In 1898, Standard Oil of New Jersey acquired controlling stake in Imperial Oil of Canada.",
+    "group": "ExxonMobil",
+    "evaluation_reason": "The action of Standard Oil of New Jersey acquiring a controlling stake in Imperial Oil of Canada in 1898 can be attributed to ExxonMobil as a collective actor because Standard Oil of New Jersey is a predecessor of Exxon, which later merged with Mobil to form ExxonMobil. This acquisition represents the interests and authority of what would become ExxonMobil, satisfying the Successor Test. The acquisition had a meaningful impact at the corporate level, influencing the company's operations in Canada. Rewriting the action with ExxonMobil as the subject does not introduce a historical error, as it aligns with the company's lineage and historical activities.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1898, ExxonMobil acquired controlling stake in Imperial Oil of Canada.",
+    "question": "What is the action of ExxonMobil when considering expansion opportunities in the Canadian oil market in 1898?"
+  },
+  {
+    "subsection": "Standard Oil (1870–1911)",
+    "paragraph_id": 1,
+    "history": "Both Exxon and Mobil were descendants of Standard Oil , established by John D. Rockefeller and partners in 1870 as the Standard Oil Company of Ohio. In 1882, it together with its affiliated companies was incorporated as the Standard Oil Trust with Standard Oil Company of New Jersey and Standard Oil Company of New York as its largest companies. The Anglo-American Oil Company was established in the United Kingdom in 1888. In 1890, Standard Oil, together with local ship merchants in Bremen established Deutsch-Amerikanische Petroleum Gesellschaft . In 1891, a sale branch for the Netherlands and Belgium, American Petroleum Company, was established in Rotterdam . At the same year, a sale branch for Italy, Società Italo Americana pel Petrolio , was established in Venice .\n\nThe Standard Oil Trust was dissolved under the Sherman Antitrust Act in 1892; however, it reemerged as the Standard Oil Interests.",
+    "token": 183,
+    "action": "In 1899, Standard Oil Company of New Jersey became the holding company for the Standard Oil Interests.",
+    "group": "ExxonMobil",
+    "evaluation_reason": "The candidate action involves the Standard Oil Company of New Jersey becoming the holding company for the Standard Oil Interests in 1899. This action can be attributed to ExxonMobil as a collective actor, as both Exxon and Mobil are descendants of Standard Oil. The action represents the interests and capacity of what would eventually become ExxonMobil, and it has a meaningful impact at the organizational level. Replacing the subject with ExxonMobil does not introduce a historical error, as it aligns with the company's lineage and evolution.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1899, ExxonMobil became the holding company for the Standard Oil Interests.",
+    "question": "What is the action of ExxonMobil when the Standard Oil Trust was dissolved under the Sherman Antitrust Act in 1892 and subsequently reemerged as the Standard Oil Interests?"
+  },
+  {
+    "subsection": "Scrutiny and litigation",
+    "paragraph_id": 0,
+    "history": "The Standard Oil Trust was dissolved under the Sherman Antitrust Act in 1892; however, it reemerged as the Standard Oil Interests.",
+    "token": 29,
+    "action": "In 1898, Standard Oil of New Jersey acquired controlling stake in Imperial Oil of Canada.",
+    "group": "ExxonMobil",
+    "evaluation_reason": "The action of Standard Oil of New Jersey acquiring a controlling stake in Imperial Oil of Canada in 1898 can be attributed to the corporate actions of Standard Oil, which is a predecessor of ExxonMobil. The acquisition represents the interests and capacity of the company at the time, and this action was part of the corporate strategy that was later absorbed into the history of ExxonMobil. Replacing the subject with ExxonMobil does not introduce a historical error, as ExxonMobil is a successor of Standard Oil of New Jersey.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1898, ExxonMobil acquired controlling stake in Imperial Oil of Canada.",
+    "question": "What is the action of ExxonMobil when the Standard Oil Trust reemerges as the Standard Oil Interests after its dissolution under the Sherman Antitrust Act?"
+  },
+  {
+    "subsection": "Scrutiny and litigation",
+    "paragraph_id": 0,
+    "history": "The Standard Oil Trust was dissolved under the Sherman Antitrust Act in 1892; however, it reemerged as the Standard Oil Interests.",
+    "token": 29,
+    "action": "In 1899, Standard Oil Company of New Jersey became the holding company for the Standard Oil Interests.",
+    "group": "ExxonMobil",
+    "evaluation_reason": "The candidate action involves the Standard Oil Company of New Jersey becoming the holding company for the Standard Oil Interests in 1899. This action can be attributed to the collective entity that would eventually become ExxonMobil, as the Standard Oil Company of New Jersey is a direct predecessor of ExxonMobil. The action represents the interests and authority of the entity that evolved into ExxonMobil, and it had a significant impact on the corporate structure that would later become ExxonMobil. Replacing the subject with ExxonMobil does not introduce a historical error, as this action is part of the company's historical evolution.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1899, ExxonMobil became the holding company for the Standard Oil Interests.",
+    "question": "What is the action of ExxonMobil when the Standard Oil Trust was dissolved and later reemerged as the Standard Oil Interests?"
+  }
+]

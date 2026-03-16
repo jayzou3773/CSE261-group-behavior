@@ -1,0 +1,28 @@
+[
+  {
+    "subsection": "2000s",
+    "paragraph_id": 6,
+    "history": "The WB began broadcasting in high-definition in September 2002, offering a total of five hours of prime time shows in the format for the 2002–03 season. The initial lineup of shows presented in HD included Family Affair, Everwood, Reba and Smallville. Michigan J. Frog was the official mascot of the network from its inception in 1995 until 2005. Before the beginning of Savannah, for example, the frog would sing a short monologue suggesting that \"[t]here's more comedy for the family Wednesday nights\" and that kids should go to bed, meaning that the show coming on would be for mature audiences only. In later shows like Buffy the Vampire Slayer and Angel, the announcer would present a TV-PG disclaimer, though the frog still appeared as a neon sign. The head of programming for The WB, David Janollari, stated that \"[Michigan] was a symbol that perpetuated the young teen feel of the network. That's not the image we [now] want to put out to our audience.\" This would be the final season of broadcasting for both UPN and The WB. They would merge to form The CW next season. The book Season Finale suggests many reasons for the demise of The WB, including founder Jamie Kellner 's departure, the lack of owned and operated stations, a failure to develop many new hits after 2002, Time Warner 's decision to merge with America Online and allowing Buffy the Vampire Slayer to move from The WB to UPN for its last two seasons.",
+    "token": 541,
+    "action": "This was followed by the studio credits for the pilot of Dawson's Creek; the credits for the other three pilots that aired were shown in The WB's standardized credits format.",
+    "group": "The WB",
+    "evaluation_reason": "The action of showing studio credits for the pilot of Dawson's Creek and using standardized credits for other pilots can be attributed to The WB as a collective decision regarding how they presented their programming. This action represents the interests and authority of The WB in maintaining a consistent presentation format for their final broadcast. It has a meaningful impact at the network level as it pertains to how The WB chose to conclude its operations. Rewriting the subject as The WB does not introduce any historical or factual errors, as it aligns with the network's decision-making process for its final broadcast.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The WB followed this with the studio credits for the pilot of Dawson's Creek; the credits for the other three pilots that aired were shown in The WB's standardized credits format.",
+    "question": "What is the action of The WB when concluding the broadcast of The Night of Favorites and Farewells with the pilot episode of Dawson's Creek?",
+    "event_id": "The_WB_0024"
+  },
+  {
+    "subsection": "Background",
+    "paragraph_id": 1,
+    "history": "With the success with Fox, several other media companies started to enter the broadcasting world in the 1990s to create the fifth commercial broadcast network that would allow a station to brand itself better and to stand out amongst the increasing number of television channels, particularly cable networks. Chris-Craft Industries subsidiary United Television and Warner Bros. Television Distribution jointly launched the Prime Time Entertainment Network , a consortium created in attempt at creating a new \"fifth network,\" in September 1993. By early 1994, PTEN, Spelling Premiere Network , Universal Family Network , and proposed networks in development from Time Warner and Paramount Television were being shopped to prospective stations, alongside syndicated blocks such as Buena Vista Television 's The Disney Afternoon and MCA /Universal's Action Pack . Spelling Premiere Network would launch in August 1994. All American Television considered launching a first-run movie network with 22 movies by November 1994.\n\nChris-Craft/United Television then partnered with Paramount to create the United Paramount Network, which launched in January 1995.",
+    "token": 210,
+    "action": "Warner Bros. parent Time Warner then formed a partnership with the Tribune Company to create The WB, which also launched less than a week after UPN made its debut.",
+    "group": "The WB",
+    "evaluation_reason": "The candidate action of forming a partnership with the Tribune Company to create The WB can be attributed to The WB as a collective actor since it was a strategic move by Warner Bros. parent Time Warner, representing the interests and authority of The WB. This action was institutionalized by The WB as it was part of its launch strategy. The action had a meaningful impact at the level of The WB, as it was crucial for its establishment and competitive positioning in the broadcasting world. Rewriting the subject as The WB does not introduce a historical or factual error, as The WB was indeed created through this partnership.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The WB was created through a partnership between Warner Bros. parent Time Warner and the Tribune Company, and it also launched less than a week after UPN made its debut.",
+    "question": "What is the action of The WB when several media companies, including Chris-Craft/United Television and Paramount, are entering the broadcasting world to establish a new commercial broadcast network in the 1990s?",
+    "event_id": "The_WB_0025"
+  }
+]

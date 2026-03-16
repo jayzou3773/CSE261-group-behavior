@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 74)",
+    "chunk_size": 74,
+    "train": 74,
+    "test": 0,
+    "phase_name": "The_Beatles phase 0"
+  },
+  "phase_1": {
+    "data_range": "[74, 85)",
+    "chunk_size": 11,
+    "train": 74,
+    "test": 11,
+    "phase_name": "The_Beatles phase 1"
+  },
+  "phase_2": {
+    "data_range": "[85, 96)",
+    "chunk_size": 11,
+    "train": 85,
+    "test": 11,
+    "phase_name": "The_Beatles phase 2"
+  },
+  "phase_3": {
+    "data_range": "[96, 107)",
+    "chunk_size": 11,
+    "train": 96,
+    "test": 11,
+    "phase_name": "The_Beatles phase 3"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "statements": [
+    "Google adjusts its practices in response to legal and regulatory challenges, including negotiating settlements and appealing rulings.",
+    "Google invests in technologies that support its goals in AI and sustainability, such as geothermal energy projects and carbon removal initiatives.",
+    "Google frequently innovates and expands its capabilities to maintain competitiveness, such as enhancing its Gemini AI chatbot and integrating it into products like Google Calendar and GM vehicles.",
+    "Google consistently updates its features to improve security and user experience, including testing new search features.",
+    "Google integrates AI to provide personalized and interactive user experiences.",
+    "Google updates its AI models and features to align with market trends and competitive pressures.",
+    "Google prioritizes strategic positioning in competitive markets, including resolving disputes with content providers.",
+    "Google enhances user engagement by integrating AI across its platforms, such as Search, Photos, and Gmail.",
+    "Google strategically expands its AI offerings in emerging markets like India, including partnerships to foster early-stage AI startups.",
+    "Google forms partnerships with local companies to enhance market penetration in key regions.",
+    "Google strengthens its cybersecurity capabilities through strategic acquisitions and investments, such as acquiring cloud security companies.",
+    "Google expands AI-powered features to more countries and languages to increase its global reach.",
+    "Google focuses on enhancing its AI models to minimize hallucinations in complex tasks, crucial for long-running agentic tasks."
+  ],
+  "gates": [
+    "Is Google involved in partnerships or collaborations to enhance its AI capabilities?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Google forms strategic partnerships to leverage expertise in AI development.",
+        "Google collaborates with local telecom providers to offer AI services in emerging markets.",
+        "Google partners with major companies to develop and support sustainable energy solutions."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

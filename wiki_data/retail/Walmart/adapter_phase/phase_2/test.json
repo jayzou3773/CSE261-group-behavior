@@ -1,0 +1,67 @@
+[
+  {
+    "subsection": "1980s and 1990s",
+    "paragraph_id": 19,
+    "history": "The supercenter concept features everything contained in an average Walmart discount store, in addition to a tire and oil change shop, optical center, one-hour photo processing lab, portrait studio, and numerous alcove shops such as banks, cellular telephone stores, hair and nail salons, video rental stores, and fast-food outlets. though it did not outsell K-Mart and Sears in terms of value of items purchased until late 1990 or early 1991. The Walmart Visitor Center also opened this year on the site of Sam Walton's original store. The 1990s saw an era of furious growth on an unprecedented scale and the incorporation of several new ideas and technology into the business. In 1990, US sales had quadrupled to $32 billion over the previous five years and 1991 also saw the launch of the Sam's American Choice brand of products \"Made in America\" initiative, to stimulate American suppliers to produce more products and lower the price. On March 17, 1992, US President George H. W. Bush presented Sam Walton with the Presidential Medal of Freedom. Walton died on April 5, 1992. His eldest son, S. Robson Walton, succeeded him as chairman of the corporate board of directors, on April 7, 1992. Their stores also achieved the billion-dollar sales mark in one week in December 1993. In 1994, the National Advertising Review Board challenged the Walmart slogan, \"Always the low price. Always,\" contending that it implied that Walmart's prices were always the lowest and could mislead some shoppers. By 1995, Walmart had 1,995 discount stores, 239 Supercenters, 433 SAM'S CLUBS and 276 international stores with sales at $93.6 billion and 675,000 associates. In 1996, a Walmart location in Dickson City, Pennsylvania closed after the building was damaged by a boulder, it was temporarily relocated to a former Jamesway store in Taylor, Pennsylvania in 1997.. The site was purchased by the neighboring Wegmans and demolished in 2016. Neighborhood Market stores are predominantly grocery stores, and are intended to attract customers with easier parking, less crowded aisles, and quicker checkout compared to an average grocery store.",
+    "token": 972,
+    "action": "The Asda chain in the United Kingdom became a subsidiary in 1999.",
+    "group": "Walmart",
+    "evaluation_reason": "The acquisition of the Asda chain in the United Kingdom can be reasonably attributed to Walmart as a collective actor, as it represents a strategic business decision made by the company. This action aligns with Walmart's interests and expansion strategy, and it has a meaningful impact at the corporate level, contributing to Walmart's international growth. Replacing the subject with Walmart in the historical context does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart made the Asda chain in the United Kingdom a subsidiary in 1999.",
+    "question": "What is the action of Walmart when expanding its international presence in the United Kingdom in 1999?",
+    "event_id": "Walmart_0038"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 1,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado , which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.",
+    "token": 53,
+    "action": "In March 2006, Walmart sought to appeal to a more affluent demographic, with the opening of a new supercenter in Plano, Texas, at the corner of Park Blvd. and the Dallas North Tollway which was intended to compete against stores that some viewed as more upscale and appealing.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of opening a new supercenter in Plano, Texas, to appeal to a more affluent demographic can be reasonably attributed to Walmart as a collective actor, as it aligns with their strategic business decisions. It represents the interests and capacity of Walmart and has a meaningful impact at the corporate level. Replacing the subject with Walmart does not introduce any factual errors in the context of the company's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In March 2006, Walmart sought to appeal to a more affluent demographic, with the opening of a new supercenter in Plano, Texas, at the corner of Park Blvd. and the Dallas North Tollway which was intended to compete against stores that some viewed as more upscale and appealing.",
+    "question": "What is the action of Walmart when they aim to attract a more affluent customer base following their experimental store designs in late 2005?",
+    "event_id": "Walmart_0039"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 1,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado , which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.",
+    "token": 53,
+    "action": "The new store features wooden floors, wider aisles, a sushi bar, a coffee/sandwich shop, a Subway, and higher-end items such as microbrew beer, expensive wines, and high-end electronics.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action describes features of a new store that align with Walmart's strategy of experimenting with store designs and offerings, similar to the experimental stores in McKinney and Aurora. These features can be reasonably attributed to Walmart as a collective actor, represent the interests and authority of Walmart, and have a meaningful impact at the corporate level. Replacing the subject with Walmart does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart features wooden floors, wider aisles, a sushi bar, a coffee/sandwich shop, a Subway, and higher-end items such as microbrew beer, expensive wines, and high-end electronics.",
+    "question": "What is the action of Walmart when designing experimental stores in McKinney, Texas, and Aurora, Colorado, with features like wind turbines and photovoltaic solar panels?",
+    "event_id": "Walmart_0040"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 2,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado, which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens. The exterior sports the less-common hunter green background behind the Walmart letters instead of the trademark blue. In response to the popularity of organic food supermarkets, such as Whole Foods and Wild Oats,",
+    "token": 192,
+    "action": "Walmart announced plans in May 2006, to increase the amount of organic food available in its stores.",
+    "group": "Walmart",
+    "evaluation_reason": "The action to increase the amount of organic food available in Walmart stores can be reasonably attributed to Walmart as a collective actor, as it was announced by the company. It represents the interests and capacity of Walmart to appeal to a more affluent demographic and respond to market trends. The action has a meaningful impact at the company level, as it involves changes in product offerings across stores. Replacing the subject with Walmart does not introduce any factual errors in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart announced plans in May 2006 to increase the amount of organic food available in its stores.",
+    "question": "What is the action of Walmart when responding to the growing popularity of organic food supermarkets like Whole Foods and Wild Oats?",
+    "event_id": "Walmart_0041"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 2,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado, which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens. The exterior sports the less-common hunter green background behind the Walmart letters instead of the trademark blue. In response to the popularity of organic food supermarkets, such as Whole Foods and Wild Oats,",
+    "token": 192,
+    "action": "They announced that both conventionally grown and organic versions of certain products would be available, and the price of organic versions would not be more than 10% over the price of conventionally grown products.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of offering both conventionally grown and organic versions of certain products at a price not more than 10% over the conventionally grown products can be reasonably attributed to Walmart as a collective actor. This action aligns with Walmart's broader strategy to appeal to more affluent demographics and respond to the popularity of organic food supermarkets. It represents the interests and capacity of Walmart, as it was likely a strategic decision made at the corporate level to enhance their product offerings and competitiveness. The action has a meaningful impact at the level of Walmart, as it affects their product pricing and availability strategy across stores. Replacing the subject with Walmart does not introduce any historical or factual errors, as it fits within the context of Walmart's efforts to expand their market appeal and product offerings.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart announced that both conventionally grown and organic versions of certain products would be available, and the price of organic versions would not be more than 10% over the price of conventionally grown products.",
+    "question": "What is the action of Walmart when responding to the growing popularity of organic food supermarkets like Whole Foods and Wild Oats?",
+    "event_id": "Walmart_0042"
+  }
+]

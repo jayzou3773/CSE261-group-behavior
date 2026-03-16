@@ -1,0 +1,97 @@
+{
+  "statements": [
+    "Amazon expands its infrastructure to support technological needs and market growth.",
+    "Amazon integrates complementary technologies to strengthen its products and services.",
+    "Amazon leverages technology and AI to improve operational efficiency and customer satisfaction.",
+    "Amazon invests heavily in AI and robotics to enhance its product offerings and operational capabilities.",
+    "Amazon is working on creating a space-based internet network to compete with existing services like Starlink."
+  ],
+  "gates": [
+    "Is there a significant increase in demand for cloud services or AI technology that might influence Amazon's next action?",
+    "Are there competitive pressures or existing investments from other tech companies that might trigger Amazon's next action?",
+    "Is Amazon exploring new technologies or innovations that might enhance delivery operations?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Amazon invests in regions with growing demand for cloud and AI services.",
+        "Amazon plans to spend more than $100 billion on capital expenditures in 2025, primarily on AWS AI capabilities.",
+        "Amazon invests $4 billion to build an AWS infrastructure region in Chile."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Amazon may prioritize entering or expanding in markets with high growth potential.",
+        "Amazon actively integrates AI capabilities to improve user engagement.",
+        "Amazon invests in AI infrastructure to strengthen its technological capabilities.",
+        "Amazon develops AI-powered tools and models to maintain a competitive edge in the AI landscape.",
+        "Amazon expands its AI-narrated audiobook library through Audible.",
+        "Amazon rolls out short-form AI-powered audio product summaries for select items.",
+        "Amazon released a new generative AI-powered tool to help merchants improve their product listings.",
+        "Amazon rolled out Alexa+ to over 100,000 users.",
+        "Amazon launched Nova Premier, its most capable AI model yet.",
+        "Amazon launched a new R&D group focused on agentic AI and robotics.",
+        "Amazon announced major progress toward replacing warehouse workers with robots and is training workers to become robot technicians.",
+        "Amazon introduced advertisements on Prime Video in India."
+      ],
+      "gates": [
+        "Are there existing partnerships or opportunities for collaboration that could trigger Amazon's next action?",
+        "Is there a regulatory or environmental challenge that might necessitate Amazon's next action?",
+        "Does the scene involve Amazon addressing competitive pressures in the AI market?",
+        "Is there a focus on improving user experience through AI integration?",
+        "Does the scene highlight Amazon's efforts to support third-party sellers with AI tools?"
+      ],
+      "children": [
+        {
+          "statements": [],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon might focus on enhancing its infrastructure to meet regulatory demands.",
+            "Amazon establishes a new corporate presence in Germany to launch the AWS European Sovereign Cloud."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon frequently introduces new AI-driven services to expand its market presence.",
+            "Amazon unveiled a new generative AI model, Nova Sonic.",
+            "Amazon launched Nova Premier, its most capable AI model yet."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon introduces AI-driven tools to optimize business operations.",
+            "Amazon is developing an AI-powered code-generation tool codenamed 'Kiro'.",
+            "Amazon rolled out Alexa+ to over 100,000 users."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon develops AI models to stay competitive in the AI landscape.",
+            "Amazon expands its AI-narrated audiobook library through Audible."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Amazon explores innovations to enhance delivery efficiency and safety.",
+        "Amazon developed and deployed a new warehouse robot named Vulcan."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

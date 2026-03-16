@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 101)",
+    "chunk_size": 101,
+    "train": 101,
+    "test": 0,
+    "phase_name": "CR_Flamengo phase 0"
+  },
+  "phase_1": {
+    "data_range": "[101, 116)",
+    "chunk_size": 15,
+    "train": 101,
+    "test": 15,
+    "phase_name": "CR_Flamengo phase 1"
+  },
+  "phase_2": {
+    "data_range": "[116, 131)",
+    "chunk_size": 15,
+    "train": 116,
+    "test": 15,
+    "phase_name": "CR_Flamengo phase 2"
+  },
+  "phase_3": {
+    "data_range": "[131, 145)",
+    "chunk_size": 14,
+    "train": 131,
+    "test": 14,
+    "phase_name": "CR_Flamengo phase 3"
+  }
+}

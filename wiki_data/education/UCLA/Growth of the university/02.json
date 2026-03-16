@@ -1,0 +1,68 @@
+[
+  {
+    "subsection": "Growth of the university",
+    "paragraph_id": 0,
+    "history": "The first undergraduate classes on the new campus were held in 1929 with 5,500 students. Also in 1929, the Bruin and Trojan football teams met for the first time, with the Bruins losing 76–0.",
+    "token": 49,
+    "action": "The first building dedicated to housing was built in the early 1930s.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The construction of the first building dedicated to housing in the early 1930s can be attributed to the University of California, Los Angeles as a collective actor. This action likely represents the interests and capacity of the university to provide housing for its students, and it has a meaningful impact at the institutional level. Rewriting the subject as University of California, Los Angeles does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The first building dedicated to housing by the University of California, Los Angeles was built in the early 1930s."
+  },
+  {
+    "subsection": "Growth of the university",
+    "paragraph_id": 0,
+    "history": "The first undergraduate classes on the new campus were held in 1929 with 5,500 students. Also in 1929, the Bruin and Trojan football teams met for the first time, with the Bruins losing 76–0.  Titled Hershey Hall, the building was named after Almira Hershey, who willed $300,000 to UCLA to have the dorm built. The emergence of the Great Depression slowed down but did not halt UCLA's development.",
+    "token": 97,
+    "action": "A Southern section of the UC faculty Academic Senate was voted on in 1931 and organized in 1932.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The action of voting on and organizing a Southern section of the UC faculty Academic Senate can be reasonably attributed to UCLA as a collective actor, as it involves faculty members and represents the interests and authority of the university. It has a meaningful impact at the level of UCLA, as it pertains to the governance and organization of the faculty. Rewriting the subject as 'University of California, Los Angeles' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The University of California, Los Angeles voted on a Southern section of the UC faculty Academic Senate in 1931 and organized it in 1932."
+  },
+  {
+    "subsection": "Growth of the university",
+    "paragraph_id": 0,
+    "history": "The first undergraduate classes on the new campus were held in 1929 with 5,500 students. Also in 1929, the Bruin and Trojan football teams met for the first time, with the Bruins losing 76–0.  Titled Hershey Hall, the building was named after Almira Hershey, who willed $300,000 to UCLA to have the dorm built. The emergence of the Great Depression slowed down but did not halt UCLA's development.",
+    "token": 97,
+    "action": "In 1933, after intense lobbying by alumni, faculty, administration and community leaders, UCLA was permitted to award the master's degree, and in 1936, the doctorate, against continued resistance from Berkeley.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The action of UCLA being permitted to award the master's and doctorate degrees can be reasonably attributed to the collective efforts of UCLA as a whole, including alumni, faculty, administration, and community leaders. This action represents the interests and capacity of UCLA, and it had a significant impact on the university by expanding its academic offerings. Replacing the subject with UCLA does not introduce a historical error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1933, after intense lobbying by University of California, Los Angeles, faculty, administration, and community leaders, UCLA was permitted to award the master's degree, and in 1936, the doctorate, against continued resistance from Berkeley."
+  },
+  {
+    "subsection": "Growth of the university",
+    "paragraph_id": 3,
+    "history": "The first undergraduate classes on the new campus were held in 1929 with 5,500 students. Also in 1929, the Bruin and Trojan football teams met for the first time, with the Bruins losing 76–0. The first building dedicated to housing was built in the early 1930s. Titled Hershey Hall, the building was named after Almira Hershey , who willed $300,000 to UCLA to have the dorm built. The emergence of the Great Depression slowed down but did not halt UCLA's development. A Southern section of the UC faculty Academic Senate was voted on in 1931 and organized in 1932. In 1933, after intense lobbying by alumni, faculty, administration and community leaders, UCLA was permitted to award the master's degree , and in 1936, the doctorate , against continued resistance from Berkeley.\n\nThe UCLA student body in those years gained a radical reputation. In 1934, Provost Ernest Moore declared UCLA \"the worst hotbed of communism in the U.S\", and suspended five members of the ASUCLA student government for allegedly \"using their offices to assist the revolutionary activities of the National Student League, a Communist organization which has bedeviled the University for some months.\" The incident leading to this action was the student government's negotiation of a request by Celeste Strack , student member of the NSL, to hold a student forum on issues pertaining to the upcoming gubernatorial contest , after Moore had already refused her and requested ASCULA not to entertain her request. Over 3,000 students gathered to protest in Royce Quad, and a campus police officer, attempting to silence the speakers, was thrown into some bushes. The crowd dispersed before any arrests were made, and University President Robert Sproul later reinstated the students, but not before a vigilante group of 150 athletes calling themselves \"UCLA Americans\" had formed, pledging to \"purge the campus of radicals.\"\n\nIn 1934, UCLA received its first major bequest—still one of the most generous in its history—the William Andrews Clark Memorial Library . The rare books and manuscripts collection includes some of the world's largest collections of English literature, history, and fine printing.",
+    "token": 449,
+    "action": "The enrichment of the library and development of graduate studies allowed for additional colleges and professional schools at UCLA.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The enrichment of the library and development of graduate studies can be attributed to UCLA as a collective actor, as these actions were likely institutional efforts rather than the work of a single individual. These actions represent the interests and capacity of UCLA, as they align with the university's goals of expanding academic resources and programs. The impact is meaningful at the university level, as it allowed for the establishment of additional colleges and professional schools. Rewriting the action with UCLA as the subject does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The University of California, Los Angeles enriched the library and developed graduate studies, allowing for additional colleges and professional schools at UCLA."
+  },
+  {
+    "subsection": "Growth of the university",
+    "paragraph_id": 3,
+    "history": "The first undergraduate classes on the new campus were held in 1929 with 5,500 students. Also in 1929, the Bruin and Trojan football teams met for the first time, with the Bruins losing 76–0. The first building dedicated to housing was built in the early 1930s. Titled Hershey Hall, the building was named after Almira Hershey , who willed $300,000 to UCLA to have the dorm built. The emergence of the Great Depression slowed down but did not halt UCLA's development. A Southern section of the UC faculty Academic Senate was voted on in 1931 and organized in 1932. In 1933, after intense lobbying by alumni, faculty, administration and community leaders, UCLA was permitted to award the master's degree , and in 1936, the doctorate , against continued resistance from Berkeley.\n\nThe UCLA student body in those years gained a radical reputation. In 1934, Provost Ernest Moore declared UCLA \"the worst hotbed of communism in the U.S\", and suspended five members of the ASUCLA student government for allegedly \"using their offices to assist the revolutionary activities of the National Student League, a Communist organization which has bedeviled the University for some months.\" The incident leading to this action was the student government's negotiation of a request by Celeste Strack , student member of the NSL, to hold a student forum on issues pertaining to the upcoming gubernatorial contest , after Moore had already refused her and requested ASCULA not to entertain her request. Over 3,000 students gathered to protest in Royce Quad, and a campus police officer, attempting to silence the speakers, was thrown into some bushes. The crowd dispersed before any arrests were made, and University President Robert Sproul later reinstated the students, but not before a vigilante group of 150 athletes calling themselves \"UCLA Americans\" had formed, pledging to \"purge the campus of radicals.\"\n\nIn 1934, UCLA received its first major bequest—still one of the most generous in its history—the William Andrews Clark Memorial Library . The rare books and manuscripts collection includes some of the world's largest collections of English literature, history, and fine printing.",
+    "token": 449,
+    "action": "The College of Commerce was established in 1935.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The establishment of the College of Commerce in 1935 can be attributed to UCLA as a collective actor, representing the university's interests and capacity to expand its academic offerings. This action has a meaningful impact at the institutional level, contributing to the university's development and history. Rewriting the subject as 'University of California, Los Angeles established the College of Commerce in 1935' does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The University of California, Los Angeles established the College of Commerce in 1935."
+  },
+  {
+    "subsection": "Growth of the university",
+    "paragraph_id": 3,
+    "history": "The first undergraduate classes on the new campus were held in 1929 with 5,500 students. Also in 1929, the Bruin and Trojan football teams met for the first time, with the Bruins losing 76–0. The first building dedicated to housing was built in the early 1930s. Titled Hershey Hall, the building was named after Almira Hershey , who willed $300,000 to UCLA to have the dorm built. The emergence of the Great Depression slowed down but did not halt UCLA's development. A Southern section of the UC faculty Academic Senate was voted on in 1931 and organized in 1932. In 1933, after intense lobbying by alumni, faculty, administration and community leaders, UCLA was permitted to award the master's degree , and in 1936, the doctorate , against continued resistance from Berkeley.\n\nThe UCLA student body in those years gained a radical reputation. In 1934, Provost Ernest Moore declared UCLA \"the worst hotbed of communism in the U.S\", and suspended five members of the ASUCLA student government for allegedly \"using their offices to assist the revolutionary activities of the National Student League, a Communist organization which has bedeviled the University for some months.\" The incident leading to this action was the student government's negotiation of a request by Celeste Strack , student member of the NSL, to hold a student forum on issues pertaining to the upcoming gubernatorial contest , after Moore had already refused her and requested ASCULA not to entertain her request. Over 3,000 students gathered to protest in Royce Quad, and a campus police officer, attempting to silence the speakers, was thrown into some bushes. The crowd dispersed before any arrests were made, and University President Robert Sproul later reinstated the students, but not before a vigilante group of 150 athletes calling themselves \"UCLA Americans\" had formed, pledging to \"purge the campus of radicals.\"\n\nIn 1934, UCLA received its first major bequest—still one of the most generous in its history—the William Andrews Clark Memorial Library . The rare books and manuscripts collection includes some of the world's largest collections of English literature, history, and fine printing.",
+    "token": 449,
+    "action": "In 1939 the School of Education replaced the Teachers College, and the College of Applied Arts was established.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The establishment of the School of Education and the College of Applied Arts can be reasonably attributed to UCLA as a collective actor, representing the university's interests and capacity to expand and institutionalize its academic offerings. This action has a meaningful impact at the university level, as it reflects a structural change in its academic organization. Replacing the subject of the action with UCLA does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1939 the University of California, Los Angeles replaced the Teachers College with the School of Education, and the College of Applied Arts was established."
+  }
+]

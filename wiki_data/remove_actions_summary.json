@@ -1,0 +1,589 @@
+{
+  "base_dir": "data/unstructured-v3.0",
+  "group_filter": "",
+  "apply": true,
+  "min_action_chars": 12,
+  "total_groups": 72,
+  "total_action_hash_size": 8154,
+  "total_history_records_scanned": 17965,
+  "total_records_changed": 0,
+  "total_action_span_removals": 0,
+  "groups": [
+    {
+      "group": "aerospace/Airbus",
+      "files": 3,
+      "action_hash_size": 71,
+      "history_records_scanned": 142,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "aerospace/Boeing",
+      "files": 3,
+      "action_hash_size": 159,
+      "history_records_scanned": 318,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "aerospace/British_Caledonian",
+      "files": 3,
+      "action_hash_size": 279,
+      "history_records_scanned": 778,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "aerospace/Cubana_de_Aviación",
+      "files": 3,
+      "action_hash_size": 142,
+      "history_records_scanned": 405,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "aerospace/Delta",
+      "files": 3,
+      "action_hash_size": 85,
+      "history_records_scanned": 170,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "aerospace/United_Airlines",
+      "files": 3,
+      "action_hash_size": 148,
+      "history_records_scanned": 388,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "automotive/Alfa_Romeo",
+      "files": 3,
+      "action_hash_size": 191,
+      "history_records_scanned": 382,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "automotive/BMW",
+      "files": 5,
+      "action_hash_size": 100,
+      "history_records_scanned": 300,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "automotive/Chrysler",
+      "files": 3,
+      "action_hash_size": 150,
+      "history_records_scanned": 436,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "automotive/Ford",
+      "files": 3,
+      "action_hash_size": 67,
+      "history_records_scanned": 147,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "automotive/General_Motors",
+      "files": 3,
+      "action_hash_size": 168,
+      "history_records_scanned": 336,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "automotive/Lamborghini",
+      "files": 3,
+      "action_hash_size": 121,
+      "history_records_scanned": 310,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "automotive/Volkswagen",
+      "files": 3,
+      "action_hash_size": 117,
+      "history_records_scanned": 234,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/ABC",
+      "files": 3,
+      "action_hash_size": 189,
+      "history_records_scanned": 804,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/BBC",
+      "files": 3,
+      "action_hash_size": 104,
+      "history_records_scanned": 300,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/CBS",
+      "files": 3,
+      "action_hash_size": 208,
+      "history_records_scanned": 556,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/CNN",
+      "files": 3,
+      "action_hash_size": 101,
+      "history_records_scanned": 294,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/Cartoon_Network",
+      "files": 3,
+      "action_hash_size": 75,
+      "history_records_scanned": 150,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/Freeform",
+      "files": 3,
+      "action_hash_size": 71,
+      "history_records_scanned": 179,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/TBS",
+      "files": 3,
+      "action_hash_size": 71,
+      "history_records_scanned": 330,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/The_Australian_Broadcasting_Corporation",
+      "files": 3,
+      "action_hash_size": 143,
+      "history_records_scanned": 300,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/The_WB",
+      "files": 3,
+      "action_hash_size": 25,
+      "history_records_scanned": 66,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "broadcast/WGN_America",
+      "files": 3,
+      "action_hash_size": 50,
+      "history_records_scanned": 161,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "catering/Burger_King",
+      "files": 1,
+      "action_hash_size": 91,
+      "history_records_scanned": 91,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/Columbia",
+      "files": 1,
+      "action_hash_size": 77,
+      "history_records_scanned": 77,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/Cornell",
+      "files": 1,
+      "action_hash_size": 108,
+      "history_records_scanned": 108,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/GaTech",
+      "files": 1,
+      "action_hash_size": 128,
+      "history_records_scanned": 128,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/Harvard",
+      "files": 1,
+      "action_hash_size": 66,
+      "history_records_scanned": 66,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/IC",
+      "files": 1,
+      "action_hash_size": 38,
+      "history_records_scanned": 38,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/MIT",
+      "files": 1,
+      "action_hash_size": 46,
+      "history_records_scanned": 46,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/Nankai_University",
+      "files": 1,
+      "action_hash_size": 65,
+      "history_records_scanned": 65,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/Princeton",
+      "files": 1,
+      "action_hash_size": 42,
+      "history_records_scanned": 42,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/Stanford",
+      "files": 1,
+      "action_hash_size": 55,
+      "history_records_scanned": 54,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/THU",
+      "files": 1,
+      "action_hash_size": 32,
+      "history_records_scanned": 32,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/UCLA",
+      "files": 3,
+      "action_hash_size": 66,
+      "history_records_scanned": 158,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/UPenn",
+      "files": 1,
+      "action_hash_size": 49,
+      "history_records_scanned": 48,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "education/Yale",
+      "files": 1,
+      "action_hash_size": 44,
+      "history_records_scanned": 44,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "energy/ExxonMobil",
+      "files": 1,
+      "action_hash_size": 157,
+      "history_records_scanned": 157,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "entertainment/The_Beatles",
+      "files": 3,
+      "action_hash_size": 107,
+      "history_records_scanned": 214,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "entertainment/The_Rolling_Stones",
+      "files": 1,
+      "action_hash_size": 175,
+      "history_records_scanned": 175,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "game/Blizzard",
+      "files": 1,
+      "action_hash_size": 70,
+      "history_records_scanned": 70,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "game/MiHoYo",
+      "files": 1,
+      "action_hash_size": 96,
+      "history_records_scanned": 95,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "game/Nintendo",
+      "files": 1,
+      "action_hash_size": 200,
+      "history_records_scanned": 200,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "healthcare/CVS",
+      "files": 1,
+      "action_hash_size": 42,
+      "history_records_scanned": 42,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "museum/British_Museum",
+      "files": 3,
+      "action_hash_size": 72,
+      "history_records_scanned": 201,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "organization/IWW",
+      "files": 3,
+      "action_hash_size": 50,
+      "history_records_scanned": 100,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "organization/United_Nations",
+      "files": 3,
+      "action_hash_size": 41,
+      "history_records_scanned": 118,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "organization/the_Texas_Ranger_Division",
+      "files": 3,
+      "action_hash_size": 52,
+      "history_records_scanned": 104,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "retail/Target",
+      "files": 1,
+      "action_hash_size": 120,
+      "history_records_scanned": 120,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "retail/Walmart",
+      "files": 3,
+      "action_hash_size": 46,
+      "history_records_scanned": 92,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "social/Twitter",
+      "files": 1,
+      "action_hash_size": 56,
+      "history_records_scanned": 56,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Al_Ahly_SC",
+      "files": 3,
+      "action_hash_size": 144,
+      "history_records_scanned": 393,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Berliner_FC_Dynamo",
+      "files": 3,
+      "action_hash_size": 163,
+      "history_records_scanned": 326,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/CR_Flamengo",
+      "files": 3,
+      "action_hash_size": 145,
+      "history_records_scanned": 395,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/CR_Vasco_da_Gama",
+      "files": 3,
+      "action_hash_size": 211,
+      "history_records_scanned": 653,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Dallas_Cowboys",
+      "files": 3,
+      "action_hash_size": 203,
+      "history_records_scanned": 406,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Derry_City_F.C.",
+      "files": 3,
+      "action_hash_size": 97,
+      "history_records_scanned": 194,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/FC_Bayern_Munich",
+      "files": 3,
+      "action_hash_size": 104,
+      "history_records_scanned": 208,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Fluminense_FC",
+      "files": 3,
+      "action_hash_size": 423,
+      "history_records_scanned": 1203,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Formula 1",
+      "files": 1,
+      "action_hash_size": 29,
+      "history_records_scanned": 48,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/GELP",
+      "files": 3,
+      "action_hash_size": 79,
+      "history_records_scanned": 166,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Grêmio_FBPA",
+      "files": 3,
+      "action_hash_size": 185,
+      "history_records_scanned": 370,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/McLaren",
+      "files": 3,
+      "action_hash_size": 115,
+      "history_records_scanned": 516,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/NCAA",
+      "files": 3,
+      "action_hash_size": 34,
+      "history_records_scanned": 68,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/R.S.C._Anderlecht",
+      "files": 3,
+      "action_hash_size": 108,
+      "history_records_scanned": 216,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Real_Madrid_CF",
+      "files": 3,
+      "action_hash_size": 109,
+      "history_records_scanned": 218,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/Red_Bull_Racing",
+      "files": 3,
+      "action_hash_size": 134,
+      "history_records_scanned": 268,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/SE_Palmeiras",
+      "files": 3,
+      "action_hash_size": 274,
+      "history_records_scanned": 811,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "sports/UFC",
+      "files": 3,
+      "action_hash_size": 143,
+      "history_records_scanned": 286,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "technology/Apple",
+      "files": 5,
+      "action_hash_size": 181,
+      "history_records_scanned": 543,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "technology/Google",
+      "files": 4,
+      "action_hash_size": 109,
+      "history_records_scanned": 174,
+      "records_changed": 0,
+      "action_span_removals": 0
+    },
+    {
+      "group": "technology/Microsoft",
+      "files": 3,
+      "action_hash_size": 138,
+      "history_records_scanned": 276,
+      "records_changed": 0,
+      "action_span_removals": 0
+    }
+  ]
+}

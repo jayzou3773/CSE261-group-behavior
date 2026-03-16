@@ -1,0 +1,74 @@
+[
+  {
+    "subsection": "\"El Expreso\"",
+    "paragraph_id": 0,
+    "history": "During the 1933 Argentine championship,",
+    "token": 8,
+    "action": "Gimnasia y Esgrima made a great campaign with a team that achieved large victories at the beginning of the tournament.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of Gimnasia y Esgrima making a great campaign with a team that achieved large victories can be attributed to the collective effort of the club as a whole, satisfying the Attribution Test. It represents the interests and capacity of the club, satisfying the Successor Test. The action has a meaningful impact at the club level, satisfying the Evaluation Scope. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football) does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) made a great campaign with a team that achieved large victories at the beginning of the tournament.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they start the 1933 Argentine championship with a series of impressive performances?"
+  },
+  {
+    "subsection": "\"El Expreso\"",
+    "paragraph_id": 0,
+    "history": "During the 1933 Argentine championship, )",
+    "token": 9,
+    "action": "Gimnasia thrashed Vélez Sarsfield, Boca Juniors, Talleres, Tigre and Chacarita Juniors amongst other rivals.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of Gimnasia thrashing multiple teams during the 1933 Argentine championship can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, representing the interests and capacity of the club. This action has a meaningful impact at the club level and does not introduce a historical or factual error when interpreted as part of the club's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) thrashed Vélez Sarsfield, Boca Juniors, Talleres, Tigre, and Chacarita Juniors amongst other rivals.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when competing against teams like Vélez Sarsfield, Boca Juniors, Talleres, Tigre, and Chacarita Juniors during the 1933 Argentine championship?"
+  },
+  {
+    "subsection": "\"El Expreso\"",
+    "paragraph_id": 0,
+    "history": "During the 1933 Argentine championship, ) ) The newspaper Crítica nicknamed the team \"El Expreso\" comparing it with a locomotive that \"Can't be stopped by neither anything nor anyone\".",
+    "token": 39,
+    "action": "Gimnasia finished the first round placed 1st.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of finishing the first round placed 1st can be attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective achievement of the team. It represents the interests and capacity of the club and has a meaningful impact at the level of the club. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football) does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) finished the first round placed 1st.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they are referred to as \"El Expreso\" during the 1933 Argentine championship?"
+  },
+  {
+    "subsection": "\"El Expreso\"",
+    "paragraph_id": 1,
+    "history": "During the 1933 Argentine championship, Gimnasia y Esgrima made a great campaign with a team that achieved large victories at the beginning of the tournament. Gimnasia thrashed Vélez Sarsfield , Boca Juniors , Talleres , Tigre and Chacarita Juniors amongst other rivals. The newspaper Crítica nicknamed the team \"El Expreso\" comparing it with a locomotive that \"Can't be stopped by neither anything nor anyone\". Gimnasia finished the first round placed 1st. During the second round, with 9 fixtures remaining, Gimnasia played Boca Juniors at La Bombonera . With a partial advantage of Gimnasia by 2-1, the referee awarded a penalty kick to Boca Juniors after a nonexistent foul. Short later, Boca scored another goal in evident offside position, finally winning the match by 3–2.\n\nTwo fixtures later Gimnasia had to play San Lorenzo de Almagro.",
+    "token": 197,
+    "action": "During the match, referee Alberto Rojo Miró favoured so blatantly San Lorenzo that the Gimnasia players refused to continue playing, starting a \"went on strike.\"",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of refusing to continue playing was a collective decision by the Gimnasia players, indicating it was a group behavior rather than an individual act. It represents the interests and authority of the club as it was a protest against perceived unfair treatment, impacting the club's standing in the tournament. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football does not introduce a historical error, as it aligns with the narrative of the club's history during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "During the match, Club de Gimnasia y Esgrima La Plata (football) felt that referee Alberto Rojo Miró favoured so blatantly San Lorenzo that the Gimnasia players refused to continue playing, starting a \"went on strike.\"",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they perceive the referee's decisions as unfairly favoring their opponent during a match?"
+  },
+  {
+    "subsection": "\"El Expreso\"",
+    "paragraph_id": 1,
+    "history": "During the 1933 Argentine championship, Gimnasia y Esgrima made a great campaign with a team that achieved large victories at the beginning of the tournament. Gimnasia thrashed Vélez Sarsfield , Boca Juniors , Talleres , Tigre and Chacarita Juniors amongst other rivals. The newspaper Crítica nicknamed the team \"El Expreso\" comparing it with a locomotive that \"Can't be stopped by neither anything nor anyone\". Gimnasia finished the first round placed 1st. During the second round, with 9 fixtures remaining, Gimnasia played Boca Juniors at La Bombonera . With a partial advantage of Gimnasia by 2-1, the referee awarded a penalty kick to Boca Juniors after a nonexistent foul. Short later, Boca scored another goal in evident offside position, finally winning the match by 3–2.\n\nTwo fixtures later Gimnasia had to play San Lorenzo de Almagro. )",
+    "token": 198,
+    "action": "They sat on the field, while San Lorenzo scored unopposedly, before the referee ended the game with a 7–1 outcome.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of sitting on the field during a match against San Lorenzo can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, as it was a coordinated protest by the team against perceived unfair officiating. This action represents the interests and capacity of the club, as it was a collective decision made by the team, likely with the support or at least the awareness of the club's management. The protest had a meaningful impact at the level of the club, as it was a significant event in their season and was part of their historical narrative. Rewriting the subject of the action as Club de Gimnasia y Esgrima La Plata does not introduce a factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) sat on the field, while San Lorenzo scored unopposedly, before the referee ended the game with a 7–1 outcome.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they feel unfairly treated by refereeing decisions in crucial matches during the 1933 Argentine championship?"
+  },
+  {
+    "subsection": "\"El Expreso\"",
+    "paragraph_id": 2,
+    "history": "During the 1933 Argentine championship, Gimnasia y Esgrima made a great campaign with a team that achieved large victories at the beginning of the tournament. Gimnasia thrashed Vélez Sarsfield , Boca Juniors , Talleres , Tigre and Chacarita Juniors amongst other rivals. The newspaper Crítica nicknamed the team \"El Expreso\" comparing it with a locomotive that \"Can't be stopped by neither anything nor anyone\". Gimnasia finished the first round placed 1st. During the second round, with 9 fixtures remaining, Gimnasia played Boca Juniors at La Bombonera . With a partial advantage of Gimnasia by 2-1, the referee awarded a penalty kick to Boca Juniors after a nonexistent foul. Short later, Boca scored another goal in evident offside position, finally winning the match by 3–2.\n\nTwo fixtures later Gimnasia had to play San Lorenzo de Almagro . During the match, referee Alberto Rojo Miró favoured so blatantly San Lorenzo that the Gimnasia players refused to continue playing, starting a \"went on strike.\" They sat on the field, while San Lorenzo scored unopposedly, before the referee ended the game with a 7–1 outcome. The 1933 team ended in the fourth place with a record of 21 victories, 4 draws and 9 defeats.",
+    "token": 287,
+    "action": "The Expreso is still regarded by the media and fans as one of the finest Gimnasia teams ever.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of the players refusing to continue playing and sitting on the field can be attributed to Club de Gimnasia y Esgrima La Plata (football as a collective actor, as it was a coordinated protest by the team members. It represents the interests of the club in response to perceived unfair treatment, and it had a significant impact on the club's history. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football does not introduce a factual error, as it aligns with the historical account of the team's protest. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) is still regarded by the media and fans as one of the finest Gimnasia teams ever.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when reflecting on their performance and reputation during the 1933 Argentine championship season?"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "statements": [
+    "Nvidia aims to maintain market presence despite regulatory challenges.",
+    "Nvidia forms partnerships with leading innovators in technology.",
+    "Nvidia develops advanced AI tools to enhance technological capabilities.",
+    "Nvidia frequently advances AI and GPU technology to meet computational needs.",
+    "Nvidia invests in companies at the forefront of AI innovation.",
+    "Nvidia collaborates with tech companies to integrate AI into various sectors.",
+    "Nvidia showcases new AI models and tools at major events such as CES.",
+    "Nvidia ramps up production of AI chips in response to increased demand.",
+    "Nvidia supports domestic manufacturing efforts through public endorsement of export policies.",
+    "Nvidia collaborates with industry leaders to develop digital twins and simulation technologies.",
+    "Nvidia releases open source AI models to enhance autonomous vehicles.",
+    "Nvidia acquires companies to boost its open source AI capabilities.",
+    "Nvidia increases investments in AI startups to expand the AI ecosystem.",
+    "Nvidia partners with companies to integrate AI into sectors like construction equipment."
+  ],
+  "gates": [
+    "Are there new or existing export restrictions that might influence Nvidia's next action?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Nvidia seeks to mitigate financial impacts through strategic investments and manufacturing shifts.",
+        "Nvidia actively engages in public discourse to influence policy and protect its business interests.",
+        "Nvidia implements software solutions to monitor the distribution of its AI chips.",
+        "Nvidia is in talks to lead investments in companies developing transformative AI technologies.",
+        "Nvidia tests and implements solutions to track the location and distribution of its AI chips."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

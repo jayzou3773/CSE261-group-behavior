@@ -1,0 +1,54 @@
+[
+  {
+    "subsection": "Defense research",
+    "paragraph_id": 1,
+    "history": "In June 1940, Vannevar Bush, who had left MIT's administration to lead the Carnegie Institution in Washington, persuaded President Roosevelt to create the National Defense Research Committee to mobilize civilian science for defense. The NDRC's first major project was a laboratory for microwave radar research. After other proposed sites fell through, Bush and other science leaders turned to MIT President Compton,",
+    "token": 85,
+    "action": "The Radiation Laboratory, as it was called to conceal its purpose, opened in 1940 and grew from a staff of thirty to roughly 4,000 and rivaled the Manhattan Project in scale: the NDRC division under which it operated expended some $1.5 billion on radar systems.",
+    "group": "Massachusetts Institute_of Technology",
+    "evaluation_reason": "The Radiation Laboratory was hosted by MIT and was a significant project involving the institution's resources and personnel, satisfying the Attribution Test. The lab's establishment and operation were aligned with MIT's interests and capabilities, fulfilling the Successor Test. The lab had a substantial impact on MIT, growing to a large scale and involving many staff members, meeting the Evaluation Scope. Replacing the subject with MIT in the historical context does not introduce a factual error, passing the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Massachusetts Institute of Technology, as it was called to conceal its purpose, opened the Radiation Laboratory in 1940 and grew from a staff of thirty to roughly 4,000 and rivaled the Manhattan Project in scale: the NDRC division under which it operated expended some $1.5 billion on radar systems.",
+    "question": "What is the action of Massachusetts Institute_of Technology when Vannevar Bush and other science leaders approached MIT President Compton to host a major project for microwave radar research in 1940?",
+    "event_id": "MIT_0043"
+  },
+  {
+    "subsection": "Defense research",
+    "paragraph_id": 1,
+    "history": "In June 1940, Vannevar Bush, who had left MIT's administration to lead the Carnegie Institution in Washington, persuaded President Roosevelt to create the National Defense Research Committee to mobilize civilian science for defense. The NDRC's first major project was a laboratory for microwave radar research. After other proposed sites fell through, Bush and other science leaders turned to MIT President Compton,",
+    "token": 119,
+    "action": "Other wartime projects included Charles Stark Draper's gyroscopic gunsights for the Navy, Gordon Brown's work on feedback-control systems in the Servomechanisms Laboratory, and dozens of smaller efforts across the Institute.",
+    "group": "Massachusetts Institute_of Technology",
+    "evaluation_reason": "The candidate action involves multiple projects and efforts carried out by MIT during wartime, which collectively represent the institution's contribution to defense research. These projects were not solely the work of individual actors but were supported and facilitated by MIT as an institution, aligning with its interests and capabilities. The projects had a meaningful impact at the institutional level, contributing to MIT's legacy in wartime research. Replacing the individual actors with MIT in the historical context does not introduce any factual errors, as these efforts were part of the broader institutional activities during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Other wartime projects at Massachusetts Institute of Technology included Charles Stark Draper's gyroscopic gunsights for the Navy, Gordon Brown's work on feedback-control systems in the Servomechanisms Laboratory, and dozens of smaller efforts across the Institute.",
+    "question": "What is the action of Massachusetts Institute_of Technology when involved in wartime research projects during the 1940s?",
+    "event_id": "MIT_0044"
+  },
+  {
+    "subsection": "Defense research",
+    "paragraph_id": 2,
+    "history": "In June 1940, Vannevar Bush, who had left MIT's administration to lead the Carnegie Institution in Washington, persuaded President Roosevelt to create the National Defense Research Committee to mobilize civilian science for defense. The NDRC's first major project was a laboratory for microwave radar research. After other proposed sites fell through, Bush and other science leaders turned to MIT President Compton, After the Radiation Laboratory closed in 1945,",
+    "token": 270,
+    "action": "new military-funded interdepartmental laboratories emerged as MIT's largest research programs.",
+    "group": "Massachusetts Institute_of_Technology",
+    "evaluation_reason": "The creation of new military-funded interdepartmental laboratories at MIT after the closure of the Radiation Laboratory can be reasonably attributed to MIT as a collective actor. This action represents the interests and capacity of MIT, as it continued the institution's involvement in large-scale, government-funded research projects. The establishment of these laboratories had a meaningful impact on MIT, as they became the largest research programs at the institute. Rewriting the action with MIT as the subject does not introduce any historical or factual errors, as it aligns with MIT's history of engaging in significant defense research projects.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Massachusetts Institute of Technology's new military-funded interdepartmental laboratories emerged as its largest research programs.",
+    "question": "What is the action of Massachusetts Institute_of_Technology when the Radiation Laboratory closed in 1945?",
+    "event_id": "MIT_0045"
+  },
+  {
+    "subsection": "Defense research",
+    "paragraph_id": 3,
+    "history": "In June 1940, Vannevar Bush, who had left MIT's administration to lead the Carnegie Institution in Washington, persuaded President Roosevelt to create the National Defense Research Committee to mobilize civilian science for defense. The NDRC's first major project was a laboratory for microwave radar research. After other proposed sites fell through, Bush and other science leaders turned to MIT President Compton, After the Radiation Laboratory closed in 1945, Draper's wartime gunsight laboratory, renamed the Instrumentation Laboratory, expanded into inertial guidance for ballistic missiles and the Apollo system. The cumulative effect transformed the Institute.",
+    "token": 457,
+    "action": "Federal funding, negligible before the war, reached $38 million by 1944, and by 1957 research expenditures represented 72 percent of MIT's operating budget.",
+    "group": "Massachusetts Institute_of Technology",
+    "evaluation_reason": "The candidate action, which is the increase in federal funding reaching $38 million by 1944 and research expenditures representing 72 percent of MIT's operating budget by 1957, can be reasonably attributed to MIT as a collective actor. This increase in funding and research expenditure is a direct result of MIT's involvement in large-scale wartime research projects such as the Radiation Laboratory and other military-funded laboratories. These projects were institutionalized by MIT and had a significant impact on the Institute's operations and budget. The action represents the interests and capacity of MIT as it reflects the Institute's strategic direction towards becoming a leading research institution with substantial federal support. Replacing the subject with 'Massachusetts Institute of Technology' does not introduce any historical or factual errors, as the action is consistent with MIT's historical transformation during and after World War II.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Massachusetts Institute of Technology, with federal funding negligible before the war, reached $38 million by 1944, and by 1957 research expenditures represented 72 percent of its operating budget.",
+    "question": "What is the action of Massachusetts Institute_of Technology when it experiences a significant increase in federal funding during and after World War II, as described in the history?",
+    "event_id": "MIT_0046"
+  }
+]

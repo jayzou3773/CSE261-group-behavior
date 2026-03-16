@@ -1,0 +1,54 @@
+[
+  {
+    "subsection": "21st century",
+    "paragraph_id": 1,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering , Medicine , Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005.",
+    "token": 91,
+    "action": "Richard Sykes, then Rector of Imperial, said that the merger \"would lead to the creation of a truly world-class research-based institution with the resources necessary to compete effectively with the best in the world.\"",
+    "group": "Imperial College London",
+    "evaluation_reason": "The action of merging constituent colleges and transitioning to a faculty system can be reasonably attributed to Imperial College London as a collective actor, representing the institution's interests and authority. It had a meaningful impact on the college's structure and is consistent with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Imperial College London said that the merger \"would lead to the creation of a truly world-class research-based institution with the resources necessary to compete effectively with the best in the world.\"",
+    "question": "What is the action of Imperial College London when constituent colleges are fully integrated and the faculty system is established?",
+    "event_id": "IC_0027"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 2,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering, Medicine, Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005. Strong opposition from academics, particularly at UCL where a \"takeover by Imperial\" was feared, led to the proposals being dropped a month later. In 2003, Imperial was granted degree-awarding powers in its own right by the Privy Council.",
+    "token": 227,
+    "action": "The London Centre for Nanotechnology was established in the same year as a joint venture between UCL and Imperial College London.",
+    "group": "Imperial College London",
+    "evaluation_reason": "The establishment of the London Centre for Nanotechnology as a joint venture between UCL and Imperial College London can be attributed to Imperial College London as a collective actor. It represents the interests and capacity of the institution, and the action has a meaningful impact at the level of Imperial College London. Replacing the subject with Imperial College London does not introduce a factual error in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Imperial College London established the London Centre for Nanotechnology in the same year as a joint venture with UCL.",
+    "question": "What is the action of Imperial College London when it collaborates with another institution in 2003 after being granted degree-awarding powers?",
+    "event_id": "IC_0028"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 2,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering, Medicine, Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005. Strong opposition from academics, particularly at UCL where a \"takeover by Imperial\" was feared, led to the proposals being dropped a month later. In 2003, Imperial was granted degree-awarding powers in its own right by the Privy Council.",
+    "token": 227,
+    "action": "In 2004 the Imperial College Business School, originally known as the Tanaka Business School, and a new main entrance on Exhibition Road were opened by Queen Elizabeth II.",
+    "group": "Imperial College London",
+    "evaluation_reason": "The opening of the Imperial College Business School and a new main entrance on Exhibition Road can be reasonably attributed to Imperial College London as a collective actor, representing the interests and capacity of the institution. The action was institutionalized by Imperial College London and has a meaningful impact at the level of the college. Rewriting the subject as Imperial College London does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2004 Imperial College London opened the Imperial College Business School, originally known as the Tanaka Business School, and a new main entrance on Exhibition Road, which were inaugurated by Queen Elizabeth II.",
+    "question": "What is the action of Imperial College London when it gains degree-awarding powers in 2003 and undergoes significant structural changes in the early 2000s?",
+    "event_id": "IC_0029"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 2,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering, Medicine, Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005. Strong opposition from academics, particularly at UCL where a \"takeover by Imperial\" was feared, led to the proposals being dropped a month later. In 2003, Imperial was granted degree-awarding powers in its own right by the Privy Council. It was renamed the Imperial College Business School in 2008.",
+    "token": 241,
+    "action": "The UK Energy Research Centre was also established in 2004 and opened its headquarters at Imperial.",
+    "group": "Imperial College London",
+    "evaluation_reason": "The establishment of the UK Energy Research Centre and its headquarters at Imperial can be attributed to Imperial College London as a collective actor, as it involves the institution hosting a significant research center. This action aligns with the interests and capacity of Imperial College London, representing its role in energy research and collaboration. The action has a meaningful impact at the institutional level, enhancing Imperial's research profile. Replacing the subject with Imperial College London does not introduce a historical or factual error, as it fits within the context of the college's activities and developments during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Imperial College London established the UK Energy Research Centre in 2004 and opened its headquarters at Imperial.",
+    "question": "What is the action of Imperial College London when it comes to establishing a center related to energy research in 2004?",
+    "event_id": "IC_0030"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 105)",
+    "chunk_size": 105,
+    "train": 105,
+    "test": 0,
+    "phase_name": "Chrysler phase 0"
+  },
+  "phase_1": {
+    "data_range": "[105, 121)",
+    "chunk_size": 16,
+    "train": 105,
+    "test": 16,
+    "phase_name": "Chrysler phase 1"
+  },
+  "phase_2": {
+    "data_range": "[121, 136)",
+    "chunk_size": 15,
+    "train": 121,
+    "test": 15,
+    "phase_name": "Chrysler phase 2"
+  },
+  "phase_3": {
+    "data_range": "[136, 151)",
+    "chunk_size": 15,
+    "train": 136,
+    "test": 15,
+    "phase_name": "Chrysler phase 3"
+  }
+}

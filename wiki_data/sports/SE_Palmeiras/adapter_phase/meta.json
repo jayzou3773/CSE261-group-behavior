@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 191)",
+    "chunk_size": 191,
+    "train": 191,
+    "test": 0,
+    "phase_name": "SE_Palmeiras phase 0"
+  },
+  "phase_1": {
+    "data_range": "[191, 219)",
+    "chunk_size": 28,
+    "train": 191,
+    "test": 28,
+    "phase_name": "SE_Palmeiras phase 1"
+  },
+  "phase_2": {
+    "data_range": "[219, 247)",
+    "chunk_size": 28,
+    "train": 219,
+    "test": 28,
+    "phase_name": "SE_Palmeiras phase 2"
+  },
+  "phase_3": {
+    "data_range": "[247, 274)",
+    "chunk_size": 27,
+    "train": 247,
+    "test": 27,
+    "phase_name": "SE_Palmeiras phase 3"
+  }
+}

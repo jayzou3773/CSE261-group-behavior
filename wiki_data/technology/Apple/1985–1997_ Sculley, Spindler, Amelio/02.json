@@ -1,0 +1,233 @@
+[
+  {
+    "subsection": "Corporate performance",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Under leadership of John Sculley, Apple issued its first corporate stock dividend on May 11, 1987.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The issuance of the first corporate stock dividend by Apple under the leadership of John Sculley can be reasonably attributed to Apple Inc. as a collective action. It represents the interests and authority of Apple Inc., as such decisions are typically made by the company's board and management, reflecting the company's financial strategy. The action had a meaningful impact on Apple Inc. as it pertains to its financial policies and shareholder relations. Rewriting the subject as Apple Inc. does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Under the leadership of John Sculley, Apple Inc. issued its first corporate stock dividend on May 11, 1987."
+  },
+  {
+    "subsection": "Corporate performance",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "A month later on June 16, Apple stock split for the first time in a 2:1 split.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The stock split is a corporate action that can be reasonably attributed to Apple Inc. as a collective actor. It represents the interests and authority of Apple Inc. and has a meaningful impact at the corporate level. Replacing the subject with Apple Inc. does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "A month later on June 16, Apple Inc. stock split for the first time in a 2:1 split."
+  },
+  {
+    "subsection": "Corporate performance",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Between March 1988 and January 1989, Apple undertook five acquisitions, including software companies Network Innovations, Styleware, Nashoba Systems, and Coral Software, as well as satellite communications company Orion Network Systems.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The acquisitions between March 1988 and January 1989 can be reasonably attributed to Apple Inc. as a collective actor, satisfying the Attribution Test. These actions likely represent the interests and authority of Apple Inc., satisfying the Successor Test. The acquisitions had a meaningful impact at the corporate level, fulfilling the Evaluation Scope. Rewriting the subject as Apple Inc. does not introduce a factual error, passing the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Between March 1988 and January 1989, Apple Inc. undertook five acquisitions, including software companies Network Innovations, Styleware, Nashoba Systems, and Coral Software, as well as satellite communications company Orion Network Systems."
+  },
+  {
+    "subsection": "Corporate performance",
+    "paragraph_id": 1,
+    "history": "Under leadership of John Sculley , Apple issued its first corporate stock dividend on May 11, 1987. A month later on June 16, Apple stock split for the first time in a 2:1 split. Between March 1988 and January 1989, Apple undertook five acquisitions, including software companies Network Innovations, Styleware, Nashoba Systems, and Coral Software, as well as satellite communications company Orion Network Systems.",
+    "token": 91,
+    "action": "Apple continued to sell both lines of its computers, the Apple II and the Macintosh.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The action of continuing to sell both lines of computers, the Apple II and the Macintosh, can be reasonably attributed to Apple Inc. as a collective decision (Attribution Test). It represents the interests and strategy of Apple Inc. as a company, rather than an individual (Successor Test). This decision had a meaningful impact on the company's product offerings and market presence (Evaluation Scope). Rewriting the action with Apple Inc. as the subject does not introduce any historical or factual errors (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc. continued to sell both lines of its computers, the Apple II and the Macintosh."
+  },
+  {
+    "subsection": "Corporate performance",
+    "paragraph_id": 1,
+    "history": "Under leadership of John Sculley , Apple issued its first corporate stock dividend on May 11, 1987. A month later on June 16, Apple stock split for the first time in a 2:1 split. Between March 1988 and January 1989, Apple undertook five acquisitions, including software companies Network Innovations, Styleware, Nashoba Systems, and Coral Software, as well as satellite communications company Orion Network Systems.",
+    "token": 91,
+    "action": "A few months after introducing the Mac, Apple released a compact version of the Apple II called the Apple IIc.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The release of the Apple IIc can be reasonably attributed to Apple Inc. as a collective actor, as it was a product launch that would have involved multiple departments within the company. It represents the interests and capacity of Apple Inc. and had a meaningful impact at the company level as it was part of their product line strategy. Additionally, rewriting the subject of the action as Apple Inc. does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "A few months after introducing the Mac, Apple Inc. released a compact version of the Apple II called the Apple IIc."
+  },
+  {
+    "subsection": "Corporate performance",
+    "paragraph_id": 1,
+    "history": "Under leadership of John Sculley , Apple issued its first corporate stock dividend on May 11, 1987. A month later on June 16, Apple stock split for the first time in a 2:1 split. Between March 1988 and January 1989, Apple undertook five acquisitions, including software companies Network Innovations, Styleware, Nashoba Systems, and Coral Software, as well as satellite communications company Orion Network Systems.",
+    "token": 91,
+    "action": "And in 1986 Apple introduced the Apple IIGS, an Apple II positioned as something of a hybrid product with a mouse-driven, Mac-like operating environment.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The introduction of the Apple IIGS in 1986 can be reasonably attributed to Apple Inc. as a collective actor, as it was a product launch by the company. This action represents the interests and authority of Apple Inc., as product development and launches are core activities of the company. The introduction of a new product like the Apple IIGS would have had a meaningful impact at the level of Apple Inc., influencing its product lineup and market strategy. Rewriting the subject as 'Apple Inc. introduced the Apple IIGS in 1986' does not introduce any historical or factual error, as this is consistent with Apple's history of product launches.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "And in 1986, Apple Inc. introduced the Apple IIGS, an Apple II positioned as something of a hybrid product with a mouse-driven, Mac-like operating environment."
+  },
+  {
+    "subsection": "The Mac family",
+    "paragraph_id": 0,
+    "history": "At the same time, the Mac was becoming a product family of its own.",
+    "token": 16,
+    "action": "The original model evolved into the Mac Plus in 1986 and spawned the Mac SE and the Mac II in 1987 and the Mac Classic and Mac LC in 1990.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The evolution of the original Mac model into the Mac Plus, Mac SE, Mac II, Mac Classic, and Mac LC can be reasonably attributed to Apple Inc. as a collective actor, satisfying the Attribution Test. These developments represent the interests and authority of Apple Inc., meeting the Successor Test. The creation and release of these products had a meaningful impact on Apple Inc. as a company, fulfilling the Evaluation Scope. Rewriting the subject as Apple Inc. does not introduce any historical or factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc. evolved the original model into the Mac Plus in 1986 and spawned the Mac SE and the Mac II in 1987 and the Mac Classic and Mac LC in 1990."
+  },
+  {
+    "subsection": "The Mac family",
+    "paragraph_id": 0,
+    "history": "At the same time, the Mac was becoming a product family of its own.",
+    "token": 16,
+    "action": "Meanwhile, Apple attempted its first portable Macs: the failed Macintosh Portable in 1989 and then the more popular PowerBook in 1991, a landmark product that established the modern form and ergonomic layout of the laptop.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate action of Apple attempting its first portable Macs, including the Macintosh Portable and PowerBook, satisfies all conditions: (1) It can be reasonably attributed to Apple Inc. as a collective actor; (2) It represents the interests and capacity of Apple Inc. and was institutionalized by the company; (3) It had a meaningful impact on Apple Inc. by contributing to its product line and technological advancements; (4) Rewriting the subject as 'Apple Inc.' does not introduce a factual error in the historical context.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Meanwhile, Apple Inc. attempted its first portable Macs: the failed Macintosh Portable in 1989 and then the more popular PowerBook in 1991, a landmark product that established the modern form and ergonomic layout of the laptop."
+  },
+  {
+    "subsection": "Early-mid-1990s",
+    "paragraph_id": 1,
+    "history": "In the late 1980s, Apple's fiercest technological rivals were the Amiga and Atari ST platforms. But computers based on the IBM PC were far more popular than all three, and by the 1990s, they finally had a comparable GUI thanks to Windows 3.0 , and were out-competing Apple.",
+    "token": 66,
+    "action": "Apple's response to the PC threat was a profusion of new Macintosh lines including Quadra, Centris, and Performa.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate action of introducing new Macintosh lines such as Quadra, Centris, and Performa can be reasonably attributed to Apple Inc. as a collective actor. It represents the company's strategic response to market competition, aligns with Apple's interests and authority, and had a significant impact on the company's product lineup and market positioning. Rewriting the action with Apple Inc. as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc.'s response to the PC threat was a profusion of new Macintosh lines including Quadra, Centris, and Performa."
+  },
+  {
+    "subsection": "Early-mid-1990s",
+    "paragraph_id": 1,
+    "history": "In the late 1980s, Apple's fiercest technological rivals were the Amiga and Atari ST platforms. But computers based on the IBM PC were far more popular than all three, and by the 1990s, they finally had a comparable GUI thanks to Windows 3.0 , and were out-competing Apple.\n\nThese new lines were marketed poorly by what was now \"arguably one of the worst-managed companies in the industry\". There were too many models, differentiated by very minor graduations in technical specifications. The profusion of arbitrary model numbers confused consumers and hurt Apple's reputation for simplicity. Resellers like Sears and CompUSA often failed to sell or even competently display these Macs.",
+    "token": 141,
+    "action": "Inventory grew as Apple consistently underestimated demand for popular models and overestimated demand for others.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate action of inventory mismanagement can be reasonably attributed to Apple Inc. as a collective actor, as it reflects a systemic issue rather than an individual action. It represents the interests and capacity of Apple Inc., impacting the company as a whole. Rewriting the subject as Apple Inc. does not introduce a factual error, as it aligns with the historical context of Apple's challenges during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Inventory grew as Apple Inc. consistently underestimated demand for popular models and overestimated demand for others."
+  },
+  {
+    "subsection": "Early-mid-1990s",
+    "paragraph_id": 2,
+    "history": "In the late 1980s, Apple's fiercest technological rivals were the Amiga and Atari ST platforms. But computers based on the IBM PC were far more popular than all three, and by the 1990s, they finally had a comparable GUI thanks to Windows 3.0 , and were out-competing Apple.\n\nApple's response to the PC threat was a profusion of new Macintosh lines including Quadra , Centris , and Performa . These new lines were marketed poorly by what was now \"arguably one of the worst-managed companies in the industry\". There were too many models, differentiated by very minor graduations in technical specifications . The profusion of arbitrary model numbers confused consumers and hurt Apple's reputation for simplicity. Resellers like Sears and CompUSA often failed to sell or even competently display these Macs. Inventory grew as Apple consistently underestimated demand for popular models and overestimated demand for others.",
+    "token": 184,
+    "action": "In 1991, Apple partnered with long-time competitor IBM and Motorola to form the AIM alliance, with the ultimate goal to create a revolutionary new computing platform, known as PReP, using IBM and Motorola hardware and Apple software.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The formation of the AIM alliance in 1991 was a strategic decision made by Apple Inc. as a company, involving collaboration with IBM and Motorola. This action can be attributed to Apple Inc. as a collective actor, represents the interests and authority of the company, and had a meaningful impact on Apple's strategic direction. Replacing the subject of the action with 'Apple Inc.' does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1991, Apple Inc. partnered with long-time competitor IBM and Motorola to form the AIM alliance, with the ultimate goal to create a revolutionary new computing platform, known as PReP, using IBM and Motorola hardware and Apple software."
+  },
+  {
+    "subsection": "Early-mid-1990s",
+    "paragraph_id": 2,
+    "history": "In the late 1980s, Apple's fiercest technological rivals were the Amiga and Atari ST platforms. But computers based on the IBM PC were far more popular than all three, and by the 1990s, they finally had a comparable GUI thanks to Windows 3.0 , and were out-competing Apple.\n\nApple's response to the PC threat was a profusion of new Macintosh lines including Quadra , Centris , and Performa . These new lines were marketed poorly by what was now \"arguably one of the worst-managed companies in the industry\". There were too many models, differentiated by very minor graduations in technical specifications . The profusion of arbitrary model numbers confused consumers and hurt Apple's reputation for simplicity. Resellers like Sears and CompUSA often failed to sell or even competently display these Macs. Inventory grew as Apple consistently underestimated demand for popular models and overestimated demand for others.",
+    "token": 184,
+    "action": "As the first step, Apple started the Power Macintosh line in 1994, using PowerPC processors from Motorola and IBM.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The introduction of the Power Macintosh line in 1994 using PowerPC processors can be attributed to Apple Inc. as a collective actor, representing a strategic decision by the company to address competition and technological challenges. This action aligns with Apple's interests and was institutionalized as part of their product line, impacting the company as a whole. Rewriting the action with Apple Inc. as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "As the first step, Apple Inc. started the Power Macintosh line in 1994, using PowerPC processors from Motorola and IBM."
+  },
+  {
+    "subsection": "Early-mid-1990s",
+    "paragraph_id": 2,
+    "history": "In the late 1980s, Apple's fiercest technological rivals were the Amiga and Atari ST platforms. But computers based on the IBM PC were far more popular than all three, and by the 1990s, they finally had a comparable GUI thanks to Windows 3.0 , and were out-competing Apple.\n\nApple's response to the PC threat was a profusion of new Macintosh lines including Quadra , Centris , and Performa . These new lines were marketed poorly by what was now \"arguably one of the worst-managed companies in the industry\". There were too many models, differentiated by very minor graduations in technical specifications . The profusion of arbitrary model numbers confused consumers and hurt Apple's reputation for simplicity. Resellers like Sears and CompUSA often failed to sell or even competently display these Macs. Inventory grew as Apple consistently underestimated demand for popular models and overestimated demand for others.\n\nParts of Apple's operating system were rewritten to allow some older Mac software to run in emulation on the PowerPC series.",
+    "token": 208,
+    "action": "In 1993, Apple released the Newton, an early personal digital assistant.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The release of the Newton in 1993 can be attributed to Apple Inc. as a collective action, representing the company's interests and capacity to innovate in the personal digital assistant market. This action had a meaningful impact on Apple Inc. as it was a significant product launch for the company. Rewriting the subject as Apple Inc. does not introduce any historical or factual errors, as it aligns with the company's history of product development during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1993, Apple Inc. released the Newton, an early personal digital assistant."
+  },
+  {
+    "subsection": "Early-mid-1990s",
+    "paragraph_id": 4,
+    "history": "In the late 1980s, Apple's fiercest technological rivals were the Amiga and Atari ST platforms. But computers based on the IBM PC were far more popular than all three, and by the 1990s, they finally had a comparable GUI thanks to Windows 3.0 , and were out-competing Apple.\n\nApple's response to the PC threat was a profusion of new Macintosh lines including Quadra , Centris , and Performa . These new lines were marketed poorly by what was now \"arguably one of the worst-managed companies in the industry\". There were too many models, differentiated by very minor graduations in technical specifications . The profusion of arbitrary model numbers confused consumers and hurt Apple's reputation for simplicity. Resellers like Sears and CompUSA often failed to sell or even competently display these Macs. Inventory grew as Apple consistently underestimated demand for popular models and overestimated demand for others.\n\nIn 1991, Apple partnered with long-time competitor IBM and Motorola to form the AIM alliance , with the ultimate goal to create a revolutionary new computing platform, known as PReP , using IBM and Motorola hardware and Apple software. As the first step, Apple started the Power Macintosh line in 1994, using PowerPC processors from Motorola and IBM. The RISC architecture of these processors differed substantially from the Motorola 68000 series architecture used by previous Macs. Parts of Apple's operating system were rewritten to allow some older Mac software to run in emulation on the PowerPC series. [ citation needed ] In 1993, Apple released the Newton , an early personal digital assistant .\n\nApple by the mid-1990s was nonetheless in such serious difficulty that Fortune in February 1996 wrote \"the company that invented the personal computer will likely disappear\". Noting that by the time readers received the magazine the company might be acquired by Sun Microsystems or Philips Electronics , Fortune said that $1,000 invested in Apple stock ten years earlier would be worth $2,900, compared to $22,000 in Compaq .",
+    "token": 410,
+    "action": "Aware of its lack of scale, Apple had by then repeatedly sought larger partners for a decade.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate action of Apple seeking larger partners for a decade can be reasonably attributed to Apple Inc. as a collective actor, representing the company's strategic interests and efforts to address its lack of scale. This action aligns with Apple's historical context of forming alliances, such as the AIM alliance with IBM and Motorola, indicating it was an institutionalized effort rather than an individual act. The action had a meaningful impact on Apple Inc. as it was part of its broader strategy to remain competitive in the industry. Rewriting the subject as Apple Inc. does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Aware of its lack of scale, Apple Inc. had by then repeatedly sought larger partners for a decade."
+  },
+  {
+    "subsection": "Early-mid-1990s",
+    "paragraph_id": 4,
+    "history": "In the late 1980s, Apple's fiercest technological rivals were the Amiga and Atari ST platforms. But computers based on the IBM PC were far more popular than all three, and by the 1990s, they finally had a comparable GUI thanks to Windows 3.0 , and were out-competing Apple.\n\nApple's response to the PC threat was a profusion of new Macintosh lines including Quadra , Centris , and Performa . These new lines were marketed poorly by what was now \"arguably one of the worst-managed companies in the industry\". There were too many models, differentiated by very minor graduations in technical specifications . The profusion of arbitrary model numbers confused consumers and hurt Apple's reputation for simplicity. Resellers like Sears and CompUSA often failed to sell or even competently display these Macs. Inventory grew as Apple consistently underestimated demand for popular models and overestimated demand for others.\n\nIn 1991, Apple partnered with long-time competitor IBM and Motorola to form the AIM alliance , with the ultimate goal to create a revolutionary new computing platform, known as PReP , using IBM and Motorola hardware and Apple software. As the first step, Apple started the Power Macintosh line in 1994, using PowerPC processors from Motorola and IBM. The RISC architecture of these processors differed substantially from the Motorola 68000 series architecture used by previous Macs. Parts of Apple's operating system were rewritten to allow some older Mac software to run in emulation on the PowerPC series. [ citation needed ] In 1993, Apple released the Newton , an early personal digital assistant .\n\nApple by the mid-1990s was nonetheless in such serious difficulty that Fortune in February 1996 wrote \"the company that invented the personal computer will likely disappear\". Noting that by the time readers received the magazine the company might be acquired by Sun Microsystems or Philips Electronics , Fortune said that $1,000 invested in Apple stock ten years earlier would be worth $2,900, compared to $22,000 in Compaq .",
+    "token": 410,
+    "action": "It almost persuaded Digital Equipment Corporation to have the former manage the latter's personal computer business; it refused IBM's offer to purchase the company, but later unsuccessfully sought another IBM offer; and at one point was \"hours away\" from an acquisition by Sun, one of several attempts by Sun to buy the company.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate actions, such as refusing IBM's offer to purchase the company and being close to an acquisition by Sun, can be reasonably attributed to Apple Inc. as a collective actor, as these are strategic decisions that involve the company's leadership and board. These actions represent the interests and authority of Apple Inc. and have a meaningful impact on the company as a whole. Rewriting the subject as Apple Inc. does not introduce any historical or factual errors, as these actions are consistent with the company's history during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc. almost persuaded Digital Equipment Corporation to have the former manage the latter's personal computer business; it refused IBM's offer to purchase the company, but later unsuccessfully sought another IBM offer; and at one point was \"hours away\" from an acquisition by Sun, one of several attempts by Sun to buy the company."
+  },
+  {
+    "subsection": "Need for a new OS",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In 1994 Apple launched eWorld, an online service providing email, news and a bulletin board system to replace AppleLink.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The launch of eWorld in 1994 can be reasonably attributed to Apple Inc. as a collective actor, representing the company's interests and capacity. It was a strategic move by Apple to provide online services, replacing AppleLink, and had a meaningful impact on the company. Rewriting the action as 'Apple Inc. launched eWorld' does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1994, Apple Inc. launched eWorld, an online service providing email, news, and a bulletin board system to replace AppleLink."
+  },
+  {
+    "subsection": "Need for a new OS",
+    "paragraph_id": 0,
+    "history": "It was shut down in 1996.",
+    "token": 9,
+    "action": "In 1995, to achieve deeper market penetration and extra revenue, Apple officially began licensing the Mac OS and Macintosh ROMs to 3rd party manufacturers.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The action of licensing the Mac OS and Macintosh ROMs to third-party manufacturers in 1995 can be attributed to Apple Inc. as a collective decision, representing the company's strategic interests to increase market penetration and revenue. This decision was institutionalized by Apple Inc. and had a significant impact on the company's operations and market strategy. Rewriting the action with Apple Inc. as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1995, to achieve deeper market penetration and extra revenue, Apple Inc. officially began licensing the Mac OS and Macintosh ROMs to 3rd party manufacturers."
+  },
+  {
+    "subsection": "Need for a new OS",
+    "paragraph_id": 1,
+    "history": "In 1994 Apple launched eWorld , an online service providing email, news and a bulletin board system to replace AppleLink . It was shut down in 1996. In 1995, to achieve deeper market penetration and extra revenue, Apple officially began licensing the Mac OS and Macintosh ROMs to 3rd party manufacturers. The \" Clonintoshes \" competed with Apple's own Mac's and reduced Apple's sales. Apple had market share of over 10% until Jobs was re-hired in 1997 as interim CEO to replace Gil Amelio, and found a loophole to terminate the Macintosh OS licensing program. Macintosh's market share fell to around 3%.\n\nAmong Apple's most important needs was a new operating system.",
+    "token": 147,
+    "action": "During the 90's, \"project Pink\" had Apple and IBM collaborating to develop a new operating system, named Taligent to replace System 7.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The action 'project Pink' was a collaboration between Apple and IBM to develop a new operating system, which aligns with Apple's need for a new OS during that period. This action can be attributed to Apple as a collective actor, represents the interests of Apple, has a meaningful impact on the company, and does not introduce a factual error when Apple is the subject.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "During the 90's, Apple Inc. collaborated with IBM on \"project Pink\" to develop a new operating system, named Taligent to replace System 7."
+  },
+  {
+    "subsection": "Need for a new OS",
+    "paragraph_id": 1,
+    "history": "In 1994 Apple launched eWorld , an online service providing email, news and a bulletin board system to replace AppleLink . It was shut down in 1996. In 1995, to achieve deeper market penetration and extra revenue, Apple officially began licensing the Mac OS and Macintosh ROMs to 3rd party manufacturers. The \" Clonintoshes \" competed with Apple's own Mac's and reduced Apple's sales. Apple had market share of over 10% until Jobs was re-hired in 1997 as interim CEO to replace Gil Amelio, and found a loophole to terminate the Macintosh OS licensing program. Macintosh's market share fell to around 3%.\n\nAmong Apple's most important needs was a new operating system.  Infighting resulted in Apple leaving the project and IBM finishing it.",
+    "token": 161,
+    "action": "Apple started project Copland, another effort to replace System 7, but it was affected by Feature creep then Development hell due to software planned for Taligent being reworked for Copland.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate action, Apple starting project Copland, satisfies all conditions: it can be attributed to Apple Inc. as a collective actor (Attribution Test), represents the interests and authority of Apple Inc. (Successor Test), has a meaningful impact on the company as it was an effort to replace System 7 (Evaluation Scope), and rewriting the action with Apple Inc. as the subject does not introduce a historical error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc. started project Copland, another effort to replace System 7, but it was affected by Feature creep then Development hell due to software planned for Taligent being reworked for Copland."
+  },
+  {
+    "subsection": "Need for a new OS",
+    "paragraph_id": 1,
+    "history": "In 1994 Apple launched eWorld , an online service providing email, news and a bulletin board system to replace AppleLink . It was shut down in 1996. In 1995, to achieve deeper market penetration and extra revenue, Apple officially began licensing the Mac OS and Macintosh ROMs to 3rd party manufacturers. The \" Clonintoshes \" competed with Apple's own Mac's and reduced Apple's sales. Apple had market share of over 10% until Jobs was re-hired in 1997 as interim CEO to replace Gil Amelio, and found a loophole to terminate the Macintosh OS licensing program. Macintosh's market share fell to around 3%.\n\nAmong Apple's most important needs was a new operating system.  Infighting resulted in Apple leaving the project and IBM finishing it.  Ultimately Copland was scrapped.",
+    "token": 169,
+    "action": "With the Copland project in disarray, Apple decided it needed to acquire another company's operating system.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The decision to acquire another company's operating system can be reasonably attributed to Apple Inc. as a collective actor, as it was a strategic move to address the company's need for a new operating system after the failure of the Copland project. This decision represents the interests and authority of Apple Inc. and has a meaningful impact on the company as a whole. Rewriting the subject as Apple Inc. does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "With the Copland project in disarray, Apple Inc. decided it needed to acquire another company's operating system."
+  },
+  {
+    "subsection": "Acquisition of NeXT",
+    "paragraph_id": 0,
+    "history": "In 1996, the struggling NeXT company beat Be Inc.'s BeOS bid to sell its operating system to Apple.",
+    "token": 26,
+    "action": "On December 20, 1996, Apple announced it would purchase NeXT, and its NeXTstep operating system, for $429 million and 1.5 million shares of Apple stock.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate action satisfies all conditions: (1) The purchase of NeXT can be attributed to Apple Inc. as a collective decision made by its leadership, (2) The action represents the strategic interests and authority of Apple Inc. and was institutionalized by integrating NeXT's technology and leadership into Apple, (3) The acquisition had a significant impact on Apple Inc., influencing its future direction and technology, and (4) Rewriting the action with Apple Inc. as the subject does not introduce any factual errors in the historical context.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On December 20, 1996, Apple Inc. announced it would purchase NeXT, and its NeXTstep operating system, for $429 million and 1.5 million shares of Apple stock."
+  }
+]

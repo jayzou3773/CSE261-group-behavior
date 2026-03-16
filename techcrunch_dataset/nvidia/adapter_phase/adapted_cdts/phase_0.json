@@ -1,0 +1,30 @@
+{
+  "statements": [
+    "Nvidia aims to maintain market presence despite regulatory challenges.",
+    "Nvidia forms partnerships with leading innovators in technology.",
+    "Nvidia develops advanced AI tools to enhance technological capabilities, such as Cosmos World Foundation Models, Blueprints modality, and Project Digits.",
+    "Nvidia announces new technologies at major events like CES to showcase innovation.",
+    "Nvidia frequently advances AI and GPU technology to meet computational needs.",
+    "Nvidia invests in companies at the forefront of AI innovation, like Hippocratic AI.",
+    "Nvidia focuses on robotics and AI avatars for growth in automation and user interface solutions.",
+    "Nvidia participates in CES 2025 to demonstrate its technological leadership and influence in the market.",
+    "Nvidia unveils advanced products like the RTX 5090 GPU and Project Digits, a 'personal AI supercomputer', at CES 2025.",
+    "Nvidia launched Cosmos World Foundation Models and Blueprints modality at CES 2025.",
+    "Nvidia showcased a prototype AI avatar called R2X to leverage its expertise in AI and gaming.",
+    "Nvidia partners with Toyota to supply supercomputers and an operating system for next-generation vehicles."
+  ],
+  "gates": [
+    "Are there new or existing export restrictions that might influence Nvidia's next action?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Nvidia seeks to mitigate financial impacts through strategic investments and manufacturing shifts.",
+        "Nvidia actively engages in public discourse to influence policy and protect its business interests.",
+        "Nvidia released a statement criticizing proposed export rules as 'unprecedented and misguided.'"
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

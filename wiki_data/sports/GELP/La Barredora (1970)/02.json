@@ -1,0 +1,35 @@
+[
+  {
+    "subsection": "La Barredora (1970)",
+    "paragraph_id": 1,
+    "history": "One of the teams most remembered by the group of football fans is \"La Barredora\".\n\nIn 1970, Gimnasia y Esgrima managed to qualify to dispute the semi-final of the \"Campeonato Nacional\" against Rosario Central, who had occupied the first position of the zone \"A\".",
+    "token": 63,
+    "action": "Gimnasia y Esgrima for its part had classified second in the zone \"B\", behind Chacarita Juniors.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action describes Gimnasia y Esgrima's qualification to the semi-final of the Campeonato Nacional, which is a collective achievement of the football team. It can be attributed to the club as a whole, represents the club's interests and capabilities, and has a meaningful impact on the club's history. Rewriting the action with the club as the subject does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) for its part had classified second in the zone \"B\", behind Chacarita Juniors."
+  },
+  {
+    "subsection": "La Barredora (1970)",
+    "paragraph_id": 3,
+    "history": "One of the teams most remembered by the group of football fans is \"La Barredora\".\n\nIn 1970, Gimnasia y Esgrima managed to qualify to dispute the semi-final of the \"Campeonato Nacional\" against Rosario Central , who had occupied the first position of the zone \"A\". Gimnasia y Esgrima for its part had classified second in the zone \"B\", behind Chacarita Juniors . At the same time happened a conflict between the football players and the leaders of the club for economic motives, which led the President Oscar Venturino to presenting the third division. The final result was 3:0 for the team rosarino.\n\nThe team was shaped for: Hugo Orlando Gatti ; Ricardo Rezza, José Bernabé Leonardi, José Masnik, Roberto Zywica , Roberto Gonzalo; Héctor Pignani, José Santiago, Delio Onnis , José Néstor Meija, Jorge Castiglia. José Varacka was the coach.\n\nAfter a forgetful performance in the Campeonato Metropolitano, the wolf must play the quadrangular to determine three decreases of that year against Platense, Chacarita Juniors and Atlanta.",
+    "token": 245,
+    "action": "With 3 won games, 1 drawn and 2 lost, 7 goals to favor and 8 in against, Gimnasia descends to the Second category.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action describes the performance of Gimnasia y Esgrima in a relegation quadrangular, which is a collective result of the team's performance in the league. It can be attributed to the club as a whole, represents the club's interests, impacts the club's status, and fits factually within the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "With 3 won games, 1 drawn and 2 lost, 7 goals to favor and 8 in against, Club de Gimnasia y Esgrima La Plata (football) descends to the Second category."
+  },
+  {
+    "subsection": "Relegation",
+    "paragraph_id": 0,
+    "history": "After a forgetful performance in the Campeonato Metropolitano, the wolf must play the quadrangular to determine three decreases of that year against Platense, Chacarita Juniors and Atlanta.",
+    "token": 38,
+    "action": "With 3 won games, 1 drawn and 2 lost, 7 goals to favor and 8 in against, Gimnasia descends to the Second category.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action satisfies all conditions: (1) The performance and subsequent relegation can be attributed to Club de Gimnasia y Esgrima La Plata as a collective entity, not just an individual; (2) The relegation reflects the club's performance and interests, representing a collective outcome; (3) The impact of relegation affects the club as a whole, not just an individual; (4) Rewriting the subject as the club does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "With 3 won games, 1 drawn and 2 lost, 7 goals to favor and 8 in against, Club de Gimnasia y Esgrima La Plata (football) descends to the Second category."
+  }
+]

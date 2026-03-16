@@ -1,0 +1,113 @@
+{
+  "statements": [
+    "OpenAI actively seeks substantial funding and makes financial investments to maintain its competitive edge.",
+    "OpenAI develops new AI models and features to enhance user interaction and address industry challenges.",
+    "OpenAI negotiates agreements to align with its commercial and technological expansion goals.",
+    "OpenAI engages in research and development to enhance AI models and address ethical issues.",
+    "OpenAI offers discounted pricing to expand its market presence in cost-sensitive regions.",
+    "OpenAI diversifies its cloud computing providers to reduce dependency on single providers."
+  ],
+  "gates": [
+    "Is OpenAI's next action influenced by the need to address infrastructure or capacity constraints?",
+    "Does OpenAI's next action involve responding to competitive pressures or market expansion opportunities?",
+    "Does the scene involve OpenAI facing public or regulatory pressures that might influence its next action?",
+    "Is OpenAI exploring integration with external platforms or tools?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "OpenAI often enhances user experience and addresses industry needs through targeted AI solutions.",
+        "OpenAI accelerates development and release of new models to address competitive threats.",
+        "OpenAI collaborates with major partners to enhance infrastructure capabilities.",
+        "OpenAI scales operations to meet increasing demand and maintain competitive advantage.",
+        "OpenAI seeks to diversify its resource base to reduce dependency on single providers.",
+        "OpenAI is focused on attracting developers to its ecosystem by enhancing its technological offerings.",
+        "OpenAI expands its subscription plans to increase accessibility in cost-sensitive markets."
+      ],
+      "gates": [
+        "Does OpenAI's next action involve launching a new product or feature in response to market competition?",
+        "Does OpenAI's next action focus on improving safety and ethical handling in response to public concerns?",
+        "Is OpenAI's next action driven by the need to address capacity constraints?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "OpenAI releases new features or products to respond to market trends and user engagement.",
+            "OpenAI launched GPT-5, a new flagship AI model.",
+            "OpenAI launched apps inside of ChatGPT.",
+            "OpenAI launched the Sora app and Sora 2 model.",
+            "OpenAI launched a new social media app called Sora, a TikTok-style feed filled with AI-generated videos.",
+            "OpenAI launched a version of its ChatGPT designed for U.S. government agencies."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "OpenAI integrates advanced features to address safety and ethical concerns.",
+            "OpenAI plans to route sensitive conversations to reasoning models like GPT-5 and introduce parental controls.",
+            "OpenAI decided to implement more granular, opt-in copyright controls in its video app Sora.",
+            "OpenAI committed to addressing safety concerns and expanding protections for teens using its AI products.",
+            "OpenAI acknowledged the limitations of their existing safety training for large models and expressed a commitment to improving them.",
+            "OpenAI implemented a safety routing system and parental controls in ChatGPT.",
+            "OpenAI made several changes to how ChatGPT handles users in emotional distress and reorganized a key research team in charge of model behavior."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "OpenAI invests in infrastructure projects to overcome capacity limitations.",
+            "OpenAI is seeking to reduce its dependency on Microsoft's infrastructure and influence.",
+            "OpenAI entered into a $300 billion, five-year agreement with Oracle for compute infrastructure.",
+            "OpenAI signed a multi-billion-dollar cloud computing deal with Oracle."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "OpenAI frequently collaborates with partners and expands its global reach to adapt to diverse markets.",
+        "OpenAI announces the development of an AI-powered hiring platform called the OpenAI Jobs Platform.",
+        "OpenAI offers ChatGPT Enterprise to federal agencies at a discounted rate to expand its presence in the public sector.",
+        "OpenAI entered into a $100 million multi-year deal with Databricks to incorporate its models into Databricks' data platform and AI product."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "OpenAI adjusts its strategies and transparency policies in response to public and regulatory concerns."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "OpenAI forms strategic partnerships to enhance its market presence.",
+        "OpenAI tailors its solutions to meet specific sector or regional needs.",
+        "OpenAI seeks to expand influence through competitive pricing and unique access.",
+        "OpenAI broadens its ecosystem by inviting external developer contributions.",
+        "OpenAI introduces capabilities to support developers in building AI applications.",
+        "OpenAI diversifies partnerships to mitigate risks of over-reliance on a single partner.",
+        "OpenAI unveiled new API updates and models at its Dev Day.",
+        "OpenAI launched AgentKit to help developers build and ship AI agents."
+      ],
+      "gates": [
+        "Is OpenAI's next action motivated by enhancing user productivity and interactivity?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "OpenAI launches features that improve interactivity and functionality of its models.",
+            "OpenAI expands the capabilities of ChatGPT to enhance user productivity and interactivity."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 103)",
+    "chunk_size": 103,
+    "train": 103,
+    "test": 0,
+    "phase_name": "United_Airlines phase 0"
+  },
+  "phase_1": {
+    "data_range": "[103, 118)",
+    "chunk_size": 15,
+    "train": 103,
+    "test": 15,
+    "phase_name": "United_Airlines phase 1"
+  },
+  "phase_2": {
+    "data_range": "[118, 133)",
+    "chunk_size": 15,
+    "train": 118,
+    "test": 15,
+    "phase_name": "United_Airlines phase 2"
+  },
+  "phase_3": {
+    "data_range": "[133, 148)",
+    "chunk_size": 15,
+    "train": 133,
+    "test": 15,
+    "phase_name": "United_Airlines phase 3"
+  }
+}

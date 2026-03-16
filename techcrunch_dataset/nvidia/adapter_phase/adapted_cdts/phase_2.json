@@ -1,0 +1,27 @@
+{
+  "statements": [
+    "Nvidia aims to maintain market presence despite regulatory challenges.",
+    "Nvidia forms partnerships with leading innovators in technology.",
+    "Nvidia frequently advances AI and GPU technology to meet computational needs.",
+    "Nvidia invests significantly in partnerships with companies such as OpenAI, making substantial financial commitments.",
+    "Nvidia makes strategic investments in key technological sectors like AI, autonomous vehicles, and energy storage.",
+    "Nvidia invests in companies at the forefront of AI innovation through its NVentures arm.",
+    "Nvidia invests heavily in AI infrastructure to enhance technological capabilities and support AI advancements.",
+    "Nvidia invests in developing infrastructure for technologies like humanoid robots and AI-native networks.",
+    "Nvidia announces substantial financial investments to enhance AI hardware capabilities.",
+    "Nvidia invests large sums, such as $100 billion, to strengthen its partnerships and hardware capabilities, particularly with companies like OpenAI."
+  ],
+  "gates": [
+    "Are there new or existing export restrictions that might influence Nvidia's next action?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Nvidia seeks to mitigate financial impacts through strategic investments and manufacturing shifts.",
+        "Nvidia actively engages in public discourse to influence policy and protect its business interests."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "Beginning",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "At the beginning of the 20th century Gimnasia was taking part, among with other institutions as Facultad de Medicina, Porteño, Belgrano AC and River Plate, in the third division of Argentina.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action described is Gimnasia taking part in the third division of Argentina along with other institutions. This participation can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor, satisfying the Attribution Test. It represents the interests and capacity of the club, satisfying the Successor Test. The action impacts the club's history and status, satisfying the Evaluation Scope. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football) does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "At the beginning of the 20th century, Club de Gimnasia y Esgrima La Plata (football) was taking part, among with other institutions as Facultad de Medicina, Porteño, Belgrano AC and River Plate, in the third division of Argentina.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when participating in the early 20th-century third division of Argentine football alongside other institutions like Facultad de Medicina, Porteño, Belgrano AC, and River Plate?"
+  },
+  {
+    "subsection": "Beginning",
+    "paragraph_id": 0,
+    "history": ")",
+    "token": 1,
+    "action": "The club also had a team competing in the junior category.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of having a team competing in the junior category can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football as a collective actor. It represents the interests and capacity of the club to develop and promote young talent, which is a common practice for football clubs. This action has a meaningful impact at the club level as it contributes to the club's future by nurturing young players. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football does not introduce any factual error, as it is consistent with the club's activities.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) also had a team competing in the junior category.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they have a team competing in the junior category?"
+  },
+  {
+    "subsection": "Beginning",
+    "paragraph_id": 1,
+    "history": "At the beginning of the 20th century Gimnasia was taking part, among with other institutions as Facultad de Medicina, Porteño , Belgrano AC and River Plate , in the third division of Argentina. The club also had a team competing in the junior category .\n\nIn 1905, Gimnasia had to left the field located in 13 and 71 street,",
+    "token": 77,
+    "action": "so the club decided to suspend all football activities, focusing on social activities.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The decision to suspend all football activities and focus on social activities can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, rather than an individual. This action likely represents the interests and capacity of the club as it was a strategic decision impacting the club's operations. The action has a meaningful impact at the level of the club, as it affected the club's participation in football competitions. Rewriting the action with the club as the subject does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) decided to suspend all football activities, focusing on social activities.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they had to leave their field in 1905 and were participating in the third division of Argentina?"
+  },
+  {
+    "subsection": "Beginning",
+    "paragraph_id": 1,
+    "history": "At the beginning of the 20th century Gimnasia was taking part, among with other institutions as Facultad de Medicina, Porteño , Belgrano AC and River Plate , in the third division of Argentina. The club also had a team competing in the junior category .\n\nIn 1905, Gimnasia had to left the field located in 13 and 71 street, ) This caused that many members left the club to form their own institution, which was named \" Estudiantes de La Plata \". In 1912, a group of football players who were in conflict with Estudiantes de La Plata joined Club Independencia.",
+    "token": 127,
+    "action": "This club merged with Gimnasia y Esgrima in 1914, restarting the practise of football.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The merger of Club Independencia with Gimnasia y Esgrima in 1914 to restart the practice of football can be attributed to the collective actions of the club, represents the interests and capacity of the club, has a meaningful impact on the club's football activities, and does not introduce a factual error when interpreted as part of the club's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) merged with Gimnasia y Esgrima in 1914, restarting the practise of football.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they faced challenges in maintaining their football activities and experienced membership changes in the early 20th century?"
+  }
+]

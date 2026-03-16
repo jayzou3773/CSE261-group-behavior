@@ -1,0 +1,110 @@
+[
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado, which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.",
+    "group": "Walmart",
+    "evaluation_reason": "The experimental stores with sustainable features were designed by Walmart, indicating the action can be attributed to Walmart as a collective actor. The initiative aligns with Walmart's interests in sustainability and innovation, suggesting it represents the company's capacity and authority. The action had a meaningful impact at the corporate level, as it was part of Walmart's broader strategy to explore sustainable practices. Replacing the subject with Walmart does not introduce any factual errors, as the action is consistent with Walmart's historical initiatives.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas, and the other in Aurora, Colorado, which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.",
+    "question": "What is the action of Walmart when designing experimental stores in late 2005 to incorporate sustainable and energy-efficient technologies?"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 1,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado , which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.",
+    "token": 53,
+    "action": "In March 2006, Walmart sought to appeal to a more affluent demographic, with the opening of a new supercenter in Plano, Texas, at the corner of Park Blvd. and the Dallas North Tollway which was intended to compete against stores that some viewed as more upscale and appealing.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of opening a new supercenter in Plano, Texas, to appeal to a more affluent demographic can be reasonably attributed to Walmart as a collective actor, as it aligns with their strategic business decisions. It represents the interests and capacity of Walmart and has a meaningful impact at the corporate level. Replacing the subject with Walmart does not introduce any factual errors in the context of the company's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In March 2006, Walmart sought to appeal to a more affluent demographic, with the opening of a new supercenter in Plano, Texas, at the corner of Park Blvd. and the Dallas North Tollway which was intended to compete against stores that some viewed as more upscale and appealing.",
+    "question": "What is the action of Walmart when they aim to attract a more affluent customer base following their experimental store designs in late 2005?"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 1,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado , which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.",
+    "token": 53,
+    "action": "The new store features wooden floors, wider aisles, a sushi bar, a coffee/sandwich shop, a Subway, and higher-end items such as microbrew beer, expensive wines, and high-end electronics.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action describes features of a new store that align with Walmart's strategy of experimenting with store designs and offerings, similar to the experimental stores in McKinney and Aurora. These features can be reasonably attributed to Walmart as a collective actor, represent the interests and authority of Walmart, and have a meaningful impact at the corporate level. Replacing the subject with Walmart does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart features wooden floors, wider aisles, a sushi bar, a coffee/sandwich shop, a Subway, and higher-end items such as microbrew beer, expensive wines, and high-end electronics.",
+    "question": "What is the action of Walmart when designing experimental stores in McKinney, Texas, and Aurora, Colorado, with features like wind turbines and photovoltaic solar panels?"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 2,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado , which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.\n\nIn March 2006, Walmart sought to appeal to a more affluent demographic, with the opening of a new supercenter in Plano, Texas , at the corner of Park Blvd. and the Dallas North Tollway which was intended to compete against stores that some viewed as more upscale and appealing. The new store features wooden floors, wider aisles, a sushi bar, a coffee/sandwich shop , a Subway , and higher-end items such as microbrew beer , expensive wines , and high-end electronics. The exterior sports the less-common hunter green background behind the Walmart letters instead of the trademark blue.\n\nIn response to the popularity of organic food supermarkets, such as Whole Foods and Wild Oats,",
+    "token": 192,
+    "action": "Walmart announced plans in May 2006, to increase the amount of organic food available in its stores.",
+    "group": "Walmart",
+    "evaluation_reason": "The action to increase the amount of organic food available in Walmart stores can be reasonably attributed to Walmart as a collective actor, as it was announced by the company. It represents the interests and capacity of Walmart to appeal to a more affluent demographic and respond to market trends. The action has a meaningful impact at the company level, as it involves changes in product offerings across stores. Replacing the subject with Walmart does not introduce any factual errors in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart announced plans in May 2006 to increase the amount of organic food available in its stores.",
+    "question": "What is the action of Walmart when responding to the growing popularity of organic food supermarkets like Whole Foods and Wild Oats?"
+  },
+  {
+    "subsection": "New ventures",
+    "paragraph_id": 2,
+    "history": "In late 2005, Walmart designed two experimental stores, one in McKinney, Texas and the other in Aurora, Colorado , which featured wind turbines, photovoltaic solar panels, biofuel-capable boilers, water-cooled refrigerators, and xeriscape gardens.\n\nIn March 2006, Walmart sought to appeal to a more affluent demographic, with the opening of a new supercenter in Plano, Texas , at the corner of Park Blvd. and the Dallas North Tollway which was intended to compete against stores that some viewed as more upscale and appealing. The new store features wooden floors, wider aisles, a sushi bar, a coffee/sandwich shop , a Subway , and higher-end items such as microbrew beer , expensive wines , and high-end electronics. The exterior sports the less-common hunter green background behind the Walmart letters instead of the trademark blue.\n\nIn response to the popularity of organic food supermarkets, such as Whole Foods and Wild Oats,",
+    "token": 192,
+    "action": "They announced that both conventionally grown and organic versions of certain products would be available, and the price of organic versions would not be more than 10% over the price of conventionally grown products.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of offering both conventionally grown and organic versions of certain products at a price not more than 10% over the conventionally grown products can be reasonably attributed to Walmart as a collective actor. This action aligns with Walmart's broader strategy to appeal to more affluent demographics and respond to the popularity of organic food supermarkets. It represents the interests and capacity of Walmart, as it was likely a strategic decision made at the corporate level to enhance their product offerings and competitiveness. The action has a meaningful impact at the level of Walmart, as it affects their product pricing and availability strategy across stores. Replacing the subject with Walmart does not introduce any historical or factual errors, as it fits within the context of Walmart's efforts to expand their market appeal and product offerings.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart announced that both conventionally grown and organic versions of certain products would be available, and the price of organic versions would not be more than 10% over the price of conventionally grown products.",
+    "question": "What is the action of Walmart when responding to the growing popularity of organic food supermarkets like Whole Foods and Wild Oats?"
+  },
+  {
+    "subsection": "Legal trouble",
+    "paragraph_id": 0,
+    "history": "Over the last decade or so, Walmart has become involved in numerous lawsuits for a variety of reasons.",
+    "token": 20,
+    "action": "They have also run into numerous discrimination cases in which employees are suing for being profiled out of money or out of jobs.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of running into numerous discrimination cases can be attributed to Walmart as a collective actor because such cases typically involve company policies or practices rather than isolated incidents by individuals. These cases likely represent the interests or practices of Walmart, as they involve systemic issues rather than individual actions. The impact of these cases is meaningful at the level of Walmart, as they affect the company's reputation and legal standing. Replacing the subject with Walmart does not introduce a factual error, as Walmart has faced multiple discrimination lawsuits historically.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart has also run into numerous discrimination cases in which employees are suing for being profiled out of money or out of jobs.",
+    "question": "What is the action of Walmart when employees sue the company for discrimination related to financial or employment profiling?"
+  },
+  {
+    "subsection": "Legal trouble",
+    "paragraph_id": 0,
+    "history": "Over the last decade or so, Walmart has become involved in numerous lawsuits for a variety of reasons.   For example, there were two separate cases, one in 2004 and one in 2005, in which black employees were suing two different Walmarts for denying them jobs based on race. These became so popular that the Reverend Jesse Jackson intervened and spoke during both of the proceedings.",
+    "token": 80,
+    "action": "There are also many lawsuits in which women are suing Wal-Mart for discriminating against them.",
+    "group": "Walmart",
+    "evaluation_reason": "The lawsuits against Walmart for discriminating against women can be reasonably attributed to Walmart as a collective actor, as they reflect systemic issues within the company rather than isolated incidents. These actions represent the interests and practices of Walmart as they involve company-wide policies or practices. The impact of these lawsuits is significant at the corporate level, affecting Walmart's reputation and potentially leading to changes in company policies. Rewriting the subject as Walmart does not introduce a factual error, as these lawsuits are part of Walmart's legal history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart is being sued by many women for discriminating against them.",
+    "question": "What is the action of Walmart when faced with lawsuits alleging discrimination against employees?"
+  },
+  {
+    "subsection": "Legal trouble",
+    "paragraph_id": 0,
+    "history": "Over the last decade or so, Walmart has become involved in numerous lawsuits for a variety of reasons.   For example, there were two separate cases, one in 2004 and one in 2005, in which black employees were suing two different Walmarts for denying them jobs based on race. These became so popular that the Reverend Jesse Jackson intervened and spoke during both of the proceedings.  In one article written in 2004, USA today mentioned 32 different lawsuits that involved women suing Walmart. But still, Walmart has prevailed. However, all of this has not had any effects on Walmart financially.",
+    "token": 124,
+    "action": "According to Fortune 500, Walmart still had $351 billion in revenue in 2007, a new high for the corporation.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action refers to Walmart's financial performance in 2007, which can be attributed to Walmart as a collective entity. It represents the interests and capacity of Walmart as a corporation and has a meaningful impact at the level of Walmart. Rewriting the subject as Walmart does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart, according to Fortune 500, still had $351 billion in revenue in 2007, a new high for the corporation.",
+    "question": "What is the action of Walmart when faced with numerous lawsuits and public scrutiny over the years, yet still achieving significant financial success according to Fortune 500 in 2007?"
+  },
+  {
+    "subsection": "Legal trouble",
+    "paragraph_id": 1,
+    "history": "Over the last decade or so, Walmart has become involved in numerous lawsuits for a variety of reasons. The majority of the suits are class action lawsuits in which employees are suing for unpaid wages. They have also run into numerous discrimination cases in which employees are suing for being profiled out of money or out of jobs. For example, there were two separate cases, one in 2004 and one in 2005, in which black employees were suing two different Walmarts for denying them jobs based on race. These became so popular that the Reverend Jesse Jackson intervened and spoke during both of the proceedings. There are also many lawsuits in which women are suing Wal-Mart for discriminating against them. In one article written in 2004, USA today mentioned 32 different lawsuits that involved women suing Walmart. But still, Walmart has prevailed. However, all of this has not had any effects on Walmart financially. According to Fortune 500, Walmart still had $351 billion in revenue in 2007, a new high for the corporation.\n\nOn December 3, 2008, the family of Walmart service worker Jdimytai Damour, who was killed by a stampede of shoppers frantically entering a Walmart store in Valley Stream, New York, on Black Friday, filed a wrongful death lawsuit against the corporation; Damour's family alleged Walmart of encouraging a mass number of customers to come to the store simultaneously. In addition, the Occupational Safety and Health Administration cited Walmart for \"...inadequate crowd management following the Nov. 28, 2008, death of an employee at its Valley Stream, New York, store. The worker died of asphyxiation after being knocked to the ground and trampled by a crowd of about 2,000 shoppers who surged into the store for its annual 'Blitz Friday' pre-holiday sales event.\"",
+    "token": 375,
+    "action": "The company went on to spend an estimated $2 million in legal fees fighting OSHA's $7,000 fine, because it apparently wished to prevent OSHA from establishing a precedent that would enable OSHA to influence Walmart's crowd control measures in the future.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of spending $2 million in legal fees to fight OSHA's fine can be reasonably attributed to Walmart as a collective actor, as it involves a strategic legal decision made by the corporation. It represents the interests and authority of Walmart, as it was likely carried out by its legal team and absorbed into the company's broader legal strategy. The action has a meaningful impact at the corporate level, as it reflects Walmart's approach to regulatory challenges and potential future implications for its operations. Rewriting the subject as 'Walmart' does not introduce a historical or factual error, as it aligns with the corporation's history of legal actions and strategies.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart went on to spend an estimated $2 million in legal fees fighting OSHA's $7,000 fine, because it apparently wished to prevent OSHA from establishing a precedent that would enable OSHA to influence Walmart's crowd control measures in the future.",
+    "question": "What is the action of Walmart when faced with a fine from OSHA related to inadequate crowd management following the death of an employee during a Black Friday sales event?"
+  }
+]

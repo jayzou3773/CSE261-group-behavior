@@ -1,0 +1,78 @@
+{
+  "statements": [
+    "Microsoft aligns financial strategies with long-term business goals.",
+    "Microsoft adjusts strategies to address market dynamics and regulatory issues.",
+    "Microsoft engages in strategic partnerships to enhance AI capabilities and technological infrastructure.",
+    "Microsoft continues significant investments in AI despite market volatility.",
+    "Microsoft plans to continue spending heavily on AI even during economic downturns.",
+    "Microsoft is involved in legal and financial dealings with OpenAI.",
+    "Microsoft is committed to expanding its AI infrastructure to maintain competitiveness in the tech industry."
+  ],
+  "gates": [
+    "Is Microsoft facing environmental challenges that could prompt investment in carbon offset initiatives?",
+    "Is there a need for Microsoft to enhance its technological infrastructure through partnerships?",
+    "Is there a focus on AI advancements that might lead to expanding data center capabilities?",
+    "Are competitive pressures in the tech industry influencing Microsoft's actions?",
+    "Is there a trend towards forming partnerships with AI developers?",
+    "Are community or environmental concerns prompting Microsoft to focus on sustainable practices?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Microsoft prioritizes carbon offsetting to meet environmental goals.",
+        "Microsoft purchases carbon removal credits to offset its carbon emissions."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft engages in strategic partnerships to boost technological capabilities.",
+        "Microsoft forms partnerships with organizations like OpenAI and Lambda to enhance AI infrastructure.",
+        "Microsoft entered into a multibillion-dollar deal with Lambda to acquire AI infrastructure.",
+        "Microsoft engaged in a revenue-sharing agreement with OpenAI.",
+        "Microsoft secured intellectual property rights to OpenAI's chip designs for its semiconductor efforts."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft invests in AI and cloud technologies to maintain competitiveness.",
+        "Microsoft announces significant capital expenditure for new data center projects.",
+        "Microsoft developed and deployed AI Factories in its global data centers to run OpenAI workloads.",
+        "Microsoft faces community backlash due to environmental concerns over data center expansions."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft enhances products with AI features to stay competitive.",
+        "Microsoft remains committed to AI investments despite economic challenges.",
+        "Microsoft laid off over 15,000 employees in 2025 as part of strategic shifts in response to AI advancements."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft expands AI capabilities across platforms to improve user experience.",
+        "Microsoft forms partnerships with media and content companies to enhance AI offerings.",
+        "Microsoft, through LinkedIn, added AI-powered search capabilities to its platform.",
+        "Microsoft signed an AI licensing deal with People Inc. to monetize content and improve AI offerings."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft adopts community-focused approaches in response to external pressures.",
+        "Microsoft addresses environmental and community concerns related to data center expansions.",
+        "Microsoft announced a 'community-first' approach to AI infrastructure, including commitments to manage electricity costs and environmental impact."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

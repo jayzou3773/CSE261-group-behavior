@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 180)",
+    "chunk_size": 180,
+    "train": 180,
+    "test": 0,
+    "phase_name": "McLaren phase 0"
+  },
+  "phase_1": {
+    "data_range": "[180, 206)",
+    "chunk_size": 26,
+    "train": 180,
+    "test": 26,
+    "phase_name": "McLaren phase 1"
+  },
+  "phase_2": {
+    "data_range": "[206, 232)",
+    "chunk_size": 26,
+    "train": 206,
+    "test": 26,
+    "phase_name": "McLaren phase 2"
+  },
+  "phase_3": {
+    "data_range": "[232, 258)",
+    "chunk_size": 26,
+    "train": 232,
+    "test": 26,
+    "phase_name": "McLaren phase 3"
+  }
+}

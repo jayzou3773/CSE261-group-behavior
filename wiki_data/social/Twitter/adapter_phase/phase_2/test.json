@@ -1,0 +1,80 @@
+[
+  {
+    "subsection": "Acquisition by Elon Musk",
+    "paragraph_id": 0,
+    "history": "Elon Musk initiated an acquisition of the American social media company Twitter, Inc. on April 14, 2022, and concluded it on October 27, 2022. Musk had begun buying shares of the company in January 2022, becoming its largest shareholder by April with a 9.1 percent ownership stake.  On April 14, Musk made an unsolicited offer to purchase the company, to which",
+    "token": 85,
+    "action": "Twitter's board responded with a \"poison pill\" strategy to resist a hostile takeover before unanimously accepting Musk's buyout offer of $44 billion on April 25.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action of Twitter's board responding with a 'poison pill' strategy to resist a hostile takeover meets all the conditions for group behavior. It can be attributed to Twitter as a collective actor (Attribution Test), represents the interests and authority of Twitter (Successor Test), has a meaningful impact on Twitter as a company (Evaluation Scope), and replacing the subject with Twitter does not introduce a historical or factual error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter responded with a \"poison pill\" strategy to resist a hostile takeover before unanimously accepting Musk's buyout offer of $44 billion on April 25.",
+    "question": "What is the action of Twitter when Elon Musk makes an unsolicited offer to purchase the company?",
+    "event_id": "Twitter_0046"
+  },
+  {
+    "subsection": "Acquisition by Elon Musk",
+    "paragraph_id": 1,
+    "history": "Elon Musk initiated an acquisition of the American social media company Twitter, Inc. on April 14, 2022, and concluded it on October 27, 2022. Musk had begun buying shares of the company in January 2022, becoming its largest shareholder by April with a 9.1 percent ownership stake. On April 14, Musk made an unsolicited offer to purchase the company, to which Musk stated that he planned to introduce new features to the platform, make its algorithms open-source, combat spambot accounts, and promote free speech, framing the acquisition as the cornerstone of X, an \" everything app \". In July, Musk announced his intention to terminate the agreement, asserting that Twitter had breached their agreement by refusing to crack down on spambot accounts.",
+    "token": 209,
+    "action": "The company filed a lawsuit against Musk in the Delaware Court of Chancery shortly thereafter, with a trial scheduled for the week of October 17.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of filing a lawsuit against Musk can be attributed to Twitter as a collective actor (Attribution Test), represents the interests and authority of Twitter (Successor Test), has a meaningful impact at the level of Twitter (Evaluation Scope), and does not introduce a factual error when the subject is replaced with Twitter (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter filed a lawsuit against Musk in the Delaware Court of Chancery shortly thereafter, with a trial scheduled for the week of October 17.",
+    "question": "What is the action of Twitter when Elon Musk announced his intention to terminate the acquisition agreement, claiming that Twitter had breached their agreement by not addressing spambot accounts?",
+    "event_id": "Twitter_0047"
+  },
+  {
+    "subsection": "Acquisition by Elon Musk",
+    "paragraph_id": 1,
+    "history": "Elon Musk initiated an acquisition of the American social media company Twitter, Inc. on April 14, 2022, and concluded it on October 27, 2022. Musk had begun buying shares of the company in January 2022, becoming its largest shareholder by April with a 9.1 percent ownership stake. On April 14, Musk made an unsolicited offer to purchase the company, to which Musk stated that he planned to introduce new features to the platform, make its algorithms open-source, combat spambot accounts, and promote free speech, framing the acquisition as the cornerstone of X, an \" everything app \". In July, Musk announced his intention to terminate the agreement, asserting that Twitter had breached their agreement by refusing to crack down on spambot accounts. Weeks before the trial was set to begin, Musk reversed course, announcing that he would move forward with the acquisition. The deal closed on October 28, with Musk immediately becoming Twitter's new owner and CEO.",
+    "token": 252,
+    "action": "Twitter was taken private and merged into a new parent company named X Corp.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action of Twitter being taken private and merged into X Corp can be attributed to Twitter as a collective actor (Attribution Test) since it was a formal corporate action following the acquisition. It represents the interests and authority of Twitter under its new ownership (Successor Test), and it has a meaningful impact on Twitter as it changes its corporate structure (Evaluation Scope). Rewriting the action as 'Twitter was taken private and merged into X Corp' does not introduce a factual error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter was taken private and merged into a new parent company named X Corp.",
+    "question": "What is the action of Twitter when Elon Musk completed the acquisition and became the new owner and CEO?",
+    "event_id": "Twitter_0048"
+  },
+  {
+    "subsection": "Acquisition by Elon Musk",
+    "paragraph_id": 1,
+    "history": "Elon Musk initiated an acquisition of the American social media company Twitter, Inc. on April 14, 2022, and concluded it on October 27, 2022. Musk had begun buying shares of the company in January 2022, becoming its largest shareholder by April with a 9.1 percent ownership stake. On April 14, Musk made an unsolicited offer to purchase the company, to which Musk stated that he planned to introduce new features to the platform, make its algorithms open-source, combat spambot accounts, and promote free speech, framing the acquisition as the cornerstone of X, an \" everything app \". In July, Musk announced his intention to terminate the agreement, asserting that Twitter had breached their agreement by refusing to crack down on spambot accounts. Weeks before the trial was set to begin, Musk reversed course, announcing that he would move forward with the acquisition. The deal closed on October 28, with Musk immediately becoming Twitter's new owner and CEO. Musk promptly fired several top executives, including previous CEO Parag Agrawal. Musk has since proposed several reforms to Twitter and laid off half of the company's workforce. Hundreds of employees then resigned from the company after Musk issued an ultimatum demanding they commit to \"extremely hardcore\" work. Linda Yaccarino was appointed CEO of X Corp.",
+    "token": 323,
+    "action": "In July 2023, the Twitter service was rebranded as X.",
+    "group": "Twitter",
+    "evaluation_reason": "The rebranding of Twitter to X can be reasonably attributed to Twitter as a collective actor since it was a decision made under the leadership of Elon Musk, who was acting in his capacity as the owner and CEO of Twitter. This action represents the interests and authority of Twitter as it aligns with Musk's vision for the company and has been institutionalized as part of Twitter's operations. The rebranding has a meaningful impact on Twitter as it changes the company's identity and branding strategy. Rewriting the subject of the action as Twitter does not introduce a historical or factual error, as it accurately reflects the company's transition under Musk's leadership.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In July 2023, Twitter was rebranded as X.",
+    "question": "What is the action of Twitter when Elon Musk completes the acquisition and implements significant changes to the company's structure and leadership?",
+    "event_id": "Twitter_0049"
+  },
+  {
+    "subsection": "Acquisition by Elon Musk",
+    "paragraph_id": 2,
+    "history": "Elon Musk initiated an acquisition of the American social media company Twitter, Inc. on April 14, 2022, and concluded it on October 27, 2022. Musk had begun buying shares of the company in January 2022, becoming its largest shareholder by April with a 9.1 percent ownership stake. On April 14, Musk made an unsolicited offer to purchase the company, to which Musk stated that he planned to introduce new features to the platform, make its algorithms open-source, combat spambot accounts, and promote free speech, framing the acquisition as the cornerstone of X, an \" everything app \". In July, Musk announced his intention to terminate the agreement, asserting that Twitter had breached their agreement by refusing to crack down on spambot accounts. Weeks before the trial was set to begin, Musk reversed course, announcing that he would move forward with the acquisition. The deal closed on October 28, with Musk immediately becoming Twitter's new owner and CEO. Musk promptly fired several top executives, including previous CEO Parag Agrawal. Musk has since proposed several reforms to Twitter and laid off half of the company's workforce. Hundreds of employees then resigned from the company after Musk issued an ultimatum demanding they commit to \"extremely hardcore\" work. Linda Yaccarino was appointed CEO of X Corp. Reactions to the buyout were mixed, with praise for Musk's planned reforms and vision for the company, particularly his calls for greater free speech, but criticism over fears of a potential rise in misinformation and disinformation, harassment, and hate speech on the platform. Within the United States, conservatives have largely supported the acquisition, while many liberals and former Twitter employees have voiced concerns about Musk's intentions.",
+    "token": 462,
+    "action": "Since becoming owner, Musk has faced backlash for his handling of the company and account suspensions, including the December 2022 suspensions of ten journalists.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action of suspending ten journalists in December 2022 can be reasonably attributed to Twitter as a collective actor, as it is a decision made by the company regarding account management. It represents the interests and authority of Twitter, as account suspensions are part of the platform's policy enforcement. The action has a meaningful impact at the level of Twitter, affecting its public perception and user base. Replacing the subject with Twitter does not introduce a factual error, as Twitter, under Musk's ownership, is responsible for such decisions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Since becoming owner, Twitter has faced backlash for its handling of the company and account suspensions, including the December 2022 suspensions of ten journalists.",
+    "question": "What is the action of Twitter when faced with backlash regarding its management and account suspensions, including those of journalists in December 2022?",
+    "event_id": "Twitter_0050"
+  },
+  {
+    "subsection": "Acquisition by Elon Musk",
+    "paragraph_id": 3,
+    "history": "Elon Musk initiated an acquisition of the American social media company Twitter, Inc. on April 14, 2022, and concluded it on October 27, 2022. Musk had begun buying shares of the company in January 2022, becoming its largest shareholder by April with a 9.1 percent ownership stake. On April 14, Musk made an unsolicited offer to purchase the company, to which Musk stated that he planned to introduce new features to the platform, make its algorithms open-source, combat spambot accounts, and promote free speech, framing the acquisition as the cornerstone of X, an \" everything app \". In July, Musk announced his intention to terminate the agreement, asserting that Twitter had breached their agreement by refusing to crack down on spambot accounts. Weeks before the trial was set to begin, Musk reversed course, announcing that he would move forward with the acquisition. The deal closed on October 28, with Musk immediately becoming Twitter's new owner and CEO. Musk promptly fired several top executives, including previous CEO Parag Agrawal. Musk has since proposed several reforms to Twitter and laid off half of the company's workforce. Hundreds of employees then resigned from the company after Musk issued an ultimatum demanding they commit to \"extremely hardcore\" work. Linda Yaccarino was appointed CEO of X Corp. Reactions to the buyout were mixed, with praise for Musk's planned reforms and vision for the company, particularly his calls for greater free speech, but criticism over fears of a potential rise in misinformation and disinformation, harassment, and hate speech on the platform. Within the United States, conservatives have largely supported the acquisition, while many liberals and former Twitter employees have voiced concerns about Musk's intentions. Elon Musk completed his acquisition of Twitter in October 2022; Musk acted as CEO of Twitter until June 2023 when he was succeeded by Linda Yaccarino.",
+    "token": 529,
+    "action": "Twitter was rebranded to X on July 23, 2023, and its domain name changed from twitter.com to x.com on May 17, 2024.",
+    "group": "Twitter",
+    "evaluation_reason": "The rebranding of Twitter to X and the change of its domain name from twitter.com to x.com are actions that can be reasonably attributed to Twitter as a collective entity. These actions were initiated by Elon Musk but represent the interests and authority of Twitter as they were institutionalized by the company. The rebranding and domain change have a meaningful impact at the level of Twitter, affecting its identity and operations. Rewriting the action with Twitter as the subject does not introduce a factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter was rebranded to X on July 23, 2023, and its domain name changed from twitter.com to x.com on May 17, 2024.",
+    "question": "What is the action of Twitter when Elon Musk rebrands the platform in July 2023?",
+    "event_id": "Twitter_0051"
+  }
+]

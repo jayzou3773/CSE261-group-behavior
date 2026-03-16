@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "date_range": "2025-01-06 ~ 2025-04-09",
+    "train": 69,
+    "test": 46,
+    "total": 115,
+    "phase_name": "google (2025-01-06 ~ 2025-04-09)"
+  },
+  "phase_1": {
+    "date_range": "2025-04-09 ~ 2025-07-15",
+    "train": 69,
+    "test": 46,
+    "total": 115,
+    "phase_name": "google (2025-04-09 ~ 2025-07-15)"
+  },
+  "phase_2": {
+    "date_range": "2025-07-15 ~ 2025-10-15",
+    "train": 68,
+    "test": 46,
+    "total": 114,
+    "phase_name": "google (2025-07-15 ~ 2025-10-15)"
+  },
+  "phase_3": {
+    "date_range": "2025-10-16 ~ 2026-03-01",
+    "train": 68,
+    "test": 46,
+    "total": 114,
+    "phase_name": "google (2025-10-16 ~ 2026-03-01)"
+  }
+}

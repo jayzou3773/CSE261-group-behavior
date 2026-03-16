@@ -1,0 +1,68 @@
+[
+  {
+    "subsection": "2006–2007",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Work on the project which would become Twitter started in February 2006.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of working on the project that would become Twitter can be attributed to Twitter as a collective actor, as it was a collaborative effort that led to the creation of the platform. It represents the interests and capacity of what would become Twitter, and it had a meaningful impact on the organization as it led to its foundation. Rewriting the subject as 'Twitter' does not introduce a factual error as it aligns with the history of the platform's development.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter started work on the project which would become it in February 2006."
+  },
+  {
+    "subsection": "2006–2007",
+    "paragraph_id": 3,
+    "history": "Work on the project which would become Twitter started in February 2006. In March 2006 Dorsey published the first Twitter post: \"just setting up my twttr.\"\n\nDorsey has explained the origin of the \"Twitter\" title:\n\n...we came across the word \"twitter\", and it was just perfect. The definition was \"a short burst of inconsequential information\", and \"chirps from birds\". And that's exactly what the product was.\n\nThe first Twitter prototype, developed by Dorsey and contractor Florian Weber, was used as an internal service for Odeo employees.",
+    "token": 121,
+    "action": "The full version was introduced publicly on July 15, 2006.",
+    "group": "Twitter",
+    "evaluation_reason": "The introduction of the full version of Twitter on July 15, 2006, satisfies all conditions: it can be attributed to Twitter as a collective actor, represents the interests and authority of Twitter, has a meaningful impact at the level of Twitter, and does not introduce a historical or factual error when Twitter is the subject of the action.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter was introduced publicly on July 15, 2006."
+  },
+  {
+    "subsection": "2006–2007",
+    "paragraph_id": 3,
+    "history": "Work on the project which would become Twitter started in February 2006. In March 2006 Dorsey published the first Twitter post: \"just setting up my twttr.\"\n\nDorsey has explained the origin of the \"Twitter\" title:\n\n...we came across the word \"twitter\", and it was just perfect. The definition was \"a short burst of inconsequential information\", and \"chirps from birds\". And that's exactly what the product was.\n\nThe first Twitter prototype, developed by Dorsey and contractor Florian Weber, was used as an internal service for Odeo employees.  In October 2006, Biz Stone, Evan Williams, Dorsey, and other members of Odeo formed Obvious Corporation and acquired Odeo, together with its assets—including Odeo.com and Twitter.com—from the investors and shareholders. Williams fired Glass, who was silent about his part in Twitter's startup until 2011.",
+    "token": 189,
+    "action": "Twitter spun off into its own company in April 2007.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of Twitter spinning off into its own company in April 2007 satisfies all conditions: it can be attributed to Twitter as a collective decision (Attribution Test), it represents the interests and authority of Twitter as an entity (Successor Test), it has a meaningful impact on the company level (Evaluation Scope), and replacing the subject with Twitter does not introduce a factual error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter became its own company in April 2007."
+  },
+  {
+    "subsection": "2006–2007",
+    "paragraph_id": 5,
+    "history": "Work on the project which would become Twitter started in February 2006. In March 2006 Dorsey published the first Twitter post: \"just setting up my twttr.\"\n\nDorsey has explained the origin of the \"Twitter\" title:\n\n...we came across the word \"twitter\", and it was just perfect. The definition was \"a short burst of inconsequential information\", and \"chirps from birds\". And that's exactly what the product was.\n\nThe first Twitter prototype, developed by Dorsey and contractor Florian Weber, was used as an internal service for Odeo employees. The full version was introduced publicly on July 15, 2006. In October 2006, Biz Stone , Evan Williams, Dorsey, and other members of Odeo formed Obvious Corporation and acquired Odeo, together with its assets—including Odeo.com and Twitter.com—from the investors and shareholders. Williams fired Glass, who was silent about his part in Twitter's startup until 2011. Twitter spun off into its own company in April 2007.\n\nWilliams provided insight into the ambiguity that defined this early period in a 2013 interview:\n\nWith Twitter, it wasn't clear what it was. They called it a social network, they called it microblogging, but it was hard to define, because it didn't replace anything. There was this path of discovery with something like that, where over time you figure out what it is.",
+    "token": 292,
+    "action": "Twitter actually changed from what we thought it was in the beginning, which we described as status updates and a social utility.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action describes a change in the conceptual understanding of Twitter from status updates and a social utility to something else. This change can be attributed to Twitter as a collective actor (Attribution Test) because it reflects the evolution of the platform's identity and purpose, which is a collective process involving the company as a whole. It represents the interests and capacity of Twitter (Successor Test) as it aligns with the company's ongoing development and strategic direction. The action has a meaningful impact at the level of Twitter (Evaluation Scope) because it signifies a shift in how the platform is perceived and used, affecting its development and user engagement. Rewriting the subject as 'Twitter' does not introduce a historical or factual error (Factual Consistency), as it aligns with the narrative of Twitter's evolution. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter actually changed from what it was in the beginning, which was described as status updates and a social utility."
+  },
+  {
+    "subsection": "2006–2007",
+    "paragraph_id": 6,
+    "history": "Work on the project which would become Twitter started in February 2006. In March 2006 Dorsey published the first Twitter post: \"just setting up my twttr.\"\n\nDorsey has explained the origin of the \"Twitter\" title:\n\n...we came across the word \"twitter\", and it was just perfect. The definition was \"a short burst of inconsequential information\", and \"chirps from birds\". And that's exactly what the product was.\n\nThe first Twitter prototype, developed by Dorsey and contractor Florian Weber, was used as an internal service for Odeo employees. The full version was introduced publicly on July 15, 2006. In October 2006, Biz Stone , Evan Williams, Dorsey, and other members of Odeo formed Obvious Corporation and acquired Odeo, together with its assets—including Odeo.com and Twitter.com—from the investors and shareholders. Williams fired Glass, who was silent about his part in Twitter's startup until 2011. Twitter spun off into its own company in April 2007.\n\nWilliams provided insight into the ambiguity that defined this early period in a 2013 interview:\n\nWith Twitter, it wasn't clear what it was. They called it a social network, they called it microblogging , but it was hard to define, because it didn't replace anything. There was this path of discovery with something like that, where over time you figure out what it is. Twitter actually changed from what we thought it was in the beginning, which we described as status updates and a social utility. It is that, in part, but the insight we eventually came to was Twitter was really more of an information network than it is a social network.\n\nIn 2006 Iconfactory was developing a twitter application called \" Twitterrific \" and developer Craig Hockenberry began a search for a shorter way to refer to \"Post a Twitter Update.\"",
+    "token": 386,
+    "action": "In 2007 they began using \"twit\" before Twitter developer Blaine Cook suggested that \"tweet\" be used instead.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of using 'tweet' instead of 'twit' was suggested by a Twitter developer, Blaine Cook, and was later adopted by Twitter as the standard term for posting an update. This satisfies the Attribution Test as the suggestion came from within the Twitter team. It also satisfies the Successor Test as the term 'tweet' was institutionalized by Twitter and became a key part of its brand identity. The Evaluation Scope is met because the adoption of 'tweet' had a significant impact on Twitter's branding and user experience. Lastly, replacing the subject with Twitter does not introduce a factual error, as it aligns with the historical development of Twitter's terminology.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2007, Twitter began using \"twit\" before Twitter developer Blaine Cook suggested that \"tweet\" be used instead."
+  },
+  {
+    "subsection": "2006–2007",
+    "paragraph_id": 7,
+    "history": "Work on the project which would become Twitter started in February 2006. In March 2006 Dorsey published the first Twitter post: \"just setting up my twttr.\"\n\nDorsey has explained the origin of the \"Twitter\" title:\n\n...we came across the word \"twitter\", and it was just perfect. The definition was \"a short burst of inconsequential information\", and \"chirps from birds\". And that's exactly what the product was.\n\nThe first Twitter prototype, developed by Dorsey and contractor Florian Weber, was used as an internal service for Odeo employees. The full version was introduced publicly on July 15, 2006. In October 2006, Biz Stone , Evan Williams, Dorsey, and other members of Odeo formed Obvious Corporation and acquired Odeo, together with its assets—including Odeo.com and Twitter.com—from the investors and shareholders. Williams fired Glass, who was silent about his part in Twitter's startup until 2011. Twitter spun off into its own company in April 2007.\n\nWilliams provided insight into the ambiguity that defined this early period in a 2013 interview:\n\nWith Twitter, it wasn't clear what it was. They called it a social network, they called it microblogging , but it was hard to define, because it didn't replace anything. There was this path of discovery with something like that, where over time you figure out what it is. Twitter actually changed from what we thought it was in the beginning, which we described as status updates and a social utility. It is that, in part, but the insight we eventually came to was Twitter was really more of an information network than it is a social network.\n\nIn 2006 Iconfactory was developing a twitter application called \" Twitterrific \" and developer Craig Hockenberry began a search for a shorter way to refer to \"Post a Twitter Update.\" In 2007 they began using \"twit\" before Twitter developer Blaine Cook suggested that \" tweet \" be used instead.\n\nThe use of the hashtag appeared in 2007, introduced by Chris Messina.",
+    "token": 429,
+    "action": "Messina struggled to get Twitter executives to adopt his idea but was eventually successful in convincing Twitter to trial the idea.",
+    "group": "Twitter",
+    "evaluation_reason": "The introduction of the hashtag can be reasonably attributed to Twitter as a collective actor because it was eventually adopted and institutionalized by Twitter, representing the interests and capacity of the company. The action had a meaningful impact at the level of Twitter, as hashtags became a significant feature of the platform. Replacing the subject with Twitter in the historical context does not introduce a factual error, as the adoption of hashtags is part of Twitter's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter struggled to adopt Messina's idea but was eventually successful in trialing the idea."
+  }
+]

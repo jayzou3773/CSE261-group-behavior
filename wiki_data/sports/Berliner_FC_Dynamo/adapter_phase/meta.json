@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 114)",
+    "chunk_size": 114,
+    "train": 114,
+    "test": 0,
+    "phase_name": "Berliner_FC_Dynamo phase 0"
+  },
+  "phase_1": {
+    "data_range": "[114, 131)",
+    "chunk_size": 17,
+    "train": 114,
+    "test": 17,
+    "phase_name": "Berliner_FC_Dynamo phase 1"
+  },
+  "phase_2": {
+    "data_range": "[131, 147)",
+    "chunk_size": 16,
+    "train": 131,
+    "test": 16,
+    "phase_name": "Berliner_FC_Dynamo phase 2"
+  },
+  "phase_3": {
+    "data_range": "[147, 163)",
+    "chunk_size": 16,
+    "train": 147,
+    "test": 16,
+    "phase_name": "Berliner_FC_Dynamo phase 3"
+  }
+}

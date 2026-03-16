@@ -1,0 +1,546 @@
+[
+    {
+        "id": "IWW",
+        "page": "History_of_the_Industrial_Workers_of_the_World",
+        "section": "Eastern Wobblies, western Wobblies;1906 split;1908 split;1924 split;Two IWWs, side by side",
+        "name": "Industrial Workers of the World",
+        "benchmark_count": 50,
+        "category": "organization"
+    },
+    {
+        "id": "the_Texas_Ranger_Division",
+        "page": "History_of_the_Texas_Ranger_Division",
+        "section": "Creation and early days;Mexican–American War;Civil War and late 19th century;Taft-Diaz assassination attempt;Mexican Revolution and early 20th century;Modernization and present day",
+        "name": "the Texas Ranger Division",
+        "benchmark_count": 52,
+        "category": "organization"
+    },
+    {
+        "id": "United_Nations",
+        "page": "United_Nations",
+        "section": "History",
+        "name": "United Nations",
+        "benchmark_count": 77,
+        "category": "organization"
+    },
+    {
+        "id": "Apple",
+        "page": "History_of_Apple_Inc.",
+        "section": "1971–1985: Jobs and Wozniak;1985–1997: Sculley, Spindler, Amelio;1997–2001: Apple's comeback;2001–2007: iPods, iTunes Store, Intel transition;2007–2011: Apple Inc., iPhone, iOS, iPad;2011–2020: Restructuring and Apple Watch;2020–present: 5G and Apple silicon;Financial history",
+        "name": "Apple Inc.",
+        "benchmark_count": 181,
+        "category": "technology"
+    },
+    {
+        "id": "Google",
+        "page": "History_of_Google",
+        "section": "History",
+        "name": "Google",
+        "benchmark_count": 57,
+        "category": "technology"
+    },
+    {
+        "id": "Microsoft",
+        "page": "History_of_Microsoft",
+        "section": "1975–1985: The founding of Microsoft;1985–1994: Windows and Office;1995–2007: Foray into the Web, Windows 95, Windows XP, and Xbox;2007–2011: Microsoft Azure, Windows Vista, Windows 7, and Microsoft Stores;2011–2014: Windows 8, Xbox One, Outlook.com, and Surface devices;2014–2020: Windows 10, Windows 10 Mobile, Microsoft Edge and HoloLens;2020–present: Acquisitions, Xbox Series X/S, and Windows 11",
+        "name": "Microsoft",
+        "benchmark_count": 138,
+        "category": "technology"
+    },
+    {
+        "id": "ExxonMobil",
+        "page": "History_of_ExxonMobil",
+        "section": "Standard Oil (1870–1911);Standard Oil Company of New Jersey (1911–1999);Standard Oil of New York (1911–1998);ExxonMobil (1998–present)",
+        "name": "ExxonMobil",
+        "benchmark_count": 284,
+        "category": "energy"
+    },
+    {
+        "id": "CVS",
+        "page": "CVS_Health",
+        "section": "History",
+        "name": "CVS Health",
+        "benchmark_count": 74,
+        "category": "healthcare"
+    },
+    {
+        "id": "Cornell",
+        "page": "History_of_Cornell_University",
+        "section": "Establishment;Early years;Coeducation;Nonsectarianism and religion on campus;Infrastructure innovations;Giving and alumni involvement;Support from New York State;Medical education;Cornell Aeronautical Laboratory;Race relations;Interdisciplinary studies;Affordability and use of the endowment;COVID-19 Pandemic;Portrayal in fiction",
+        "name": "Cornell University",
+        "benchmark_count": 120,
+        "category": "education"
+    },
+    {
+        "id": "Columbia",
+        "page": "History_of_Columbia_University",
+        "section": "Founding of King's College;King's College (1754–1784);Post-Revolutionary War (1784–1800);College stagnation (1800–1857);Expansion and Madison Avenue campus (1857–1896);Morningside Heights (1896–present)",
+        "name": "Columbia University",
+        "benchmark_count": 124,
+        "category": "education"
+    },
+    {
+        "id": "GaTech",
+        "page": "History_of_the_Georgia_Institute_of_Technology",
+        "section": "Establishment (Before 1888);Early years (1888–1896);Engineering school (1896–1905);World War I (1905–1922);Technological university (1922–1944);Postwar changes and unrest (1944–1956);Integration and expansion (1956–1972);Research expansion (1972–1987);Restructuring controversy (1987–1994);Modern history (1994–present)",
+        "name": "The Georgia Institute of Technology",
+        "benchmark_count": 132,
+        "category": "education"
+    },
+    {
+        "id": "Harvard",
+        "page": "History_of_Harvard_University",
+        "section": "17th century;18th century;19th century;20th century;21st century;Graduate schools",
+        "name": "Harvard University",
+        "benchmark_count": 96,
+        "category": "education"
+    },
+    {
+        "id": "IC",
+        "page": "History_of_Imperial_College_London",
+        "section": "Founding Colleges;20th century;21st century",
+        "name": "Imperial College London",
+        "benchmark_count": 48,
+        "category": "education"
+    },
+    {
+        "id": "MIT",
+        "page": "Massachusetts_Institute_of_Technology",
+        "section": "History",
+        "name": "Massachusetts Institute_of Technology",
+        "benchmark_count": 80,
+        "category": "education"
+    },
+    {
+        "id": "Nankai_University",
+        "page": "History_of_Nankai_University",
+        "section": "Preparation and establishment;Early years (1919–1937);Effects of the Second Sino-Japanese War;National Southwestern Associated University period (1937–1945);Reestablishment in Tianjin (1946–1948);From 1949 to Before the Cultural Revolution (1949–1965);The Cultural Revolution Period (1966–1976);Post-Reform Era (1976–)",
+        "name": "Nankai University",
+        "benchmark_count": 65,
+        "category": "education"
+    },
+    {
+        "id": "Princeton",
+        "page": "History_of_Princeton_University",
+        "section": "College of New Jersey;New location;Princeton University;1960s and 1970s;1980s and 1990s;2000 to present;Student activism post 2000;In service to the nation",
+        "name": "Princeton University",
+        "benchmark_count": 56,
+        "category": "education"
+    },
+    {
+        "id": "Stanford",
+        "page": "History_of_Stanford_University",
+        "section": "Origins and early years (1885–1906);Post-founders (1906–1941);World War II and late 20th century;21st century",
+        "name": "Stanford University",
+        "benchmark_count": 77,
+        "category": "education"
+    },
+    {
+        "id": "THU",
+        "page": "History_of_Tsinghua_University",
+        "section": "Origins;Republican era;Early PRC;During the Cultural Revolution;1990s",
+        "name": "Tsinghua University",
+        "benchmark_count": 48,
+        "category": "education"
+    },
+    {
+        "id": "UCLA",
+        "page": "History_of_the_University_of_California,_Los_Angeles",
+        "section": "Early years;Move to Westwood;Growth of the university;UCLA during World War II;UCLA in the McCarthy era;The California Master Plan;The Charles Young era;A new century",
+        "name": "University of California, Los Angeles",
+        "benchmark_count": 92,
+        "category": "education"
+    },
+    {
+        "id": "UPenn",
+        "page": "History_of_the_University_of_Pennsylvania",
+        "section": "History",
+        "name": "University of Pennsylvania",
+        "benchmark_count": 88,
+        "category": "education"
+    },
+    {
+        "id": "Yale",
+        "page": "Yale_University",
+        "section": "History",
+        "name": "Yale University",
+        "benchmark_count": 96,
+        "category": "education"
+    },
+    {
+        "id": "The_Beatles",
+        "page": "The_Beatles",
+        "section": "History",
+        "name": "The Beatles",
+        "benchmark_count": 107,
+        "category": "entertainment"
+    },
+    {
+        "id": "The_Rolling_Stones",
+        "page": "The_Rolling_Stones",
+        "section": "History",
+        "name": "The Rolling Stones",
+        "benchmark_count": 175,
+        "category": "entertainment"
+    },
+    {
+        "id": "Target",
+        "page": "History_of_Target_Corporation",
+        "section": "1902–1961: Dayton Company;1962–1975: Founding of Target;1975–1981: Early prosperity;1982–1999: Nationwide expansion;2000–2011: Target Corporation;2011–2015: Initiatives, Canada and data breach;2016–2020: Later years;Since 2020",
+        "name": "Target Corporation",
+        "benchmark_count": 136,
+        "category": "retail"
+    },
+    {
+        "id": "Walmart",
+        "page": "History_of_Walmart",
+        "section": "1960s and 1970s;1980s and 1990s;21st century",
+        "name": "Walmart",
+        "benchmark_count": 46,
+        "category": "retail"
+    },
+    {
+        "id": "Nintendo",
+        "page": "History_of_Nintendo",
+        "section": "1889–1949: <i>Hanafuda</i> cards;1949–1966: Disney partnership and public listing;1966–1972: Toy company and new ventures;1972–1983: Arcade, Color TV-Game, and Game & Watch;1983–1989: Famicom and Nintendo Entertainment System;1989–1996: Game Boy, Super Nintendo Entertainment System, and Virtual Boy;1996–2001: Nintendo 64 and Game Boy Color;2001–2004: Game Boy Advance and GameCube;2004–2011: Nintendo DS and Wii;2011–2017: Nintendo 3DS and Wii U;2017–2025: Nintendo Switch;2025—present: Nintendo Switch 2",
+        "name": "Nintendo",
+        "benchmark_count": 320,
+        "category": "game"
+    },
+    {
+        "id": "MiHoYo",
+        "page": "MiHoYo",
+        "section": "History",
+        "name": "MiHoYo",
+        "benchmark_count": 211,
+        "category": "game"
+    },
+    {
+        "id": "Blizzard",
+        "page": "Blizzard_Entertainment",
+        "section": "History",
+        "name": "Blizzard Entertainment",
+        "benchmark_count": 128,
+        "category": "game"
+    },
+    {
+        "id": "Alfa_Romeo",
+        "page": "History_of_Alfa_Romeo",
+        "section": "ALFA;The birth of the Alfa Romeo brand;The early postwar period and the 1920s;The 1930s and 1940s;The 1950s;The 1960s;The 1970s;The 1980s;The 1990s;The 2000s and 2010s",
+        "name": "Alfa Romeo",
+        "benchmark_count": 191,
+        "category": "automotive"
+    },
+    {
+        "id": "BMW",
+        "page": "History_of_BMW",
+        "section": "Aircraft and industrial engines;Motorcycles;Automobiles",
+        "name": "BMW",
+        "benchmark_count": 100,
+        "category": "automotive"
+    },
+    {
+        "id": "Chrysler",
+        "page": "History_of_Chrysler",
+        "section": "History",
+        "name": "Chrysler",
+        "benchmark_count": 285,
+        "category": "automotive"
+    },
+    {
+        "id": "Ford",
+        "page": "History_of_Ford_Motor_Company",
+        "section": "Foundation;Early developments and assembly line;Post-World War I developments;Post-World War II developments;Recapitalization, restructuring",
+        "name": "Ford Motor Company",
+        "benchmark_count": 81,
+        "category": "automotive"
+    },
+    {
+        "id": "General_Motors",
+        "page": "History_of_General_Motors",
+        "section": "1907–1929;1929–1958;1958–1980;1980–present;History of General Motors in various countries",
+        "name": "General Motors",
+        "benchmark_count": 168,
+        "category": "automotive"
+    },
+    {
+        "id": "Lamborghini",
+        "page": "History_of_Lamborghini",
+        "section": "1963–1972 – Ferruccio Lamborghini;1973–1977 – Rossetti;1978–1986 – Bankruptcy and Mimran;1987–1993 – Chrysler;1994–1997 – Indonesian and Malaysian Ownership;1998–present – Audi",
+        "name": "Lamborghini",
+        "benchmark_count": 197,
+        "category": "automotive"
+    },
+    {
+        "id": "Volkswagen",
+        "page": "Volkswagen",
+        "section": "History",
+        "name": "Volkswagen",
+        "benchmark_count": 117,
+        "category": "automotive"
+    },
+    {
+        "id": "Al_Ahly_SC",
+        "page": "History_of_Al_Ahly_SC",
+        "section": "Establishment and start of the club",
+        "name": "Al Ahly SC",
+        "benchmark_count": 250,
+        "category": "sports"
+    },
+    {
+        "id": "Berliner_FC_Dynamo",
+        "page": "History_of_Berliner_FC_Dynamo",
+        "section": "Background: SC Dynamo Berlin (1954–1966);Founding and rise (1966–1978);Golden era (1978–1989);FC Berlin, decline and insolvency (1989–2004);Consolidation (2004-2014);Regionalliga Nordost (2014-present)",
+        "name": "Berliner FC Dynamo",
+        "benchmark_count": 163,
+        "category": "sports"
+    },
+    {
+        "id": "CR_Flamengo",
+        "page": "History_of_CR_Flamengo",
+        "section": "Football",
+        "name": "CR Flamengo",
+        "benchmark_count": 251,
+        "category": "sports"
+    },
+    {
+        "id": "CR_Vasco_da_Gama",
+        "page": "History_of_CR_Vasco_da_Gama",
+        "section": "Football",
+        "name": "CR Vasco da Gama",
+        "benchmark_count": 441,
+        "category": "sports"
+    },
+    {
+        "id": "Dallas_Cowboys",
+        "page": "History_of_the_Dallas_Cowboys",
+        "section": "1960s;1970s;1980s;1990s;2000s;2010s;2020s",
+        "name": "Dallas Cowboys",
+        "benchmark_count": 203,
+        "category": "sports"
+    },
+    {
+        "id": "Derry_City_F.C.",
+        "page": "History_of_Derry_City_F.C.",
+        "section": "Foundation and the attaining of senior status (1913–29);The early years in the Irish League (1929–49);The fair fifties and the swinging sixties (1949–65);Security concerns during the 'Troubles' (Late 1960s–1985);Admission into the League of Ireland, instant progress and ensuing success (1985–present);Financial difficulties and flirtation with relegation (2000–04);The introduction of full-time professional football and the reign of Stephen Kenny (2004–06);Recent times (2006–present);History in European competition (1964–present)",
+        "name": "Derry City F.C.",
+        "benchmark_count": 97,
+        "category": "sports"
+    },
+    {
+        "id": "FC_Bayern_Munich",
+        "page": "History_of_FC_Bayern_Munich",
+        "section": "Through World War II;Transition years 1946–1962;Early successes in the Bundesliga;Golden years;Renewed success in the 1980s;Beginning of the new millennium;Treble of 2012–13;Pep Guardiola era;Continued domestic dominance",
+        "name": "FC Bayern Munich",
+        "benchmark_count": 104,
+        "category": "sports"
+    },
+    {
+        "id": "Fluminense_FC",
+        "page": "History_of_Fluminense_FC",
+        "section": "Chronology",
+        "name": "Fluminense FC",
+        "benchmark_count": 784,
+        "category": "sports"
+    },
+    {
+        "id": "GELP",
+        "page": "History_of_Club_de_Gimnasia_y_Esgrima_La_Plata_(football)",
+        "section": "Beginning;Promotion and debut in Primera;First title in Primera and European tour;\"El Expreso\";Irregular performances (1934-1960);Minor titles;La Barredora (1970);Primera B (1980-1984);Return to Primera División;Copa Conmebol 1992;Another title after 65 years;Sanwa Bank Cup (1994);From Griguol to Troglio (1994-2006);2006–07 crisis;2007–08: New management;2013, 2014 and 2015: Renaissance;2016, 2017 and 2018: Freefall;2019-2020: Diego Maradona;2021-present: Up hill",
+        "name": "Club de Gimnasia y Esgrima La Plata (football)",
+        "benchmark_count": 87,
+        "category": "sports"
+    },
+    {
+        "id": "Grêmio_FBPA",
+        "page": "History_of_Grêmio_FBPA",
+        "section": "1903–1936: Foundation and amateur era;1937–1953: Professionalism at the club;1954–1980: Inauguration of the Olímpico and eleven Gaúcho titles;1981–1982: A prelude to triumphs;1983–1990: World title and unprecedented national titles;1991–2002: Relegation and Libertadores triumph;2003–2004: Second relegation;2005–2008: Return to Série A and runner-up finishes;2009–2012: Inconsistencies and farewell to the Olímpico;2013–2016: Early years at the Arena;2016–2021 – The Renato Portaluppi era;2021–2023 – Campeonato Gaúcho titles, relegation, and Luis Suárez's arrival",
+        "name": "Grêmio FBPA",
+        "benchmark_count": 185,
+        "category": "sports"
+    },
+    {
+        "id": "R.S.C._Anderlecht",
+        "page": "History_of_R.S.C._Anderlecht",
+        "section": "The early years (1908–1935);First major successes (1935–1968);The European successes (1968–1984);Decline in Europe (1984–2000);Recent years (2000–present)",
+        "name": "R.S.C. Anderlecht",
+        "benchmark_count": 108,
+        "category": "sports"
+    },
+    {
+        "id": "Real_Madrid_CF",
+        "page": "History_of_Real_Madrid_CF",
+        "section": "Early years;The Bernabéu Era (1943–1978);The De Carlos Era (1978–1985);The Mendoza Era (1985–1995);The Sanz era (1995–2000);The Galactico/Pérez Era (2000–2006);The Calderón Era (2006–2009);Second Florentino Pérez era (2009–present)",
+        "name": "Real Madrid CF",
+        "benchmark_count": 109,
+        "category": "sports"
+    },
+    {
+        "id": "Red_Bull_Racing",
+        "page": "Red_Bull_Racing",
+        "section": "History",
+        "name": "Red Bull Racing",
+        "benchmark_count": 134,
+        "category": "sports"
+    },
+    {
+        "id": "SE_Palmeiras",
+        "page": "History_of_SE_Palmeiras",
+        "section": "The birth of Palestra Itália (1914–1942);Palestra becomes Palmeiras;The dawn of a new era;Palmeiras in the 21st century;2014 – Centennial, the start of the new Arena Era, and a return to greatness",
+        "name": "SE Palmeiras",
+        "benchmark_count": 547,
+        "category": "sports"
+    },
+    {
+        "id": "Twitter",
+        "page": "History_of_Twitter",
+        "section": "Background;2006–2007;2007–2010;2010–2014;2014–2020;2020–2022;Acquisition by Elon Musk",
+        "name": "Twitter",
+        "benchmark_count": 60,
+        "category": "social"
+    },
+    {
+        "id": "British_Museum",
+        "page": "British_Museum",
+        "section": "History",
+        "name": "British Museum",
+        "benchmark_count": 129,
+        "category": "museum"
+    },
+    {
+        "id": "Airbus",
+        "page": "History_of_Airbus",
+        "section": "1970–2000: Airbus Industrie GIE;2000–2014: European Aeronautic Defence and Space Company NV (EADS);2014–2015: Airbus Group NV;2015–2017: Airbus Group SE;2017–present: Airbus SE;Competition with Boeing",
+        "name": "Airbus",
+        "benchmark_count": 71,
+        "category": "aerospace"
+    },
+    {
+        "id": "Boeing",
+        "page": "History_of_Boeing",
+        "section": "History",
+        "name": "Boeing",
+        "benchmark_count": 159,
+        "category": "aerospace"
+    },
+    {
+        "id": "British_Caledonian",
+        "page": "British_Caledonian",
+        "section": "History",
+        "name": "British Caledonian",
+        "benchmark_count": 508,
+        "category": "aerospace"
+    },
+    {
+        "id": "Cubana_de_Aviación",
+        "page": "History_of_Cubana_de_Aviación",
+        "section": "History",
+        "name": "Cubana_de_Aviación",
+        "benchmark_count": 263,
+        "category": "aerospace"
+    },
+    {
+        "id": "Delta",
+        "page": "History_of_Delta_Air_Lines",
+        "section": "Timeline",
+        "name": "Delta Air Lines",
+        "benchmark_count": 85,
+        "category": "aerospace"
+    },
+    {
+        "id": "United_Airlines",
+        "page": "History_of_United_Airlines",
+        "section": "Beginnings;Deregulation Era;Predecessors;Brand history;Former hubs;Historical fleet",
+        "name": "United Airlines",
+        "benchmark_count": 243,
+        "category": "aerospace"
+    },
+    {
+        "id": "Burger_King",
+        "page": "History_of_Burger_King",
+        "section": "History",
+        "name": "Burger King",
+        "benchmark_count": 181,
+        "category": "catering"
+    },
+    {
+        "id": "ABC",
+        "page": "History_of_the_American_Broadcasting_Company",
+        "section": "Blue Network (1927–1945);Entry into television (1945–1949);American Broadcasting-Paramount Theatres;Transition to color (1960s);Success in television (1971–1980);Merger with Capital Cities, purchase of ESPN, and reprogramming Friday nights (1981–1990);Sale to Disney (1991–2000);New century, new programs; divisional restructuring (2001–2009);Current state (2010–present)",
+        "name": "The American Broadcasting Company",
+        "benchmark_count": 217,
+        "category": "broadcast"
+    },
+    {
+        "id": "BBC",
+        "page": "BBC",
+        "section": "History",
+        "name": "The British Broadcasting Corporation",
+        "benchmark_count": 196,
+        "category": "broadcast"
+    },
+    {
+        "id": "Cartoon_Network",
+        "page": "History_of_Cartoon_Network",
+        "section": "1986–1992: Development;1992–1997: Launch and Checkerboard era;1997–2004: Starburst and Powerhouse eras;2004–2007: CN City and Yes! eras;2007–2010: Fall and Noods eras;2010–2016: CHECK it era;2016–2020: Dimensional era;2020–present: Redraw Your World and Prism eras",
+        "name": "Cartoon Network",
+        "benchmark_count": 75,
+        "category": "broadcast"
+    },
+    {
+        "id": "CBS",
+        "page": "History_of_CBS",
+        "section": "Early radio years;Television years: Expansion and growth;Conglomerate",
+        "name": "CBS",
+        "benchmark_count": 353,
+        "category": "broadcast"
+    },
+    {
+        "id": "CNN",
+        "page": "History_of_CNN",
+        "section": "1980–1990: Early history;1990–2001: Leadership under Tom Johnson;2001–2007: Restarting business;2007–2017: Partnering events;2018–present: New ownerships and expansion",
+        "name": "CNN",
+        "benchmark_count": 195,
+        "category": "broadcast"
+    },
+    {
+        "id": "Freeform",
+        "page": "History_of_Freeform",
+        "section": "CBN Satellite Service (1977–1988);The Family Channel (1988–1998);Fox Family (1998–2001);ABC Family (2001–2016);Freeform (2016–present)",
+        "name": "Freeform",
+        "benchmark_count": 112,
+        "category": "broadcast"
+    },
+    {
+        "id": "TBS",
+        "page": "History_of_TBS_(American_TV_channel)",
+        "section": "Early years;WTCG is beamed via satellite;Initial change to WTBS;Time Warner purchase; shift towards comedy;Split from the Atlanta signal;AT&T ownership;2022-present: Warner Bros. Discovery era",
+        "name": "TBS",
+        "benchmark_count": 256,
+        "category": "broadcast"
+    },
+    {
+        "id": "The_Australian_Broadcasting_Corporation",
+        "page": "History_of_the_Australian_Broadcasting_Corporation",
+        "section": "Origins;World War II;Post-war;The television era: 1956;1960s and 1970s;1980s;1990s;2000s;2010s;2020s",
+        "name": "The Australian Broadcasting Corporation",
+        "benchmark_count": 157,
+        "category": "broadcast"
+    },
+    {
+        "id": "The_WB",
+        "page": "History_of_The_WB",
+        "section": "Background;1990s;2000s",
+        "name": "The WB",
+        "benchmark_count": 41,
+        "category": "broadcast"
+    },
+    {
+        "id": "WGN_America",
+        "page": "WGN_America",
+        "section": "History",
+        "name": "WGN America",
+        "benchmark_count": 111,
+        "category": "broadcast"
+    }
+]

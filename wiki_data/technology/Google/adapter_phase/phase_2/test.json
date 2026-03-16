@@ -1,0 +1,80 @@
+[
+  {
+    "subsection": "2020s",
+    "paragraph_id": 3,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020. The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications. In January 2021, the Australian Government proposed legislation that would require Google and Facebook to pay media companies for the right to use their content.",
+    "token": 212,
+    "action": "In response, Google threatened to close off access to its search engine in Australia.",
+    "group": "Google",
+    "evaluation_reason": "The candidate action of Google threatening to close off access to its search engine in Australia satisfies all the conditions for being considered a valid group behavior of Google. It is a strategic response to the proposed Australian legislation, representing Google's collective interests and authority. The action was not a private act of an individual but a corporate decision that aligns with Google's business strategy. It has a meaningful impact at the organizational level, as it involves a significant service (Google Search) and affects Google's operations in Australia. Replacing the subject with 'Google' does not introduce any historical or factual errors, as it accurately reflects the company's stance and actions during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Google threatened to close off access to its search engine in Australia.",
+    "question": "What is the action of Google when the Australian Government proposed legislation requiring Google to pay media companies for using their content?",
+    "event_id": "Google_0046"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 4,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020. The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications. In January 2021, the Australian Government proposed legislation that would require Google and Facebook to pay media companies for the right to use their content.",
+    "token": 228,
+    "action": "In March 2021, Google reportedly paid $20 million for Ubisoft ports on Google Stadia.",
+    "group": "Google",
+    "evaluation_reason": "The candidate action of Google reportedly paying $20 million for Ubisoft ports on Google Stadia satisfies all conditions: it can be attributed to Google as a collective actor (Attribution Test), it represents Google's interests in expanding its gaming platform (Successor Test), it impacts Google at a corporate level (Evaluation Scope), and replacing the subject with Google in the historical context does not introduce a factual error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In March 2021, Google reportedly paid $20 million for Ubisoft ports on Google Stadia.",
+    "question": "What is the action of Google when faced with the need to enhance its gaming platform, Google Stadia, in the context of previous financial and strategic adjustments during the COVID-19 pandemic?",
+    "event_id": "Google_0047"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 4,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020. The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications. In January 2021, the Australian Government proposed legislation that would require Google and Facebook to pay media companies for the right to use their content.",
+    "token": 228,
+    "action": "Google spent \"tens of millions of dollars\" on getting major publishers such as Ubisoft and Take-Two to bring some of their biggest games to Stadia.",
+    "group": "Google",
+    "evaluation_reason": "The action of spending 'tens of millions of dollars' to bring major games to Stadia can be reasonably attributed to Google as a collective actor, as it involves significant financial investment and strategic decision-making that would require corporate approval. It represents the interests and capacity of Google to enhance its gaming platform, Stadia, and aligns with Google's broader business strategy. The action has a meaningful impact at the level of Google, as it pertains to the company's efforts to compete in the gaming industry. Rewriting the subject as Google does not introduce any historical or factual errors, as it fits within the context of Google's strategic initiatives.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Google spent \"tens of millions of dollars\" on getting major publishers such as Ubisoft and Take-Two to bring some of their biggest games to Stadia.",
+    "question": "What is the action of Google when faced with the challenge of expanding its gaming platform and attracting major publishers during the COVID-19 pandemic?",
+    "event_id": "Google_0048"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 5,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020. The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications. In January 2021, the Australian Government proposed legislation that would require Google and Facebook to pay media companies for the right to use their content. [ citation needed ] In April 2021, The Wall Street Journal reported that",
+    "token": 296,
+    "action": "Google ran a years-long program called 'Project Bernanke' that used data from past advertising bids to gain an advantage over competing ad services.",
+    "group": "Google",
+    "evaluation_reason": "The action 'Project Bernanke' is attributed to Google as a collective actor, as it involves the use of data from past advertising bids, which is a strategic decision likely made at the organizational level. It represents the interests and capacity of Google, as it aims to gain an advantage over competing ad services, aligning with Google's business objectives. The action has a meaningful impact at the level of Google, as it potentially affects Google's advertising business. Rewriting the subject of the action as 'Google' does not introduce a historical or factual error, as it fits within Google's history of strategic business practices.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Google ran a years-long program called 'Project Bernanke' that used data from past advertising bids to gain an advantage over competing ad services.",
+    "question": "What is the action of Google when it utilizes data from past advertising bids to influence its competitive position in the advertising market?",
+    "event_id": "Google_0049"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 6,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020. The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications. In January 2021, the Australian Government proposed legislation that would require Google and Facebook to pay media companies for the right to use their content. [ citation needed ] In April 2021, The Wall Street Journal reported that This was revealed in documents concerning the antitrust lawsuit filed by ten US states against Google in December.",
+    "token": 344,
+    "action": "In June 2023, Google stated it would remove Canadian news links from its services throughout the country due to legislation from the Canadian government that would require Google and other online platforms such as Facebook to pay for news articles being shown on their platforms.",
+    "group": "Google",
+    "evaluation_reason": "The action of removing Canadian news links from Google's services can be reasonably attributed to Google as a collective actor, as it is a decision made by the company in response to Canadian legislation. This action represents the interests and authority of Google, as it aligns with their previous responses to similar legislative challenges (e.g., Australia's proposed legislation). The action has a meaningful impact at the level of Google, affecting its services and users in Canada. Replacing the subject with 'Google' does not introduce a historical or factual error, as it fits within the context of Google's past actions and responses to regulatory challenges.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In June 2023, Google stated it would remove Canadian news links from its services throughout the country due to legislation from the Canadian government that would require Google and other online platforms such as Facebook to pay for news articles being shown on their platforms.",
+    "question": "What is the action of Google when faced with legislation requiring online platforms to compensate media companies for displaying their news content?",
+    "event_id": "Google_0050"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 7,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020. The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications. In January 2021, the Australian Government proposed legislation that would require Google and Facebook to pay media companies for the right to use their content. [ citation needed ] In April 2021, The Wall Street Journal reported that This was revealed in documents concerning the antitrust lawsuit filed by ten US states against Google in December. In September 2024,",
+    "token": 399,
+    "action": "Google and its parent company Alphabet Inc. were fined 2.42 billion euros by the European Commission for an antitrust case surrounding Google's shopping service.",
+    "group": "Google",
+    "evaluation_reason": "The action of Google and its parent company Alphabet Inc. being fined by the European Commission for an antitrust case surrounding Google's shopping service satisfies all conditions. It is a collective action attributed to Google (Attribution Test), represents Google's interests and authority (Successor Test), has a meaningful impact on Google as a company (Evaluation Scope), and does not introduce a factual error when Google is the subject (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Google was fined 2.42 billion euros by the European Commission for an antitrust case surrounding its shopping service.",
+    "question": "What is the action of Google when faced with antitrust cases and regulatory challenges from government bodies, similar to the situation with the European Commission regarding its shopping service?",
+    "event_id": "Google_0051"
+  }
+]

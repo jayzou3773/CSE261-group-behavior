@@ -1,0 +1,24 @@
+[
+  {
+    "subsection": "Background",
+    "paragraph_id": 1,
+    "history": "TXTMob was one of the example services which was used as a model for the service Twitter when it was originally created.\n\nTwitter's origins lie in a \"daylong brainstorming session\" held by board members of the podcasting company Odeo.  The original project code name for the service was twttr, an idea that Evan Williams later ascribed to Noah Glass, inspired by Flickr and the five-character length of American SMS short codes.",
+    "token": 89,
+    "action": "The decision was also partly due to the fact that the domain twitter.com was already in use, and it was six months after the launch of twttr that the crew purchased the domain and changed the name of the service to Twitter.",
+    "group": "Twitter",
+    "evaluation_reason": "The decision to purchase the domain twitter.com and change the name of the service to Twitter can be reasonably attributed to Twitter as a collective actor, as it was a strategic decision made by the team involved in the development of the service. This decision represents the interests and authority of Twitter, as it was a significant step in establishing the brand identity of the service. The action had a meaningful impact on Twitter as it marked the official naming of the service, which is a critical aspect of its identity and branding. Rewriting the subject of the action as Twitter does not introduce any historical or factual error, as it accurately reflects the actions taken by the team responsible for the service.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The decision was also partly due to the fact that the domain twitter.com was already in use, and it was six months after the launch of twttr that Twitter purchased the domain and changed the name of the service to Twitter."
+  },
+  {
+    "subsection": "Background",
+    "paragraph_id": 1,
+    "history": "TXTMob was one of the example services which was used as a model for the service Twitter when it was originally created.\n\nTwitter's origins lie in a \"daylong brainstorming session\" held by board members of the podcasting company Odeo.  The original project code name for the service was twttr, an idea that Evan Williams later ascribed to Noah Glass, inspired by Flickr and the five-character length of American SMS short codes.",
+    "token": 89,
+    "action": "The developers initially considered \"10958\" as the service's short code for SMS text messaging, but later changed it to \"40404\" for \"ease of use and memorability\".",
+    "group": "Twitter",
+    "evaluation_reason": "The decision to change the short code from '10958' to '40404' was a collective decision made by the developers of Twitter, reflecting the interests and operational needs of the service. It was institutionalized as part of Twitter's SMS functionality, impacting the service as a whole. Rewriting the subject as 'Twitter' does not introduce a factual error, as it accurately represents the collective action taken during the development of Twitter.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter initially considered \"10958\" as the service's short code for SMS text messaging, but later changed it to \"40404\" for \"ease of use and memorability\"."
+  }
+]

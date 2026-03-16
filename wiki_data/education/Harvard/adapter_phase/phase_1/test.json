@@ -1,0 +1,93 @@
+[
+  {
+    "subsection": "21st century",
+    "paragraph_id": 2,
+    "history": "In October 2023, following the Hamas-led attack on Israel, several Harvard undergraduate student groups signed a letter condemning Israel, contending that the \"Israeli regime entirely responsible for all unfolding violence\". The letter from Harvard University student groups blaming Israel drew backlash from several prominent alumni and former Harvard president Larry Summers, who said that he was \"sickened\" by it. Subsequently, a number of donors said they would no longer donate to Harvard, due to its poor response against anti-semitism, and billionaire Idan Ofer and his wife Batia quit Harvard's executive board. In December 2023, following Congressional hearing on antisemitism, Harvard's president Claudine Gay was condemned by the White House, and Gay released a new statement noting that some “have confused a right to free expression with the idea that Harvard will condone calls for violence against Jewish students.” At the hearing, Gay had expressed the view that calls for the genocide of Jewish people did not necessarily violate Harvard's code of conduct, \"depending on the context.\" In January 2024, after just six months as Harvard president, Gay resigned in January 2024 after the plagiarism investigation, and was replaced by Alan Garber, the university's president, who was appointed interim president. In April 2025, the Trump administration requested that Harvard implement changes in policies regarding curriculum, hiring and admissions.",
+    "token": 312,
+    "action": "Harvard refused these requests",
+    "group": "Harvard University",
+    "evaluation_reason": "The refusal to implement changes requested by the Trump administration can be reasonably attributed to Harvard University as a collective actor, as such decisions are typically made by the institution's leadership and reflect the university's policies and stance. This action represents the interests and authority of Harvard University, as it involves decisions about curriculum, hiring, and admissions, which are institutional matters. The decision has a meaningful impact at the level of Harvard University, as it pertains to its governance and policy-making. Rewriting the action with Harvard University as the subject does not introduce a factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University refused these requests.",
+    "question": "What is the action of Harvard University when the Trump administration requests changes in policies regarding curriculum, hiring, and admissions in April 2025?",
+    "event_id": "Harvard_0047"
+  },
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 0,
+    "history": "From its founding in 1908, Harvard Business School has had a close relationship with the corporate world. Within a few years of its founding, many business leaders were its alumni and were hiring other alumni for starting positions in their firms.",
+    "token": 47,
+    "action": "The School used Rockefeller funding in the 1920s to launch a major research program under Elton Mayo for his \"Harvard human relations group\".",
+    "group": "Harvard University",
+    "evaluation_reason": "The action of launching a major research program under Elton Mayo with Rockefeller funding can be reasonably attributed to Harvard University as a collective actor, as it was a significant institutional initiative. The research program represents the interests and capacity of Harvard University, aligning with its historical relationship with the corporate world and its academic pursuits. The action had a meaningful impact at the university level, contributing to the development of the Harvard human relations group. Rewriting the subject as Harvard University does not introduce a historical or factual error, as it was a university-led initiative.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University used Rockefeller funding in the 1920s to launch a major research program under Elton Mayo for his \"Harvard human relations group\".",
+    "question": "What is the action of Harvard University when it received Rockefeller funding in the 1920s for a major research program under Elton Mayo?",
+    "event_id": "Harvard_0048"
+  },
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 0,
+    "history": "From its founding in 1908, Harvard Business School has had a close relationship with the corporate world. Within a few years of its founding, many business leaders were its alumni and were hiring other alumni for starting positions in their firms.  Its findings revolutionized human relations in business and raised the reputation of the Business School from its initial \"low status as a trainer of money grabbers into a high prestige educator of socially-conscientious administrators\".",
+    "token": 89,
+    "action": "Starting in 1935, the school began weekend and short-term leadership training workshops for executives of major corporations that further expanded its national role.",
+    "group": "Harvard University",
+    "evaluation_reason": "The action of starting weekend and short-term leadership training workshops for executives of major corporations can be attributed to Harvard University as a collective actor. It represents the interests and capacity of Harvard University, as it aligns with its mission to educate and influence the corporate world. The action has a meaningful impact at the level of Harvard University, enhancing its national role and reputation. Rewriting the subject as Harvard University does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Starting in 1935, Harvard University began weekend and short-term leadership training workshops for executives of major corporations that further expanded its national role.",
+    "question": "What is the action of Harvard University when it seeks to enhance its national influence and strengthen its relationship with major corporations?",
+    "event_id": "Harvard_0049"
+  },
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 1,
+    "history": "From its founding in 1908, Harvard Business School has had a close relationship with the corporate world. Within a few years of its founding, many business leaders were its alumni and were hiring other alumni for starting positions in their firms. Its findings revolutionized human relations in business and raised the reputation of the Business School from its initial \"low status as a trainer of money grabbers into a high prestige educator of socially-conscientious administrators\".",
+    "token": 145,
+    "action": "By 1949, nearly half of all the holders of the MBA degree in the U.S. were alumni of Harvard Business School,",
+    "group": "Harvard University",
+    "evaluation_reason": "The candidate action, which is that by 1949 nearly half of all MBA holders in the U.S. were alumni of Harvard Business School, satisfies all conditions. It can be attributed to Harvard University as a collective actor because it reflects the institution's educational output and influence. The action represents the interests and capacity of Harvard University, as it aligns with the university's mission to educate business leaders. The impact is meaningful at the university level, as it demonstrates the institution's significant role in shaping the business landscape in the U.S. Finally, replacing the subject with Harvard University does not introduce a factual error, as the statement would still hold true historically.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "By 1949, nearly half of all the holders of the MBA degree in the U.S. were alumni of Harvard University.",
+    "question": "What is the action of Harvard University when considering its impact on the prevalence of MBA degree holders in the U.S. by 1949?",
+    "event_id": "Harvard_0050"
+  },
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 2,
+    "history": "From its founding in 1908, Harvard Business School has had a close relationship with the corporate world. Within a few years of its founding, many business leaders were its alumni and were hiring other alumni for starting positions in their firms. Its findings revolutionized human relations in business and raised the reputation of the Business School from its initial \"low status as a trainer of money grabbers into a high prestige educator of socially-conscientious administrators\". and it was considered \"the most influential graduate school of business\". As the college modernized in the late 19th century, the faculty was organized into departments and began to add graduate programs, including the PhD. Thousands of Americans, mostly Harvard and Yale alumni, had attended German universities, especially Berlin and Göttingen.",
+    "token": 238,
+    "action": "Eliot used the German model to set up graduate programs at Harvard and he formed a graduate department in 1872, which granted its first Ph.D. degrees in 1873 to William Byerly in mathematics and Charles Whitney in history.",
+    "group": "Harvard University",
+    "evaluation_reason": "The action of setting up graduate programs and forming a graduate department at Harvard can be attributed to Harvard University as a collective actor, as it reflects the institution's strategic direction and modernization efforts. Eliot's actions represent the interests and authority of Harvard University, and the establishment of these programs had a meaningful impact on the university's academic structure. Replacing the subject with Harvard University does not introduce a factual error, as it aligns with the historical context of Harvard's development.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University used the German model to set up graduate programs and formed a graduate department in 1872, which granted its first Ph.D. degrees in 1873 to William Byerly in mathematics and Charles Whitney in history.",
+    "question": "What is the action of Harvard University when it decided to modernize in the late 19th century and was influenced by the German model for setting up graduate programs?",
+    "event_id": "Harvard_0051"
+  },
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 2,
+    "history": "From its founding in 1908, Harvard Business School has had a close relationship with the corporate world. Within a few years of its founding, many business leaders were its alumni and were hiring other alumni for starting positions in their firms. Its findings revolutionized human relations in business and raised the reputation of the Business School from its initial \"low status as a trainer of money grabbers into a high prestige educator of socially-conscientious administrators\". and it was considered \"the most influential graduate school of business\". As the college modernized in the late 19th century, the faculty was organized into departments and began to add graduate programs, including the PhD. Thousands of Americans, mostly Harvard and Yale alumni, had attended German universities, especially Berlin and Göttingen.",
+    "token": 238,
+    "action": "Eliot set up the Graduate School of Arts and Sciences with its own dean and budget in 1890, which dealt with graduate students and funded research programs.",
+    "group": "Harvard University",
+    "evaluation_reason": "The action of setting up the Graduate School of Arts and Sciences with its own dean and budget can be attributed to Harvard University as a collective actor, as it represents an institutional decision and aligns with Harvard's interests in expanding graduate education. This action has a meaningful impact at the university level, as it involves the creation of a new school within the university structure. Replacing the subject with Harvard University does not introduce a factual error, as it reflects the university's broader strategic goals.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University set up the Graduate School of Arts and Sciences with its own dean and budget in 1890, which dealt with graduate students and funded research programs.",
+    "question": "What is the action of Harvard University when it modernized in the late 19th century and began organizing its faculty into departments and adding graduate programs?",
+    "event_id": "Harvard_0052"
+  },
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 3,
+    "history": "From its founding in 1908, Harvard Business School has had a close relationship with the corporate world. Within a few years of its founding, many business leaders were its alumni and were hiring other alumni for starting positions in their firms. Its findings revolutionized human relations in business and raised the reputation of the Business School from its initial \"low status as a trainer of money grabbers into a high prestige educator of socially-conscientious administrators\". and it was considered \"the most influential graduate school of business\". As the college modernized in the late 19th century, the faculty was organized into departments and began to add graduate programs, including the PhD. Charles William Eliot, president from 1869 to 1909, was a chemist who had spent two years in Germany studying their universities. Thousands of Americans, mostly Harvard and Yale alumni, had attended German universities, especially Berlin and Göttingen.",
+    "token": 345,
+    "action": "By 2004, there were 3,200 graduate students in 53 separate programs and forty former or current professors had won a Nobel Prize, most of them scientists or economists based in the Graduate School of Arts and Sciences.",
+    "group": "Harvard University",
+    "evaluation_reason": "The candidate action of having 3,200 graduate students in 53 separate programs by 2004 can be reasonably attributed to Harvard University as a collective actor. It represents the interests and capacity of the university, reflecting its institutional growth and academic offerings. This action has a meaningful impact at the level of Harvard University, demonstrating its expansion and academic influence. Rewriting the subject as Harvard University does not introduce any historical or factual error, as it aligns with the historical context of Harvard's development and modernization. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "By 2004, Harvard University had 3,200 graduate students in 53 separate programs, and forty former or current professors had won a Nobel Prize, most of them scientists or economists based in the Graduate School of Arts and Sciences.",
+    "question": "What is the action of Harvard University when it has a significant number of graduate students and numerous Nobel Prize-winning professors associated with its Graduate School of Arts and Sciences?",
+    "event_id": "Harvard_0053"
+  }
+]

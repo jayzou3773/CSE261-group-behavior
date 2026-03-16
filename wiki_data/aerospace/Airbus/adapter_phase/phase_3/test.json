@@ -1,0 +1,93 @@
+[
+  {
+    "subsection": "Competition with Boeing",
+    "paragraph_id": 1,
+    "history": "Airbus is in tight competition with Boeing every year for aircraft orders although Airbus has secured over 50% of aircraft orders in the decade since 2003.\n\nAirbus won a greater share of orders in 2003 and 2004.  However, Boeing won 55% of 2005 orders proportioned by value; and in the following year Boeing won more orders by both measures.",
+    "token": 80,
+    "action": "Airbus plans to increase production of A320 airliners to reach 40 per month by 2012, at a time when Boeing is increasing monthly 737 production from 31.5 to 35 per month.",
+    "group": "Airbus",
+    "evaluation_reason": "The candidate action to increase production of A320 airliners to 40 per month by 2012 can be reasonably attributed to Airbus as a collective actor, representing the company's strategic decision to compete with Boeing. This action aligns with Airbus's interests and capacity as a major aircraft manufacturer, and it has a meaningful impact on the company as a whole. Rewriting the subject as Airbus in the context of the history does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Airbus is increasing monthly 737 production from 31.5 to 35 per month.",
+    "question": "What is the action of Airbus when they face tight competition with Boeing and aim to maintain or increase their share of aircraft orders?",
+    "event_id": "Airbus_0065"
+  },
+  {
+    "subsection": "Competition with Boeing",
+    "paragraph_id": 2,
+    "history": "Airbus is in tight competition with Boeing every year for aircraft orders although Airbus has secured over 50% of aircraft orders in the decade since 2003. Airbus won a greater share of orders in 2003 and 2004. In 2005, Airbus achieved 1111 orders, compared to 1029 for the same year at rival Boeing However, Boeing won 55% of 2005 orders proportioned by value; and in the following year Boeing won more orders by both measures. Regarding operational aircraft, there were 7,264 Airbus aircraft operational at April 2013.",
+    "token": 203,
+    "action": "Although Airbus secured over 50% of aircraft orders in the decade since 2003,",
+    "group": "Airbus",
+    "evaluation_reason": "The candidate action of Airbus securing over 50% of aircraft orders in the decade since 2003 satisfies all conditions. It can be attributed to Airbus as a collective actor (Attribution Test), represents the interests and capacity of Airbus (Successor Test), has a meaningful impact at the level of Airbus (Evaluation Scope), and does not introduce any historical or factual error when interpreted as part of the history (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Although over 50% of aircraft orders were secured by Airbus in the decade since 2003,",
+    "question": "What is the action of Airbus when considering its share of aircraft orders in the decade since 2003?",
+    "event_id": "Airbus_0066"
+  },
+  {
+    "subsection": "Competition with Boeing",
+    "paragraph_id": 3,
+    "history": "Airbus is in tight competition with Boeing every year for aircraft orders although Airbus has secured over 50% of aircraft orders in the decade since 2003. Airbus won a greater share of orders in 2003 and 2004. In 2005, Airbus achieved 1111 orders, compared to 1029 for the same year at rival Boeing However, Boeing won 55% of 2005 orders proportioned by value; and in the following year Boeing won more orders by both measures. Regarding operational aircraft, there were 7,264 Airbus aircraft operational at April 2013. the number of Boeing aircraft still in operation at April 2013 still exceeded Airbus by 21% because Airbus made a late entry into the market, 1972 vs. 1958 for Boeing; this lead is diminishing as older aircraft are progressively retired. Though both manufacturers have a broad product range in various segments from single-aisle to wide-body, their aircraft do not always compete head-to-head.",
+    "token": 303,
+    "action": "Instead they respond with models slightly smaller or bigger than the other in order to plug any holes in demand and achieve a better edge.",
+    "group": "Airbus",
+    "evaluation_reason": "The candidate action of responding with models slightly smaller or bigger than the competitor to plug demand gaps and gain an edge can be attributed to Airbus as a collective strategy. This approach aligns with Airbus's competitive strategy against Boeing, as both companies have a history of adjusting their product offerings to capture market share. The action represents the interests and capacity of Airbus as a company and has a meaningful impact on Airbus's market positioning. Rewriting the subject as Airbus does not introduce a factual error in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Instead Airbus responds with models slightly smaller or bigger than the other in order to plug any holes in demand and achieve a better edge.",
+    "question": "What is the action of Airbus when they identify gaps in the market demand that are not directly addressed by Boeing's aircraft offerings?",
+    "event_id": "Airbus_0067"
+  },
+  {
+    "subsection": "Competition with Boeing",
+    "paragraph_id": 3,
+    "history": "Airbus is in tight competition with Boeing every year for aircraft orders although Airbus has secured over 50% of aircraft orders in the decade since 2003. Airbus won a greater share of orders in 2003 and 2004. In 2005, Airbus achieved 1111 orders, compared to 1029 for the same year at rival Boeing However, Boeing won 55% of 2005 orders proportioned by value; and in the following year Boeing won more orders by both measures. Regarding operational aircraft, there were 7,264 Airbus aircraft operational at April 2013. the number of Boeing aircraft still in operation at April 2013 still exceeded Airbus by 21% because Airbus made a late entry into the market, 1972 vs. 1958 for Boeing; this lead is diminishing as older aircraft are progressively retired. Though both manufacturers have a broad product range in various segments from single-aisle to wide-body, their aircraft do not always compete head-to-head.",
+    "token": 303,
+    "action": "The A380, for example, is designed to be larger than the 747.",
+    "group": "Airbus",
+    "evaluation_reason": "The action of designing the A380 to be larger than the 747 can be attributed to Airbus as a collective decision and strategy to compete in the large aircraft market. This decision reflects the interests and capacity of Airbus as a company, and it has a meaningful impact on Airbus's market position and product offerings. Rewriting the action as 'Airbus designed the A380 to be larger than the 747' does not introduce any historical or factual errors, as it aligns with known strategic decisions made by Airbus.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Airbus, for example, designed the A380 to be larger than the 747.",
+    "question": "What is the action of Airbus when designing an aircraft to compete with Boeing's 747 in terms of size?",
+    "event_id": "Airbus_0068"
+  },
+  {
+    "subsection": "Competition with Boeing",
+    "paragraph_id": 3,
+    "history": "Airbus is in tight competition with Boeing every year for aircraft orders although Airbus has secured over 50% of aircraft orders in the decade since 2003. Airbus won a greater share of orders in 2003 and 2004. In 2005, Airbus achieved 1111 orders, compared to 1029 for the same year at rival Boeing However, Boeing won 55% of 2005 orders proportioned by value; and in the following year Boeing won more orders by both measures. Regarding operational aircraft, there were 7,264 Airbus aircraft operational at April 2013. the number of Boeing aircraft still in operation at April 2013 still exceeded Airbus by 21% because Airbus made a late entry into the market, 1972 vs. 1958 for Boeing; this lead is diminishing as older aircraft are progressively retired. Though both manufacturers have a broad product range in various segments from single-aisle to wide-body, their aircraft do not always compete head-to-head.",
+    "token": 303,
+    "action": "The A350XWB competes with the high end of the 787 and the low end of the 777.",
+    "group": "Airbus",
+    "evaluation_reason": "The A350XWB competing with Boeing's 787 and 777 models is a strategic decision made by Airbus as a company. This decision is attributed to Airbus as a collective actor, represents the interests and capacity of Airbus, has a meaningful impact at the company level, and does not introduce any historical or factual errors when considered as part of Airbus's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Airbus competes with the high end of the 787 and the low end of the 777.",
+    "question": "What is the action of Airbus when competing with Boeing's aircraft models at the high end of the 787 and the low end of the 777?",
+    "event_id": "Airbus_0069"
+  },
+  {
+    "subsection": "Competition with Boeing",
+    "paragraph_id": 4,
+    "history": "Airbus is in tight competition with Boeing every year for aircraft orders although Airbus has secured over 50% of aircraft orders in the decade since 2003. Airbus won a greater share of orders in 2003 and 2004. In 2005, Airbus achieved 1111 orders, compared to 1029 for the same year at rival Boeing However, Boeing won 55% of 2005 orders proportioned by value; and in the following year Boeing won more orders by both measures. Regarding operational aircraft, there were 7,264 Airbus aircraft operational at April 2013. the number of Boeing aircraft still in operation at April 2013 still exceeded Airbus by 21% because Airbus made a late entry into the market, 1972 vs. 1958 for Boeing; this lead is diminishing as older aircraft are progressively retired. Though both manufacturers have a broad product range in various segments from single-aisle to wide-body, their aircraft do not always compete head-to-head. The A320 is bigger than the 737-700 but smaller than the 737-800. The A321 is bigger than the 737-900 but smaller than the previous 757-200. Airlines see this as a benefit since they get a more complete product range, from 100 seats to 500 seats, than if both companies offered identical aircraft. In recent years the Boeing 777 has outsold its Airbus counterparts, which include the A340 family as well as the A330-300. The smaller A330-200 competes with the 767, outselling its Boeing counterpart in recent years.",
+    "token": 494,
+    "action": "The A380 is anticipated to further reduce sales of the Boeing 747, gaining Airbus a share of the market in very large aircraft, though frequent delays in the A380 programme have caused several customers to consider the refreshed 747–8.",
+    "group": "Airbus",
+    "evaluation_reason": "The candidate action of the A380 potentially reducing sales of the Boeing 747 and gaining Airbus a share of the market in very large aircraft can be attributed to Airbus as a collective actor. It represents the interests and strategic goals of Airbus to compete in the very large aircraft market, and it has a meaningful impact at the level of Airbus. Rewriting the action as 'Airbus is anticipated to further reduce sales of the Boeing 747 with the A380' does not introduce a historical or factual error. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Airbus anticipates that the A380 will further reduce sales of the Boeing 747, gaining a share of the market in very large aircraft, though frequent delays in the A380 programme have caused several customers to consider the refreshed 747–8.",
+    "question": "What is the action of Airbus when they aim to capture a larger share of the very large aircraft market despite facing delays in one of their key programs?",
+    "event_id": "Airbus_0070"
+  },
+  {
+    "subsection": "Competition with Boeing",
+    "paragraph_id": 4,
+    "history": "Airbus is in tight competition with Boeing every year for aircraft orders although Airbus has secured over 50% of aircraft orders in the decade since 2003. Airbus won a greater share of orders in 2003 and 2004. In 2005, Airbus achieved 1111 orders, compared to 1029 for the same year at rival Boeing However, Boeing won 55% of 2005 orders proportioned by value; and in the following year Boeing won more orders by both measures. Regarding operational aircraft, there were 7,264 Airbus aircraft operational at April 2013. the number of Boeing aircraft still in operation at April 2013 still exceeded Airbus by 21% because Airbus made a late entry into the market, 1972 vs. 1958 for Boeing; this lead is diminishing as older aircraft are progressively retired. Though both manufacturers have a broad product range in various segments from single-aisle to wide-body, their aircraft do not always compete head-to-head. The A320 is bigger than the 737-700 but smaller than the 737-800. The A321 is bigger than the 737-900 but smaller than the previous 757-200. Airlines see this as a benefit since they get a more complete product range, from 100 seats to 500 seats, than if both companies offered identical aircraft. In recent years the Boeing 777 has outsold its Airbus counterparts, which include the A340 family as well as the A330-300. The smaller A330-200 competes with the 767, outselling its Boeing counterpart in recent years.",
+    "token": 494,
+    "action": "Airbus has also proposed the A350 XWB to compete with the Boeing 787 Dreamliner, after being under great pressure from airlines to produce a competing model.",
+    "group": "Airbus",
+    "evaluation_reason": "The proposal of the A350 XWB to compete with the Boeing 787 Dreamliner is a strategic decision made by Airbus as a company to address market demands and competition. It is not an individual action but rather a corporate strategy that aligns with Airbus's interests and capacity to produce competitive aircraft models. The action has a meaningful impact on Airbus as it affects their product offerings and market position. Replacing the subject with 'Airbus' does not introduce any historical or factual errors, as it is consistent with Airbus's history of developing aircraft to compete with Boeing.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Airbus, under great pressure from airlines to produce a competing model, has also proposed the A350 XWB to compete with the Boeing 787 Dreamliner.",
+    "question": "What is the action of Airbus when faced with pressure from airlines to develop a model that competes with the Boeing 787 Dreamliner?",
+    "event_id": "Airbus_0071"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 11,
+    "history": "and it was considered \"the most influential graduate school of business\". As the college modernized in the late 19th century, the faculty was organized into departments and began to add graduate programs, including the PhD. Charles William Eliot, president from 1869 to 1909, was a chemist who had spent two years in Germany studying their universities. Thousands of Americans, mostly Harvard and Yale alumni, had attended German universities, especially Berlin and Göttingen. The Kennedy School has an endowment of $1.7 billion as of 2021 and is routinely ranked at the top of the world's graduate schools in public policy, social policy, international affairs, and government. Its alumni include 17 heads of state or government. The establishment of Harvard Law School in 1817 was made possible by a 1779 bequest from Isaac Royall Jr.; it is the oldest continuously operating law school in the nation. By 1827, it was down to one faculty member. Nathan Dane, a prominent alumnus, endowed the Dane Professorship of Law and insisted that it be given to then Supreme Court Justice Joseph Story. Story's belief in the need for an elite law school based on merit and dedicated to public service helped build the school's reputation at the time. Enrollment remained low as academic legal education was considered to be of little added benefit to apprenticeships in legal practice. Radical reform came in the 1870s, under Dean Christopher Columbus Langdell. Critics bemoaned abandonment of the more traditional lecture method, because of its efficiency and the lower workloads it placed on faculty and students. Advocates of the case method had a sounder theoretical basis in scientific research and the inductive method. From its founding in 1900, the Association of American Law Schools promoted the case method in law schools that sought accreditation. Harvard Medical School, the third-oldest medical school in the United States, was founded in 1782 as Massachusetts Medical College by John Warren, Benjamin Waterhouse, and Aaron Dexter. The medical school was tied to the rest of the university \"only by the tenuous thread of degrees\", but its strong faculty gave it a national reputation by the early 19th century. Harvard Medical School's reputation continued to grow into the 20th century, especially in terms of scientific research and support from regional and national elites. Its four major flagship teaching hospitals are Beth Israel Deaconess Medical Center, Brigham and Women's Hospital, Boston Children's Hospital and Massachusetts General Hospital. The Harvard T.H. Chan School of Public Health is the public health school of Harvard University, located in the Longwood Medical Area of Boston.",
+    "token": 925,
+    "action": "The school grew out of the Harvard-MIT School for Health Officers, the nation's first graduate training program in population health, which was founded in 1913 and then became the Harvard School of Public Health in 1922.",
+    "group": "Harvard University",
+    "evaluation_reason": "The candidate action of the school growing out of the Harvard-MIT School for Health Officers and becoming the Harvard School of Public Health can be attributed to Harvard University as a collective actor. It represents the interests and capacity of Harvard University and has a meaningful impact at the university level. Rewriting the action with Harvard University as the subject does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University grew out of the Harvard-MIT School for Health Officers, the nation's first graduate training program in population health, which was founded in 1913 and then became the Harvard School of Public Health in 1922.",
+    "question": "What is the action of Harvard University when it established a graduate training program in population health in the early 20th century?",
+    "event_id": "Harvard_0061"
+  },
+  {
+    "subsection": "Graduate schools",
+    "paragraph_id": 12,
+    "history": "and it was considered \"the most influential graduate school of business\". As the college modernized in the late 19th century, the faculty was organized into departments and began to add graduate programs, including the PhD. Charles William Eliot, president from 1869 to 1909, was a chemist who had spent two years in Germany studying their universities. Thousands of Americans, mostly Harvard and Yale alumni, had attended German universities, especially Berlin and Göttingen. The Kennedy School has an endowment of $1.7 billion as of 2021 and is routinely ranked at the top of the world's graduate schools in public policy, social policy, international affairs, and government. Its alumni include 17 heads of state or government. The establishment of Harvard Law School in 1817 was made possible by a 1779 bequest from Isaac Royall Jr.; it is the oldest continuously operating law school in the nation. By 1827, it was down to one faculty member. Nathan Dane, a prominent alumnus, endowed the Dane Professorship of Law and insisted that it be given to then Supreme Court Justice Joseph Story. Story's belief in the need for an elite law school based on merit and dedicated to public service helped build the school's reputation at the time. Enrollment remained low as academic legal education was considered to be of little added benefit to apprenticeships in legal practice. Radical reform came in the 1870s, under Dean Christopher Columbus Langdell. Critics bemoaned abandonment of the more traditional lecture method, because of its efficiency and the lower workloads it placed on faculty and students. Advocates of the case method had a sounder theoretical basis in scientific research and the inductive method. From its founding in 1900, the Association of American Law Schools promoted the case method in law schools that sought accreditation. Harvard Medical School, the third-oldest medical school in the United States, was founded in 1782 as Massachusetts Medical College by John Warren, Benjamin Waterhouse, and Aaron Dexter. The medical school was tied to the rest of the university \"only by the tenuous thread of degrees\", but its strong faculty gave it a national reputation by the early 19th century. Harvard Medical School's reputation continued to grow into the 20th century, especially in terms of scientific research and support from regional and national elites. Its four major flagship teaching hospitals are Beth Israel Deaconess Medical Center, Brigham and Women's Hospital, Boston Children's Hospital and Massachusetts General Hospital. The Harvard T.H. Chan School of Public Health is the public health school of Harvard University, located in the Longwood Medical Area of Boston.",
+    "token": 970,
+    "action": "The school was part of Harvard Medical School until 1946, when it became a fully autonomous institution with its own dedicated public health and medical faculty.",
+    "group": "Harvard University",
+    "evaluation_reason": "The candidate action of the Harvard T.H. Chan School of Public Health becoming a fully autonomous institution with its own dedicated public health and medical faculty in 1946 satisfies all conditions. It can be attributed to Harvard University as a collective actor (Attribution Test), represents the interests and capacity of Harvard University (Successor Test), has a meaningful impact at the level of Harvard University by establishing a distinct school (Evaluation Scope), and does not introduce a historical or factual error when the subject is replaced with Harvard University (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University was part of Harvard Medical School until 1946, when it became a fully autonomous institution with its own dedicated public health and medical faculty.",
+    "question": "What is the action of Harvard University when the Harvard T.H. Chan School of Public Health transitioned from being part of Harvard Medical School to becoming an independent entity?",
+    "event_id": "Harvard_0062"
+  },
+  {
+    "subsection": "Harvard Law School",
+    "paragraph_id": 0,
+    "history": "The establishment of Harvard Law School in 1817 was made possible by a 1779 bequest from Isaac Royall Jr. ; it is the oldest continuously operating law school in the nation.",
+    "token": 39,
+    "action": "It was a small operation and grew slowly.",
+    "group": "Harvard University",
+    "evaluation_reason": "The candidate action 'It was a small operation and grew slowly' refers to the growth of Harvard Law School, which can be attributed to Harvard University as a collective actor. The establishment and growth of the law school represent the interests and capacity of Harvard University, and the action has a meaningful impact at the university level. Replacing the subject with 'Harvard University' does not introduce a historical or factual error, as the growth of the law school is part of Harvard's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University was a small operation and grew slowly.",
+    "question": "What is the action of Harvard University when it first started and developed over time?",
+    "event_id": "Harvard_0063"
+  },
+  {
+    "subsection": "Harvard Law School",
+    "paragraph_id": 0,
+    "history": "The establishment of Harvard Law School in 1817 was made possible by a 1779 bequest from Isaac Royall Jr. ; it is the oldest continuously operating law school in the nation.  By 1827, it was down to one faculty member. Nathan Dane , a prominent alumnus, endowed the Dane Professorship of Law and insisted that it be given to then Supreme Court Justice Joseph Story .",
+    "token": 82,
+    "action": "For a while, the school was called Dane Law School.",
+    "group": "Harvard University",
+    "evaluation_reason": "The naming of the school as Dane Law School can be attributed to Harvard University as it reflects a decision made by the institution in recognition of Nathan Dane's endowment. This action represents the interests and authority of Harvard University, as it was a formal naming decision that would have been institutionalized by the university. The action has a meaningful impact at the level of Harvard University as it pertains to the identity and recognition of one of its schools. Replacing the subject with Harvard University does not introduce a historical or factual error, as it is consistent with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "For a while, Harvard University was called Dane Law School.",
+    "question": "What is the action of Harvard University when Nathan Dane endowed the Dane Professorship of Law and insisted it be given to Supreme Court Justice Joseph Story?",
+    "event_id": "Harvard_0064"
+  },
+  {
+    "subsection": "Harvard Law School",
+    "paragraph_id": 2,
+    "history": "The establishment of Harvard Law School in 1817 was made possible by a 1779 bequest from Isaac Royall Jr.; it is the oldest continuously operating law school in the nation. By 1827, it was down to one faculty member. Nathan Dane, a prominent alumnus, endowed the Dane Professorship of Law and insisted that it be given to then Supreme Court Justice Joseph Story. Story's belief in the need for an elite law school based on merit and dedicated to public service helped build the school's reputation at the time. Enrollment remained low as academic legal education was considered to be of little added benefit to apprenticeships in legal practice. Radical reform came in the 1870s, under Dean Christopher Columbus Langdell. Critics bemoaned abandonment of the more traditional lecture method, because of its efficiency and the lower workloads it placed on faculty and students. Advocates of the case method had a sounder theoretical basis in scientific research and the inductive method.",
+    "token": 304,
+    "action": "Langdell's graduates became leading professors at other law schools where they introduced the case method.",
+    "group": "Harvard University",
+    "evaluation_reason": "The candidate action of Langdell's graduates becoming leading professors at other law schools and introducing the case method can be attributed to Harvard University as a collective actor. The case method was developed and institutionalized at Harvard Law School under Dean Langdell, representing the interests and authority of the university. This action had a meaningful impact at the level of Harvard University, as it influenced legal education nationwide and became a hallmark of Harvard Law School's teaching approach. Rewriting the subject as 'Harvard University' does not introduce a factual error, as the university's curriculum and teaching methods were instrumental in this development.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University's graduates became leading professors at other law schools where they introduced the case method.",
+    "question": "What is the action of Harvard University when its graduates become influential in shaping legal education at other institutions based on the reforms introduced by Dean Christopher Columbus Langdell?",
+    "event_id": "Harvard_0065"
+  },
+  {
+    "subsection": "Harvard T.H. Chan School of Public Health",
+    "paragraph_id": 1,
+    "history": "The Harvard T.H. Chan School of Public Health is the public health school of Harvard University, located in the Longwood Medical Area of Boston.",
+    "token": 104,
+    "action": "It was renamed the Harvard T.H. Chan School of Public Health in 2014 in honor of a $350 million donation from the Morningside Foundation.",
+    "group": "Harvard University",
+    "evaluation_reason": "The renaming of the school can be reasonably attributed to Harvard University as it involved a significant institutional decision following a major donation. The action represents the interests and authority of Harvard University as it reflects a strategic decision to honor a donor and enhance the institution's profile. The renaming has a meaningful impact at the university level, affecting its identity and branding. Rewriting the action as 'Harvard University renamed the school' does not introduce a historical or factual error, as it aligns with the university's decision-making process.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University renamed it the Harvard T.H. Chan School of Public Health in 2014 in honor of a $350 million donation from the Morningside Foundation.",
+    "question": "What is the action of Harvard University when it receives a significant donation from the Morningside Foundation for its public health school?",
+    "event_id": "Harvard_0066"
+  }
+]

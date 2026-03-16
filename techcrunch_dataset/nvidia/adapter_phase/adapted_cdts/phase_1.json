@@ -1,0 +1,32 @@
+{
+  "statements": [
+    "Nvidia aims to maintain market presence despite regulatory challenges.",
+    "Nvidia forms partnerships with leading innovators in technology, such as in the autonomous driving sector.",
+    "Nvidia develops advanced AI tools to enhance technological capabilities, particularly in self-driving and digital factory simulations.",
+    "Nvidia announces new technologies at major events like the GTC to showcase innovation.",
+    "Nvidia frequently advances AI and GPU technology to meet computational needs and strengthen its supply chain.",
+    "Nvidia invests in companies at the forefront of AI innovation, such as in quantum computing and synthetic data.",
+    "Nvidia explores opportunities in quantum computing to diversify its offerings beyond core chip technology.",
+    "Nvidia acquires companies to expand into new markets and enhance its technological portfolio, such as in synthetic data and server rental markets.",
+    "Nvidia expands partnerships with automotive companies to enhance autonomous driving technology.",
+    "Nvidia plans to manufacture some AI chips in the U.S. in response to export restrictions and to strengthen its supply chain."
+  ],
+  "gates": [
+    "Are there new or existing export restrictions that might influence Nvidia's next action?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Nvidia seeks to mitigate financial impacts through strategic investments in new sectors such as quantum computing.",
+        "Nvidia actively engages in public discourse to influence policy and protect its business interests, especially concerning export controls on AI chips.",
+        "Nvidia invests in infrastructure, such as AI data centers in the U.S., to align with national policies and maintain market access.",
+        "Nvidia announced a $4.5 billion charge due to licensing requirements impacting its AI chip sales to China.",
+        "Nvidia plans to sell a stripped-down AI GPU in China to comply with U.S. export restrictions.",
+        "Nvidia publicly opposed Anthropic's support for U.S. AI chip export controls.",
+        "Nvidia agrees to invest in new AI data centers in the U.S. as part of its strategy to navigate export restrictions."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

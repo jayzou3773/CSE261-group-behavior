@@ -1,0 +1,14 @@
+[
+  {
+    "subsection": "Student activism post 2000",
+    "paragraph_id": 0,
+    "history": "After the 1970s, student activism at Princeton entered the mainstream again twice. In 2015, the Black Justice League, a student group, staged large-scale sit-ins at Nassau Hall.",
+    "token": 40,
+    "action": "The protests were covered by the New York Times and led to the renaming of the Princeton School of Public and International Affairs in 2020.",
+    "group": "Princeton University",
+    "evaluation_reason": "The candidate action of renaming the Princeton School of Public and International Affairs can be attributed to Princeton University as it was a response to student activism that was recognized and institutionalized by the university. It represents the interests and authority of the university, as the decision to rename a school is a significant institutional action. The action had a meaningful impact at the university level, as it involved a change in the institution's structure and public identity. Rewriting the action with Princeton University as the subject does not introduce a historical or factual error, as the university officially made the decision to rename the school.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University was covered by the New York Times and led to the renaming of the Princeton School of Public and International Affairs in 2020.",
+    "question": "What is the action of Princeton University when the Black Justice League staged large-scale sit-ins at Nassau Hall in 2015?"
+  }
+]

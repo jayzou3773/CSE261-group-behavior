@@ -1,0 +1,50 @@
+[
+    {
+        "id": "Airbus",
+        "page": "History_of_Airbus",
+        "section": "1970–2000: Airbus Industrie GIE;2000–2014: European Aeronautic Defence and Space Company NV (EADS);2014–2015: Airbus Group NV;2015–2017: Airbus Group SE;2017–present: Airbus SE;Competition with Boeing",
+        "name": "Airbus",
+        "benchmark_count": 71,
+        "category": "aerospace"
+    },
+    {
+        "id": "Boeing",
+        "page": "History_of_Boeing",
+        "section": "History",
+        "name": "Boeing",
+        "benchmark_count": 159,
+        "category": "aerospace"
+    },
+    {
+        "id": "British_Caledonian",
+        "page": "British_Caledonian",
+        "section": "History",
+        "name": "British Caledonian",
+        "benchmark_count": 508,
+        "category": "aerospace"
+    },
+    {
+        "id": "Cubana_de_Aviación",
+        "page": "History_of_Cubana_de_Aviación",
+        "section": "History",
+        "name": "Cubana_de_Aviación",
+        "benchmark_count": 263,
+        "category": "aerospace"
+    },
+    {
+        "id": "Delta",
+        "page": "History_of_Delta_Air_Lines",
+        "section": "Timeline",
+        "name": "Delta Air Lines",
+        "benchmark_count": 85,
+        "category": "aerospace"
+    },
+    {
+        "id": "United_Airlines",
+        "page": "History_of_United_Airlines",
+        "section": "Beginnings;Deregulation Era;Predecessors;Brand history;Former hubs;Historical fleet",
+        "name": "United Airlines",
+        "benchmark_count": 243,
+        "category": "aerospace"
+    }
+]

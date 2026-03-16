@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 129)",
+    "chunk_size": 129,
+    "train": 129,
+    "test": 0,
+    "phase_name": "Grêmio_FBPA phase 0"
+  },
+  "phase_1": {
+    "data_range": "[129, 148)",
+    "chunk_size": 19,
+    "train": 129,
+    "test": 19,
+    "phase_name": "Grêmio_FBPA phase 1"
+  },
+  "phase_2": {
+    "data_range": "[148, 167)",
+    "chunk_size": 19,
+    "train": 148,
+    "test": 19,
+    "phase_name": "Grêmio_FBPA phase 2"
+  },
+  "phase_3": {
+    "data_range": "[167, 185)",
+    "chunk_size": 18,
+    "train": 167,
+    "test": 18,
+    "phase_name": "Grêmio_FBPA phase 3"
+  }
+}

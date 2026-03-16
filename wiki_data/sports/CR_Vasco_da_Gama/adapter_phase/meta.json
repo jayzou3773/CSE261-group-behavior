@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 148)",
+    "chunk_size": 148,
+    "train": 148,
+    "test": 0,
+    "phase_name": "CR_Vasco_da_Gama phase 0"
+  },
+  "phase_1": {
+    "data_range": "[148, 170)",
+    "chunk_size": 22,
+    "train": 148,
+    "test": 22,
+    "phase_name": "CR_Vasco_da_Gama phase 1"
+  },
+  "phase_2": {
+    "data_range": "[170, 191)",
+    "chunk_size": 21,
+    "train": 170,
+    "test": 21,
+    "phase_name": "CR_Vasco_da_Gama phase 2"
+  },
+  "phase_3": {
+    "data_range": "[191, 212)",
+    "chunk_size": 21,
+    "train": 191,
+    "test": 21,
+    "phase_name": "CR_Vasco_da_Gama phase 3"
+  }
+}

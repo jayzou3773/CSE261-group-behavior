@@ -1,0 +1,26 @@
+[
+  {
+    "subsection": "2019-2020: Diego Maradona",
+    "paragraph_id": 0,
+    "history": ")",
+    "token": 1,
+    "action": "Nothing more and nothing less than Diego Maradona would take his place.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of Diego Maradona taking his place can be attributed to Club de Gimnasia y Esgrima La Plata as a collective actor because Maradona was appointed as the head coach of the club. This action represents the interests and authority of the club, as hiring a head coach is a decision made by the club's management. The impact of Maradona's appointment was significant at the club level, affecting team performance, media attention, and fan engagement. Replacing the subject with Club de Gimnasia y Esgrima La Plata does not introduce a factual error, as it was indeed the club that appointed him. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Nothing more and nothing less than Club de Gimnasia y Esgrima La Plata (football) would take his place.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they are expected to take someone's place?"
+  },
+  {
+    "subsection": "2019-2020: Diego Maradona",
+    "paragraph_id": 0,
+    "history": ") ) Gimnasia was very close to relegation. But the COVID-19 pandemic caused the declines to be suspended. Therefore Gimnasia would be saved. Already in late 2020, Maradona would be found lifeless in his home.",
+    "token": 51,
+    "action": "Mariano Messera and Leandro Martini would take his place as coach.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of appointing Mariano Messera and Leandro Martini as coaches can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor, as coaching appointments are typically decisions made by the club's management. This action represents the interests and authority of the club, as it is a decision that impacts the team's performance and future. The action has a meaningful impact at the club level, as coaching changes can influence the team's strategy and success. Replacing the subject with the club does not introduce a factual error, as it is consistent with the club's history of making coaching decisions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) would have Mariano Messera and Leandro Martini take his place as coach.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they need to appoint a new coach following the passing of Maradona?"
+  }
+]

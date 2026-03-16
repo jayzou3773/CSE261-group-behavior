@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "date_range": "2025-01-07 ~ 2025-05-15",
+    "train": 24,
+    "test": 16,
+    "total": 40,
+    "phase_name": "anthropic (2025-01-07 ~ 2025-05-15)"
+  },
+  "phase_1": {
+    "date_range": "2025-05-19 ~ 2025-08-26",
+    "train": 24,
+    "test": 16,
+    "total": 40,
+    "phase_name": "anthropic (2025-05-19 ~ 2025-08-26)"
+  },
+  "phase_2": {
+    "date_range": "2025-08-26 ~ 2026-01-20",
+    "train": 23,
+    "test": 16,
+    "total": 39,
+    "phase_name": "anthropic (2025-08-26 ~ 2026-01-20)"
+  },
+  "phase_3": {
+    "date_range": "2026-01-21 ~ 2026-03-01",
+    "train": 23,
+    "test": 16,
+    "total": 39,
+    "phase_name": "anthropic (2026-01-21 ~ 2026-03-01)"
+  }
+}

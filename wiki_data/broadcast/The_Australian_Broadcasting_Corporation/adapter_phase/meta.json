@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 100)",
+    "chunk_size": 100,
+    "train": 100,
+    "test": 0,
+    "phase_name": "The_Australian_Broadcasting_Corporation phase 0"
+  },
+  "phase_1": {
+    "data_range": "[100, 115)",
+    "chunk_size": 15,
+    "train": 100,
+    "test": 15,
+    "phase_name": "The_Australian_Broadcasting_Corporation phase 1"
+  },
+  "phase_2": {
+    "data_range": "[115, 129)",
+    "chunk_size": 14,
+    "train": 115,
+    "test": 14,
+    "phase_name": "The_Australian_Broadcasting_Corporation phase 2"
+  },
+  "phase_3": {
+    "data_range": "[129, 143)",
+    "chunk_size": 14,
+    "train": 129,
+    "test": 14,
+    "phase_name": "The_Australian_Broadcasting_Corporation phase 3"
+  }
+}

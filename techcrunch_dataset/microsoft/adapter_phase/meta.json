@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "date_range": "2025-01-03 ~ 2025-03-20",
+    "train": 21,
+    "test": 14,
+    "total": 35,
+    "phase_name": "microsoft (2025-01-03 ~ 2025-03-20)"
+  },
+  "phase_1": {
+    "date_range": "2025-03-20 ~ 2025-06-21",
+    "train": 21,
+    "test": 14,
+    "total": 35,
+    "phase_name": "microsoft (2025-03-20 ~ 2025-06-21)"
+  },
+  "phase_2": {
+    "date_range": "2025-07-02 ~ 2025-11-03",
+    "train": 20,
+    "test": 14,
+    "total": 34,
+    "phase_name": "microsoft (2025-07-02 ~ 2025-11-03)"
+  },
+  "phase_3": {
+    "date_range": "2025-11-04 ~ 2026-02-28",
+    "train": 20,
+    "test": 14,
+    "total": 34,
+    "phase_name": "microsoft (2025-11-04 ~ 2026-02-28)"
+  }
+}

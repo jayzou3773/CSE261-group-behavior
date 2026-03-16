@@ -1,0 +1,41 @@
+[
+  {
+    "subsection": "Late 1990s",
+    "paragraph_id": 4,
+    "history": "In 1999, the NCAA was sued for discriminating against female athletes under Title IX for systematically giving men in graduate school more waivers than a woman to participate in college sports. In National Collegiate Athletic Association v. Smith, 525 U.S. 459 the U.S. Supreme Court ruled that the NCAA was not subject to that law, without reviewing the merits of the discrimination claim. Over the last two decades recruiting international athletes has become a growing trend among NCAA institutions. For example, most German athletes outside of Germany are based at US universities. For many European athletes, the American universities are the only option to pursue an academic and athletic career at the same time. Many of these students come to the US with high academic expectations and aspirations. In 2009, Simon Fraser University in Burnaby, British Columbia, Canada, became the NCAA's first non-US member institution, joining Division II. However, Simon Fraser announced in 2025 that it had applied to return to Canada's national governing body of U Sports, and would leave the NCAA in 2027 if its application was accepted. Just shy of $1 billion, it is among the highest of all large sports organizations. [ citation needed ]",
+    "token": 297,
+    "action": "During the NCAA's 2022 annual convention, the membership ratified a new version of the organization's constitution.",
+    "group": "National Collegiate Athletic Association",
+    "evaluation_reason": "The action of ratifying a new version of the organization's constitution during the NCAA's 2022 annual convention can be reasonably attributed to the NCAA as a collective actor. It represents the interests and authority of the NCAA, has a meaningful impact at the organizational level, and replacing the subject with 'National Collegiate Athletic Association' does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "During the NCAA's 2022 annual convention, the National Collegiate Athletic Association ratified a new version of the organization's constitution.",
+    "question": "What is the action of the National Collegiate Athletic Association when they convene for their annual convention in 2022?",
+    "event_id": "NCAA_0032"
+  },
+  {
+    "subsection": "Late 1990s",
+    "paragraph_id": 5,
+    "history": "In 1999, the NCAA was sued for discriminating against female athletes under Title IX for systematically giving men in graduate school more waivers than a woman to participate in college sports. In National Collegiate Athletic Association v. Smith, 525 U.S. 459 the U.S. Supreme Court ruled that the NCAA was not subject to that law, without reviewing the merits of the discrimination claim. Over the last two decades recruiting international athletes has become a growing trend among NCAA institutions. For example, most German athletes outside of Germany are based at US universities. For many European athletes, the American universities are the only option to pursue an academic and athletic career at the same time. Many of these students come to the US with high academic expectations and aspirations. In 2009, Simon Fraser University in Burnaby, British Columbia, Canada, became the NCAA's first non-US member institution, joining Division II. However, Simon Fraser announced in 2025 that it had applied to return to Canada's national governing body of U Sports, and would leave the NCAA in 2027 if its application was accepted. Just shy of $1 billion, it is among the highest of all large sports organizations. [ citation needed ] The new constitution dramatically simplifies a rulebook that many college sports leaders saw as increasingly bloated.",
+    "token": 338,
+    "action": "It also reduced the size of the NCAA Board of Governors from 20 to 9, and guaranteed that current and former athletes have voting representation on both the NCAA board and the governing bodies of each NCAA division.",
+    "group": "National Collegiate Athletic Association",
+    "evaluation_reason": "The candidate action of reducing the size of the NCAA Board of Governors and guaranteeing athlete representation is a decision made by the NCAA as an organization. It can be attributed to the NCAA as a collective actor, represents the interests and authority of the NCAA, has a meaningful impact at the organizational level, and does not introduce any historical or factual errors when attributed to the NCAA.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The National Collegiate Athletic Association also reduced the size of the NCAA Board of Governors from 20 to 9, and guaranteed that current and former athletes have voting representation on both the NCAA board and the governing bodies of each NCAA division.",
+    "question": "What is the action of the National Collegiate Athletic Association when it implements changes to its governance structure during the 2022 annual convention?",
+    "event_id": "NCAA_0033"
+  },
+  {
+    "subsection": "Late 1990s",
+    "paragraph_id": 5,
+    "history": "In 1999, the NCAA was sued for discriminating against female athletes under Title IX for systematically giving men in graduate school more waivers than a woman to participate in college sports. In National Collegiate Athletic Association v. Smith, 525 U.S. 459 the U.S. Supreme Court ruled that the NCAA was not subject to that law, without reviewing the merits of the discrimination claim. Over the last two decades recruiting international athletes has become a growing trend among NCAA institutions. For example, most German athletes outside of Germany are based at US universities. For many European athletes, the American universities are the only option to pursue an academic and athletic career at the same time. Many of these students come to the US with high academic expectations and aspirations. In 2009, Simon Fraser University in Burnaby, British Columbia, Canada, became the NCAA's first non-US member institution, joining Division II. However, Simon Fraser announced in 2025 that it had applied to return to Canada's national governing body of U Sports, and would leave the NCAA in 2027 if its application was accepted. Just shy of $1 billion, it is among the highest of all large sports organizations. [ citation needed ] The new constitution dramatically simplifies a rulebook that many college sports leaders saw as increasingly bloated.",
+    "token": 338,
+    "action": "The new constitution was the first step in a reorganization process in which each division will have the right to set its own rules, with no approval needed from the rest of the NCAA membership.",
+    "group": "National Collegiate Athletic Association",
+    "evaluation_reason": "The candidate action, which involves the ratification of a new constitution allowing each division to set its own rules, can be attributed to the NCAA as a collective actor. It represents the interests and authority of the NCAA, as it was ratified during the NCAA's annual convention, indicating institutional support. The action has a meaningful impact at the level of the NCAA, affecting its organizational structure and governance. Replacing the subject with 'National Collegiate Athletic Association' does not introduce a factual error, as the action is consistent with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The National Collegiate Athletic Association's new constitution was the first step in a reorganization process in which each division will have the right to set its own rules, with no approval needed from the rest of the NCAA membership.",
+    "question": "What is the action of the National Collegiate Athletic Association when it begins a reorganization process allowing each division to independently establish its own rules?",
+    "event_id": "NCAA_0034"
+  }
+]

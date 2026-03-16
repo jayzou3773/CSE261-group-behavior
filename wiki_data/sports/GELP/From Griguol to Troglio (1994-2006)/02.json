@@ -1,0 +1,57 @@
+[
+  {
+    "subsection": "From Griguol to Troglio (1994-2006)",
+    "paragraph_id": 0,
+    "history": "With veteran coach Carlos Timoteo Griguol at the helm,",
+    "token": 14,
+    "action": "Gimnasia took second place in the 1995 Clausura tournament, repeating the performance in 1996 and 1998.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of taking second place in the 1995, 1996, and 1998 Clausura tournaments can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective effort of the team, rather than an individual act. It represents the interests and capacity of the club and has a meaningful impact at the club level. Replacing the subject with the club does not introduce a historical error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) took second place in the 1995 Clausura tournament, repeating the performance in 1996 and 1998."
+  },
+  {
+    "subsection": "From Griguol to Troglio (1994-2006)",
+    "paragraph_id": 0,
+    "history": "With veteran coach Carlos Timoteo Griguol at the helm, )",
+    "token": 15,
+    "action": "At the reinauguration of Boca Juniors' stadium on May 5, 1996, Gimnasia defeated the home team by 6–0.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of defeating Boca Juniors 6-0 can be attributed to Club de Gimnasia y Esgrima La Plata as a collective team effort, representing the club's interests and capacity. It has a meaningful impact at the club level, and rewriting the subject as Club de Gimnasia y Esgrima La Plata does not introduce a historical error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "At the reinauguration of Boca Juniors' stadium on May 5, 1996, Club de Gimnasia y Esgrima La Plata (football) defeated the home team by 6–0."
+  },
+  {
+    "subsection": "From Griguol to Troglio (1994-2006)",
+    "paragraph_id": 0,
+    "history": "With veteran coach Carlos Timoteo Griguol at the helm, ) )",
+    "token": 16,
+    "action": "Also took second place in 2002.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of taking second place in 2002 can be reasonably attributed to Club de Gimnasia y Esgrima La Plata (football as a collective achievement, representing the interests and capacity of the club. It has a meaningful impact at the level of the club and does not introduce a historical or factual error when interpreted as part of the club's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) also took second place in 2002."
+  },
+  {
+    "subsection": "From Griguol to Troglio (1994-2006)",
+    "paragraph_id": 1,
+    "history": "With veteran coach Carlos Timoteo Griguol at the helm, Gimnasia took second place in the 1995 Clausura tournament, repeating the performance in 1996 and 1998. At the reinauguration of Boca Juniors' stadium on May 5, 1996, Gimnasia defeated the home team by 6–0. Also took second place in 2002 .",
+    "token": 83,
+    "action": "Gimnasia also obtained second place in 2005 under Pedro Troglio's management, after an excellent campaign that had them fighting neck to neck with Boca Juniors until the very end of the championship.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of Gimnasia obtaining second place in 2005 under Pedro Troglio's management satisfies all conditions. It can be attributed to the club as a collective actor (Attribution Test), represents the interests and capacity of the club (Successor Test), has a meaningful impact at the club level (Evaluation Scope), and does not introduce a historical error when considered part of the club's history (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) also obtained second place in 2005 under Pedro Troglio's management, after an excellent campaign that had them fighting neck to neck with Boca Juniors until the very end of the championship."
+  },
+  {
+    "subsection": "From Griguol to Troglio (1994-2006)",
+    "paragraph_id": 1,
+    "history": "With veteran coach Carlos Timoteo Griguol at the helm, Gimnasia took second place in the 1995 Clausura tournament, repeating the performance in 1996 and 1998. At the reinauguration of Boca Juniors' stadium on May 5, 1996, Gimnasia defeated the home team by 6–0. Also took second place in 2002 .\n\n)",
+    "token": 84,
+    "action": "These strong showings allowed Gimnasia to take part in the top club-level competitions in South America: the Copa Sudamericana during the 2006 and 2007 editions of the Copa Libertadores.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of participating in the Copa Sudamericana and Copa Libertadores can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective actor. It represents the interests and capacity of the club, has a meaningful impact at the club level, and does not introduce a historical or factual error when considered as part of the club's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "These strong showings allowed Club de Gimnasia y Esgrima La Plata (football) to take part in the top club-level competitions in South America: the Copa Sudamericana during the 2006 and 2007 editions of the Copa Libertadores."
+  }
+]

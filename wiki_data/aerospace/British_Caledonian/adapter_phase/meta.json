@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 195)",
+    "chunk_size": 195,
+    "train": 195,
+    "test": 0,
+    "phase_name": "British_Caledonian phase 0"
+  },
+  "phase_1": {
+    "data_range": "[195, 223)",
+    "chunk_size": 28,
+    "train": 195,
+    "test": 28,
+    "phase_name": "British_Caledonian phase 1"
+  },
+  "phase_2": {
+    "data_range": "[223, 251)",
+    "chunk_size": 28,
+    "train": 223,
+    "test": 28,
+    "phase_name": "British_Caledonian phase 2"
+  },
+  "phase_3": {
+    "data_range": "[251, 279)",
+    "chunk_size": 28,
+    "train": 251,
+    "test": 28,
+    "phase_name": "British_Caledonian phase 3"
+  }
+}

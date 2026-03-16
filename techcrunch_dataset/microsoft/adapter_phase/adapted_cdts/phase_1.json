@@ -1,0 +1,76 @@
+{
+  "statements": [
+    "Microsoft aligns financial strategies with long-term business goals.",
+    "Microsoft adjusts strategies to address market dynamics and regulatory issues.",
+    "Microsoft enhances AI offerings to remain competitive against rivals like ChatGPT and Google's Gemini.",
+    "Microsoft invests in renewable energy projects to support sustainability goals and meet growing energy demands.",
+    "Microsoft integrates AI into its software and services, including bundling Copilot into Microsoft 365 plans and increasing prices.",
+    "Microsoft adopts Google's Agent2Agent (A2A) protocol for its AI development platforms.",
+    "Microsoft develops hyper-efficient AI models like BitNet b1.58 2B4T that can run on CPUs.",
+    "Microsoft increases prices for its Xbox consoles, controllers, and some games in response to market conditions."
+  ],
+  "gates": [
+    "Is Microsoft facing environmental challenges that could prompt investment in carbon offset initiatives?",
+    "Is there a need for Microsoft to enhance its technological infrastructure through partnerships?",
+    "Is there a focus on AI advancements that might lead to expanding data center capabilities?",
+    "Are competitive pressures in the tech industry influencing Microsoft's actions?",
+    "Is there a trend towards forming partnerships with AI developers?",
+    "Are community or environmental concerns prompting Microsoft to focus on sustainable practices?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Microsoft prioritizes carbon offsetting to meet environmental goals.",
+        "Microsoft engages in carbon removal projects to offset emissions that cannot be eliminated through renewable energy alone."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft engages in strategic partnerships to boost technological capabilities.",
+        "Microsoft renegotiates partnerships with AI developers to enhance technological infrastructure.",
+        "Microsoft plays a crucial role in approving corporate restructuring of partner companies like OpenAI."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft invests in AI and cloud technologies to maintain competitiveness.",
+        "Microsoft allocates significant funds towards capital expenditures for AI data centers.",
+        "Microsoft responds to changes in demand and construction challenges for data centers."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft enhances products with AI features to stay competitive.",
+        "Microsoft adds AI-powered deep research tools to Microsoft 365 Copilot.",
+        "Microsoft integrates AI into its software and services, including bundling Copilot into Microsoft 365 plans and increasing prices.",
+        "Microsoft shuts down underperforming platforms like Skype and integrates them into more successful services like Microsoft Teams."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft expands AI capabilities across platforms to improve user experience.",
+        "Microsoft adopts Google's Agent2Agent (A2A) protocol for its AI development platforms.",
+        "Microsoft renegotiates its partnership with OpenAI to influence corporate restructuring."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft adopts community-focused approaches in response to external pressures.",
+        "Microsoft addresses community and environmental concerns by investing in renewable energy and carbon offset initiatives.",
+        "Microsoft terminates roles of employees protesting against company dealings during high-profile events."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

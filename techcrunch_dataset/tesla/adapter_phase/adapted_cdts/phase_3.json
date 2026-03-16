@@ -1,0 +1,96 @@
+{
+  "statements": [
+    "Tesla often aligns its actions with strategic opportunities to expand its market presence and address regulatory concerns.",
+    "Tesla adapts its business models and seeks new markets to increase customer adoption and market share.",
+    "Tesla reallocates resources and restructures teams to align with evolving strategic priorities.",
+    "Tesla focuses on autonomous vehicle technology and seeks regulatory environments that support its deployment."
+  ],
+  "gates": [
+    "Is Tesla's next action influenced by the necessity to demonstrate technological advancements amidst competitive pressures?",
+    "Is Tesla's next action likely to involve seeking external funding or partnerships for growth?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Tesla emphasizes innovation and expansion into new technological domains.",
+        "Tesla introduces new products to maintain its competitive edge.",
+        "Tesla leverages advancements to showcase leadership in autonomous vehicles.",
+        "Tesla increases focus on AI, robotics, and self-driving cars."
+      ],
+      "gates": [
+        "Does Tesla's next action involve leveraging regulatory environments for testing advantages?",
+        "Is Tesla's next action driven by the need for real-world testing and data collection?",
+        "Does Tesla's next action aim to capitalize on strategic market opportunities?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "Tesla initiates services in regions with flexible regulations to speed up deployment.",
+            "Tesla tests autonomous vehicle technology in areas with supportive regulatory frameworks.",
+            "Tesla received ride-hailing permits in regions like Arizona to expand its autonomous services.",
+            "Tesla started testing robotaxis in Austin with no safety driver."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Tesla tests its technology in real-world scenarios to gather data and improve systems.",
+            "Tesla removes human safety monitors from its robotaxis to advance real-world testing.",
+            "Tesla started testing robotaxis in Austin with no safety driver."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Tesla launches services in strategic locations to enhance its market presence.",
+            "Tesla begins producing new autonomous vehicles to capitalize on market opportunities.",
+            "Tesla will begin producing the Cybercab, an autonomous electric vehicle, in April at its factory in Austin, Texas."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Tesla might focus on mitigating legal and regulatory risks.",
+        "Tesla addresses transparency and safety data concerns to align with regulatory expectations.",
+        "Tesla released a detailed safety report on its Full Self-Driving software."
+      ],
+      "gates": [
+        "Does Tesla's next action involve launching a new service or product to demonstrate technological progress?",
+        "Does Tesla's next action involve launching a new product or service when facing increased competition?",
+        "Does Tesla's next action involve expanding into new markets or services to meet growth targets?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "Tesla may prioritize new launches to showcase technological advancements.",
+            "Tesla transitions to a subscription-only model for its Full Self-Driving software to demonstrate progress.",
+            "Tesla transitioned to a subscription-only model for its Full Self-Driving software to increase adoption rates."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Tesla tends to introduce new products to maintain its competitive edge.",
+            "Tesla produces autonomous electric vehicles to compete with industry leaders."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Tesla often aligns product launches with strategic market expansions.",
+            "Tesla receives permits to operate ride-hailing services in new regions as part of market expansion."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

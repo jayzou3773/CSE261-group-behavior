@@ -1,0 +1,13 @@
+[
+  {
+    "subsection": "Taft-Diaz assassination attempt",
+    "paragraph_id": 0,
+    "history": "In 1909, Private C.R. Moore of Company A, \"performed one of the most important feats in the history of the Texas Rangers\". William Howard Taft and Porfirio Díaz planned a summit in El Paso, Texas, and Ciudad Juárez, Mexico, an historic first meeting between a U.S. president and a Mexican president and also the first time an American president would cross the border into Mexico However, tensions rose on both sides of the border, including threats of assassination.",
+    "token": 99,
+    "action": "As a result, the Texas Rangers, 4,000 U.S. and Mexican troops, U.S. Secret Service agents and U.S. marshals were all called in to provide security.",
+    "group": "the Texas Ranger Division",
+    "evaluation_reason": "The security operation involving the Texas Rangers during the 1909 summit between President Taft and President Díaz can be reasonably attributed to the Texas Ranger Division as a collective actor. The action was not solely a private or incidental act of an individual, but rather a coordinated effort involving multiple security forces, including the Texas Rangers. This operation represents the interests and authority of the Texas Ranger Division, as they were called upon to provide security in a significant historical event. The action had a meaningful impact at the level of the Texas Ranger Division, as it was part of a large-scale security operation. Replacing the subject with 'the Texas Ranger Division' does not introduce a factual error, as they were indeed part of the security efforts.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "As a result, the Texas Ranger Division, 4,000 U.S. and Mexican troops, U.S. Secret Service agents and U.S. marshals were all called in to provide security."
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "subsection": "1981–1982: A prelude to triumphs",
+    "paragraph_id": 0,
+    "history": "The 1980s began promisingly for Grêmio.",
+    "token": 12,
+    "action": "In 1980, the team won the Gauchão.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The action of winning the Gauchão in 1980 can be reasonably attributed to Grêmio FBPA as a collective actor, as it is a team achievement. It represents the interests and capacity of the club and has a meaningful impact on the club's history. Rewriting the subject as Grêmio FBPA does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1980, Grêmio FBPA won the Gauchão."
+  },
+  {
+    "subsection": "1981–1982: A prelude to triumphs",
+    "paragraph_id": 0,
+    "history": "The 1980s began promisingly for Grêmio.  In the Brazilian Championship, it achieved a sixth-place finish, though this was below its best performances in the previous decade.",
+    "token": 37,
+    "action": "On the infrastructure front, the Olímpico Stadium was expanded, becoming the \"Olímpico Monumental\" due to the grandeur of the construction.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The expansion of the Olímpico Stadium into the 'Olímpico Monumental' can be reasonably attributed to Grêmio FBPA as a collective actor, as it involves the club's infrastructure and resources. It represents the interests and capacity of Grêmio FBPA, as stadium expansions are typically institutional decisions that reflect the club's ambitions and needs. The action has a meaningful impact at the level of Grêmio FBPA, enhancing its facilities and potentially its revenue and fan experience. Rewriting the subject as Grêmio FBPA does not introduce any historical or factual error, as it aligns with the club's history of infrastructure development.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On the infrastructure front, Grêmio FBPA expanded the Olímpico Stadium, becoming the \"Olímpico Monumental\" due to the grandeur of the construction."
+  },
+  {
+    "subsection": "1981–1982: A prelude to triumphs",
+    "paragraph_id": 1,
+    "history": "The 1980s began promisingly for Grêmio. In 1980, the team won the Gauchão . In the Brazilian Championship, it achieved a sixth-place finish, though this was below its best performances in the previous decade . On the infrastructure front, the Olímpico Stadium was expanded, becoming the \"Olímpico Monumental\" due to the grandeur of the construction. The president at the time was Hélio Dourado.\n\nIn 1981, despite not winning the state championship, Grêmio had its best year since its founding:",
+    "token": 113,
+    "action": "it clinched the Brasileirão, which then featured forty-four teams.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The action of clinching the Brasileirão can be reasonably attributed to Grêmio FBPA as a collective actor, as it was a team effort and not the result of an individual act. It represents the interests and capacity of Grêmio FBPA, having a meaningful impact on the club's history. Replacing the subject with Grêmio FBPA does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Grêmio FBPA clinched the Brasileirão, which then featured forty-four teams."
+  },
+  {
+    "subsection": "1981–1982: A prelude to triumphs",
+    "paragraph_id": 1,
+    "history": "The 1980s began promisingly for Grêmio. In 1980, the team won the Gauchão . In the Brazilian Championship, it achieved a sixth-place finish, though this was below its best performances in the previous decade . On the infrastructure front, the Olímpico Stadium was expanded, becoming the \"Olímpico Monumental\" due to the grandeur of the construction. The president at the time was Hélio Dourado.\n\nIn 1981, despite not winning the state championship, Grêmio had its best year since its founding:",
+    "token": 113,
+    "action": "The final was a memorable match against São Paulo at the Estádio do Morumbi, where Grêmio won 1–0 with a goal by Baltazar.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The candidate action, which is Grêmio winning the final against São Paulo with a goal by Baltazar, can be attributed to Grêmio FBPA as a collective actor. The victory represents the interests and capacity of Grêmio FBPA as it was a team effort, even though the goal was scored by an individual player, Baltazar. The action had a meaningful impact on the club, contributing to its historical success. Rewriting the action as Grêmio FBPA winning the final does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Grêmio FBPA played a memorable match against São Paulo at the Estádio do Morumbi, where Grêmio won 1–0 with a goal by Baltazar."
+  }
+]

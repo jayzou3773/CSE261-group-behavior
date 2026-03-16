@@ -1,0 +1,54 @@
+[
+  {
+    "subsection": "Declarations by the Allies of World War II (1941–1944)",
+    "paragraph_id": 2,
+    "history": "The first step towards the establishment of the United Nations was the Inter-Allied Conference in London that led to the Declaration of St James's Palace on 12 June 1941. By August 1941, American president Franklin Roosevelt and British prime minister Winston Churchill had drafted the Atlantic Charter; which defined goals for the post-war world. Roosevelt and Churchill met at the White House in December 1941 for the Arcadia Conference. Roosevelt is considered a founder of the UN, and coined the term United Nations to describe the Allied countries. Churchill accepted it, noting its use by Lord Byron. The text of the Declaration by United Nations was drafted on 29 December 1941, by Roosevelt, Churchill, and Harry Hopkins. It incorporated Soviet suggestions but included no role for France. One major change from the Atlantic Charter was the addition of a provision for religious freedom, which Stalin approved after Roosevelt insisted. Roosevelt's idea of the \" Four Powers \", refers to the four major Allied countries, the United States, the United Kingdom, the Soviet Union, and China, emerged in the Declaration by the United Nations.",
+    "token": 285,
+    "action": "On New Year's Day 1942, Roosevelt, Churchill, the Soviet Union's former Foreign Minister Maxim Litvinov , and the Chinese Premier T. V. Soong signed the \" Declaration by United Nations \", and the next day the representatives of twenty-two other nations added their signatures.",
+    "group": "United Nations",
+    "evaluation_reason": "The signing of the 'Declaration by United Nations' on New Year's Day 1942 can be reasonably attributed to the United Nations as a collective actor, as it involved multiple key representatives from the major Allied powers and was a foundational act in the establishment of the United Nations. The action represents the interests and authority of the United Nations, as it was a formal agreement among the Allied nations to collaborate, and it had a meaningful impact at the level of the United Nations by setting the stage for its future development. Rewriting the subject as 'United Nations' does not introduce a historical or factual error, as the Declaration was a significant step in the formation of the organization.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On New Year's Day 1942, the United Nations signed the \"Declaration by United Nations,\" and the next day the representatives of twenty-two other nations added their signatures.",
+    "question": "What is the action of the United Nations when the Declaration by United Nations is finalized and ready for endorsement by the Allied countries and additional nations?",
+    "event_id": "United_Nations_0038"
+  },
+  {
+    "subsection": "Founding (1945)",
+    "paragraph_id": 0,
+    "history": "By 1 March 1945, 21 additional states had signed the Declaration by the United Nations.  It was attended by 50 nations' governments and a number of non-governmental organizations. The delegations of the Big Four chaired the plenary meetings. Previously, Churchill had urged Roosevelt to restore France to its status of a major power after the liberation of Paris in August 1944.",
+    "token": 80,
+    "action": "The drafting of the Charter of the United Nations was completed over the following two months, and it was signed on 26 June 1945 by the representatives of the 50 countries.",
+    "group": "United Nations",
+    "evaluation_reason": "The drafting and signing of the Charter of the United Nations can be reasonably attributed to the United Nations as a collective actor. It represents the interests and authority of the United Nations and had a significant impact at the level of the organization. Rewriting the action with the subject as 'United Nations' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The United Nations completed the drafting of the Charter over the following two months, and it was signed on 26 June 1945 by the representatives of the 50 countries.",
+    "question": "What is the action of the United Nations when additional states have signed the Declaration and the plenary meetings are chaired by the Big Four?",
+    "event_id": "United_Nations_0039"
+  },
+  {
+    "subsection": "Founding (1945)",
+    "paragraph_id": 1,
+    "history": "By 1 March 1945, 21 additional states had signed the Declaration by the United Nations. It was attended by 50 nations' governments and a number of non-governmental organizations. The delegations of the Big Four chaired the plenary meetings. Previously, Churchill had urged Roosevelt to restore France to its status of a major power after the liberation of Paris in August 1944.",
+    "token": 201,
+    "action": "The first meetings of the General Assembly, with 51 nations represented, and the Security Council took place in London beginning in January 1946.",
+    "group": "United Nations",
+    "evaluation_reason": "The first meetings of the General Assembly and the Security Council in London in January 1946 can be reasonably attributed to the United Nations as a collective actor. These meetings represent the interests and authority of the United Nations, as they are foundational actions in the establishment of its operational structure. The action has a meaningful impact at the level of the United Nations, as it marks the beginning of its functioning as an international organization. Rewriting the subject as 'United Nations' does not introduce a historical or factual error, as these meetings are indeed part of the UN's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The United Nations held the first meetings of the General Assembly, with 51 nations represented, and the Security Council in London beginning in January 1946.",
+    "question": "What is the action of the United Nations when it officially came into existence and began its operations in early 1946?",
+    "event_id": "United_Nations_0040"
+  },
+  {
+    "subsection": "Founding (1945)",
+    "paragraph_id": 2,
+    "history": "By 1 March 1945, 21 additional states had signed the Declaration by the United Nations. It was attended by 50 nations' governments and a number of non-governmental organizations. The delegations of the Big Four chaired the plenary meetings. Previously, Churchill had urged Roosevelt to restore France to its status of a major power after the liberation of Paris in August 1944. The first meetings of the General Assembly, with 51 nations represented, [ a ] and the Security Council took place in London beginning in January 1946. British diplomat Gladwyn Jebb served as interim secretary-general. Construction began on 14 September 1948 and the facility was completed on 9 October 1952.",
+    "token": 292,
+    "action": "The Norwegian Foreign Minister, Trygve Lie, was the first elected UN secretary-general.",
+    "group": "United Nations",
+    "evaluation_reason": "The action of Trygve Lie being elected as the first UN secretary-general can be reasonably attributed to the United Nations as a collective actor, as the election of a secretary-general is a formal process conducted by the UN. This action represents the interests and authority of the United Nations, as the secretary-general is a key figure in the organization. The election of a secretary-general has a meaningful impact at the level of the United Nations, as it involves the appointment of a leader who will represent and manage the organization. Rewriting the subject as 'United Nations elected its first secretary-general' does not introduce a historical or factual error. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The United Nations had Trygve Lie as the first elected UN secretary-general.",
+    "question": "What is the action of the United Nations when selecting its first elected secretary-general based on the historical context provided?",
+    "event_id": "United_Nations_0041"
+  }
+]

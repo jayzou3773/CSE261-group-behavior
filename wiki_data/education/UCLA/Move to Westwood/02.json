@@ -1,0 +1,68 @@
+[
+  {
+    "subsection": "Move to Westwood",
+    "paragraph_id": 0,
+    "history": "Under UC President William Wallace Campbell , enrollment at the Southern Branch expanded so rapidly that by the mid-1920s the institution was outgrowing the 25-acre Vermont Avenue location.",
+    "token": 37,
+    "action": "The group selected the Letts' Estate as its recommendation to the Regents.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The action of selecting the Letts' Estate as a recommendation to the Regents can be reasonably attributed to the University of California, Los Angeles as a collective actor, as it likely involved a group decision-making process. It represents the interests of the university in addressing the issue of outgrowing its current location. The action has a meaningful impact on the university as it pertains to its expansion and future development. Replacing the subject with 'University of California, Los Angeles' does not introduce a historical or factual error, as it aligns with the context of the university's history of expansion during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The University of California, Los Angeles selected the Letts' Estate as its recommendation to the Regents."
+  },
+  {
+    "subsection": "Move to Westwood",
+    "paragraph_id": 0,
+    "history": "Under UC President William Wallace Campbell , enrollment at the Southern Branch expanded so rapidly that by the mid-1920s the institution was outgrowing the 25-acre Vermont Avenue location.",
+    "token": 37,
+    "action": "On March 21, 1925, the Regents announced their selection of the so-called \"Beverly Site\"—an undeveloped 383-acre area just west of Beverly Hills —edging out the panoramic hills of the still-empty Palos Verdes Peninsula.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The action of selecting the 'Beverly Site' for expansion can be attributed to the Regents, representing the University of California, Los Angeles as a collective entity. This decision was made to accommodate the growing enrollment and was institutionalized as part of UCLA's history. It had a significant impact on the university's development and does not introduce any historical errors when attributed to UCLA.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On March 21, 1925, the University of California, Los Angeles announced their selection of the so-called \"Beverly Site\"—an undeveloped 383-acre area just west of Beverly Hills—edging out the panoramic hills of the still-empty Palos Verdes Peninsula."
+  },
+  {
+    "subsection": "Move to Westwood",
+    "paragraph_id": 1,
+    "history": "Under UC President William Wallace Campbell , enrollment at the Southern Branch expanded so rapidly that by the mid-1920s the institution was outgrowing the 25-acre Vermont Avenue location. The Regents appointed a Committee of Seventeen, which entertained proposals that ranged from Ventura County to San Diego. The group selected the Letts' Estate as its recommendation to the Regents. On March 21, 1925, the Regents announced their selection of the so-called \"Beverly Site\"—an undeveloped 383-acre area just west of Beverly Hills —edging out the panoramic hills of the still-empty Palos Verdes Peninsula .\n\nAs the Regents decreed the new site must be a gift or come without cost, the owners of the estate, the Janss brothers, agreed to sell the property for approximately $1 million, less than one-third the land's value.",
+    "token": 175,
+    "action": "Proposition 10, a state bond measure passed that year with active campaigning by university students, provided $3 million for new campus construction.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The action of campaigning for Proposition 10 can be reasonably attributed to the collective efforts of university students, which represents the interests of the University of California, Los Angeles. The successful passage of the bond measure had a meaningful impact on the university by providing funds for new campus construction. Replacing the subject with 'University of California, Los Angeles' does not introduce a factual error, as the university community collectively benefited from the action.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "University of California, Los Angeles, with active campaigning by university students, saw Proposition 10, a state bond measure, pass that year, providing $3 million for new campus construction."
+  },
+  {
+    "subsection": "Move to Westwood",
+    "paragraph_id": 2,
+    "history": "Under UC President William Wallace Campbell , enrollment at the Southern Branch expanded so rapidly that by the mid-1920s the institution was outgrowing the 25-acre Vermont Avenue location. The Regents appointed a Committee of Seventeen, which entertained proposals that ranged from Ventura County to San Diego. The group selected the Letts' Estate as its recommendation to the Regents. On March 21, 1925, the Regents announced their selection of the so-called \"Beverly Site\"—an undeveloped 383-acre area just west of Beverly Hills —edging out the panoramic hills of the still-empty Palos Verdes Peninsula .\n\nAs the Regents decreed the new site must be a gift or come without cost, the owners of the estate, the Janss brothers , agreed to sell the property for approximately $1 million, less than one-third the land's value. Municipal bond measures passed by Los Angeles, Santa Monica, Beverly Hills and Venice provided for that amount. Proposition 10, a state bond measure passed that year with active campaigning by university students, provided $3 million for new campus construction.",
+    "token": 222,
+    "action": "A dedication of the new campus took place near Founders Rock on October 25, 1926.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The dedication of the new campus can be reasonably attributed to the University of California, Los Angeles as a collective actor, as it represents a significant institutional event marking the establishment of the new campus. This action aligns with the interests and authority of UCLA, and it has a meaningful impact on the university as a whole. Rewriting the subject as UCLA does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The University of California, Los Angeles held a dedication of the new campus near Founders Rock on October 25, 1926."
+  },
+  {
+    "subsection": "Move to Westwood",
+    "paragraph_id": 2,
+    "history": "Under UC President William Wallace Campbell , enrollment at the Southern Branch expanded so rapidly that by the mid-1920s the institution was outgrowing the 25-acre Vermont Avenue location. The Regents appointed a Committee of Seventeen, which entertained proposals that ranged from Ventura County to San Diego. The group selected the Letts' Estate as its recommendation to the Regents. On March 21, 1925, the Regents announced their selection of the so-called \"Beverly Site\"—an undeveloped 383-acre area just west of Beverly Hills —edging out the panoramic hills of the still-empty Palos Verdes Peninsula .\n\nAs the Regents decreed the new site must be a gift or come without cost, the owners of the estate, the Janss brothers , agreed to sell the property for approximately $1 million, less than one-third the land's value. Municipal bond measures passed by Los Angeles, Santa Monica, Beverly Hills and Venice provided for that amount. Proposition 10, a state bond measure passed that year with active campaigning by university students, provided $3 million for new campus construction.",
+    "token": 222,
+    "action": "Moore broke ground on the new campus in Westwood in September 1927.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The action of breaking ground on the new campus in Westwood can be attributed to the University of California, Los Angeles as a collective actor. It represents the interests and authority of UCLA, as it was part of the development of the new campus. The action has a meaningful impact at the level of UCLA, as it was a significant step in the establishment of the new campus. Rewriting the subject as UCLA does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The University of California, Los Angeles broke ground on the new campus in Westwood in September 1927."
+  },
+  {
+    "subsection": "Move to Westwood",
+    "paragraph_id": 2,
+    "history": "Under UC President William Wallace Campbell , enrollment at the Southern Branch expanded so rapidly that by the mid-1920s the institution was outgrowing the 25-acre Vermont Avenue location. The Regents appointed a Committee of Seventeen, which entertained proposals that ranged from Ventura County to San Diego. The group selected the Letts' Estate as its recommendation to the Regents. On March 21, 1925, the Regents announced their selection of the so-called \"Beverly Site\"—an undeveloped 383-acre area just west of Beverly Hills —edging out the panoramic hills of the still-empty Palos Verdes Peninsula .\n\nAs the Regents decreed the new site must be a gift or come without cost, the owners of the estate, the Janss brothers , agreed to sell the property for approximately $1 million, less than one-third the land's value. Municipal bond measures passed by Los Angeles, Santa Monica, Beverly Hills and Venice provided for that amount. Proposition 10, a state bond measure passed that year with active campaigning by university students, provided $3 million for new campus construction.",
+    "token": 222,
+    "action": "Construction officially began May 7, 1928, on four buildings: the University Library, Josiah Royce Hall, the Physics-Biology Building and the Chemistry Building, arrayed around a quadrangular courtyard.",
+    "group": "University of California, Los Angeles",
+    "evaluation_reason": "The construction of the four buildings can be reasonably attributed to the University of California, Los Angeles as a collective actor, as it was part of the expansion of the university. The action represents the interests and authority of UCLA, as it was a significant step in its development. The construction had a meaningful impact on UCLA, marking the establishment of its campus. Rewriting the subject as UCLA does not introduce a historical error, as this action is part of UCLA's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The University of California, Los Angeles officially began construction on May 7, 1928, on four buildings: the University Library, Josiah Royce Hall, the Physics-Biology Building, and the Chemistry Building, arrayed around a quadrangular courtyard."
+  }
+]

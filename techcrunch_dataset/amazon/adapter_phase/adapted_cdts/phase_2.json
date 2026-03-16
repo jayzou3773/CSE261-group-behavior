@@ -1,0 +1,102 @@
+{
+  "statements": [
+    "Amazon expands its infrastructure to support technological needs and market growth.",
+    "Amazon integrates complementary technologies to strengthen its products and services.",
+    "Amazon evaluates and adjusts its workforce and operations to align with strategic goals.",
+    "Amazon leverages technology and AI to improve operational efficiency and customer satisfaction.",
+    "Amazon enhances its delivery operations with advanced technologies to maintain a competitive edge.",
+    "Amazon holds events to showcase advancements in AI and smart home technologies."
+  ],
+  "gates": [
+    "Is there a significant increase in demand for cloud services or AI technology that might influence Amazon's next action?",
+    "Are there competitive pressures or existing investments from other tech companies that might trigger Amazon's next action?",
+    "Is Amazon exploring new technologies or innovations that might enhance delivery operations?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Amazon invests in regions with growing demand for cloud and AI services.",
+        "Amazon enters into significant cloud computing deals to expand its AI infrastructure.",
+        "Amazon launched an infrastructure region in New Zealand."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Amazon may prioritize entering or expanding in markets with high growth potential.",
+        "Amazon actively integrates AI capabilities to improve user engagement.",
+        "Amazon invests in AI infrastructure to strengthen its technological capabilities.",
+        "Amazon enhances its platform for third-party sellers with AI tools to automate and optimize business operations.",
+        "Amazon introduces AI-driven tools to enhance product recommendations and shopping experiences.",
+        "Amazon develops AI-powered tools for gaming and entertainment services.",
+        "Amazon launches AI agents to assist sellers with business management tasks.",
+        "Amazon unveiled AI-powered smart glasses for its delivery drivers.",
+        "Amazon launched a pay-per-visit virtual healthcare service for children.",
+        "Amazon launched prescription vending machines at its One Medical clinics.",
+        "Amazon announced the integration of Alexa+ into its Fire TV devices."
+      ],
+      "gates": [
+        "Are there existing partnerships or opportunities for collaboration that could trigger Amazon's next action?",
+        "Is there a regulatory or environmental challenge that might necessitate Amazon's next action?",
+        "Does the scene involve Amazon addressing competitive pressures in the AI market?",
+        "Is there a focus on improving user experience through AI integration?",
+        "Does the scene highlight Amazon's efforts to support third-party sellers with AI tools?"
+      ],
+      "children": [
+        {
+          "statements": [],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon might focus on enhancing its infrastructure to meet regulatory demands.",
+            "Amazon addresses regulatory challenges by settling lawsuits to avoid operational disruptions.",
+            "Amazon partners with companies to provide innovative services, such as in-flight internet using Project Kuiper satellites.",
+            "Amazon agreed to pay $2.5 billion to settle a lawsuit with the FTC over deceptive Prime enrollment practices."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon frequently introduces new AI-driven services to expand its market presence.",
+            "Amazon launches AI-powered tools to assist sellers with business management tasks.",
+            "Amazon unveils AI-powered features for its smart home devices.",
+            "Amazon announced the integration of Alexa+ into its Fire TV devices."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon introduces AI-driven tools to optimize business operations.",
+            "Amazon launches AI-powered smart glasses for its delivery drivers.",
+            "Amazon introduced a new AI shopping tool called 'Help me decide' to enhance product recommendations."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon develops AI models to stay competitive in the AI landscape.",
+            "Amazon launches AI agents to assist sellers with business management tasks."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Amazon explores innovations to enhance delivery efficiency and safety.",
+        "Amazon enters commercial deals to acquire new delivery technologies, such as pedal-assist cargo vehicles.",
+        "Amazon entered into a commercial deal with Also to acquire thousands of pedal-assist cargo vehicles.",
+        "Amazon unveiled AI-powered smart glasses for its delivery drivers."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 0,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales.",
+    "token": 24,
+    "action": "That year, the Target discount chain became Dayton-Hudson's top revenue producer.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The action of the Target discount chain becoming Dayton-Hudson's top revenue producer can be attributed to Target Corporation as a collective actor. It represents the interests and capacity of Target Corporation and has a meaningful impact at the corporate level. Replacing the subject with Target Corporation does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "That year, Target Corporation became Dayton-Hudson's top revenue producer.",
+    "question": "What is the action of Target Corporation when in 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 0,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales.  In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and",
+    "token": 45,
+    "action": "Target opened four new units and reached $600 million in sales.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The action of opening four new units and reaching $600 million in sales can be reasonably attributed to Target Corporation as a collective actor, representing the interests and capacity of the corporation. It has a meaningful impact at the corporate level and does not introduce any historical or factual errors when interpreted as part of Target's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Target Corporation opened four new units and reached $600 million in sales.",
+    "question": "What is the action of Target Corporation when it expanded its operations in 1976 after reaching $511 million in sales in 1975?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 0,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales.  In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and  Macke was promoted to president and chief executive officer of Target Stores. Inspired by the Dayton Hudson Foundation, the Minneapolis Chamber of Commerce started the 5% Club, which honored companies that donated 5% of their taxable incomes to charities. In 1977,",
+    "token": 99,
+    "action": "Target Stores opened seven new units",
+    "group": "Target Corporation",
+    "evaluation_reason": "The action of opening seven new units can be reasonably attributed to Target Corporation as a collective actor, as it involves the expansion of the company's operations. This action represents the interests and capacity of Target Corporation, as it aligns with the company's growth strategy. The action has a meaningful impact at the corporate level, contributing to the company's overall expansion and sales. Rewriting the subject as 'Target Corporation' does not introduce any historical or factual errors in the context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Target Corporation opened seven new units.",
+    "question": "What is the action of Target Corporation in 1977 following the events of 1975 and 1976, including the promotion of Macke to president and CEO and the influence of the Dayton Hudson Foundation on charitable contributions?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 0,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales.  In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and  Macke was promoted to president and chief executive officer of Target Stores. Inspired by the Dayton Hudson Foundation, the Minneapolis Chamber of Commerce started the 5% Club, which honored companies that donated 5% of their taxable incomes to charities. In 1977,  and Stephen Pistner became president of Dayton-Hudson, with Macke succeeding him as chairman and chief executive officer of Target Stores. The senior vice president of Dayton-Hudson, Bruce G. Allbright, moved to Target Stores and succeeded Kenneth Macke as president. In 1978, the company acquired Mervyn's and became the 7th largest general merchandise retailer in the United States.",
+    "token": 182,
+    "action": "Target Stores opened eight new stores that year, including its first shopping mall anchor store in Grand Forks, North Dakota.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The action of opening eight new stores, including the first shopping mall anchor store in Grand Forks, North Dakota, can be reasonably attributed to Target Corporation as a collective actor. It represents the interests and capacity of Target Corporation and has a meaningful impact at the corporate level. Rewriting the subject as 'Target Corporation' does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Target Corporation opened eight new stores that year, including its first shopping mall anchor store in Grand Forks, North Dakota.",
+    "question": "What is the action of Target Corporation when it expanded its operations in 1978, following the acquisition of Mervyn's and becoming the 7th largest general merchandise retailer in the United States?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 0,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales.  In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and  Macke was promoted to president and chief executive officer of Target Stores. Inspired by the Dayton Hudson Foundation, the Minneapolis Chamber of Commerce started the 5% Club, which honored companies that donated 5% of their taxable incomes to charities. In 1977,  and Stephen Pistner became president of Dayton-Hudson, with Macke succeeding him as chairman and chief executive officer of Target Stores. The senior vice president of Dayton-Hudson, Bruce G. Allbright, moved to Target Stores and succeeded Kenneth Macke as president. In 1978, the company acquired Mervyn's and became the 7th largest general merchandise retailer in the United States.  In 1979,",
+    "token": 188,
+    "action": "it opened 13 new units to a total of 80 Target stores in eleven states.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The action of opening 13 new units to a total of 80 Target stores in eleven states can be reasonably attributed to Target Corporation as a collective actor, representing the interests and authority of the corporation. This action has a meaningful impact at the corporate level, expanding its presence and operations. Rewriting the subject as Target Corporation does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Target Corporation opened 13 new units to a total of 80 Target stores in eleven states.",
+    "question": "What is the action of Target Corporation when it reached 49 units in nine states in 1975 and continued its expansion through 1979?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 1,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales. That year, the Target discount chain became Dayton-Hudson's top revenue producer. In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and Target opened four new units and reached $600 million in sales. Macke was promoted to president and chief executive officer of Target Stores. Inspired by the Dayton Hudson Foundation, the Minneapolis Chamber of Commerce started the 5% Club , which honored companies that donated 5% of their taxable incomes to charities. In 1977, Target Stores opened seven new units and Stephen Pistner became president of Dayton-Hudson, with Macke succeeding him as chairman and chief executive officer of Target Stores. The senior vice president of Dayton-Hudson, Bruce G. Allbright, moved to Target Stores and succeeded Kenneth Macke as president. In 1978, the company acquired Mervyn's and became the 7th largest general merchandise retailer in the United States. Target Stores opened eight new stores that year, including its first shopping mall anchor store in Grand Forks, North Dakota . In 1979, it opened 13 new units to a total of 80 Target stores in eleven states. Dayton-Hudson reached $3 billion in sales, with $1.12 billion coming from the Target store chain alone.\n\nDayton-Hudson sold its nine owned shopping centers in 1978 to Equitable Life Assurance Company, including the 5 owned in Michigan, and the 4 \"Dales\" shopping centers they developed and owned in Minnesota. In 1980, Dayton-Hudson sold its Lipman's department store chain of six units to Marshall Field's, which rebranded the stores as Frederick & Nelson.",
+    "token": 369,
+    "action": "That year, Target Stores opened seventeen new units, including expansions into Tennessee and Kansas.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The candidate action of opening seventeen new units, including expansions into Tennessee and Kansas, can be reasonably attributed to Target Corporation as a collective actor, representing the interests and authority of the corporation. It has a meaningful impact at the corporate level, contributing to the growth and expansion of Target Stores. Rewriting the subject as 'Target Corporation' does not introduce any historical or factual errors in the context of the provided history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "That year, Target Corporation opened seventeen new units, including expansions into Tennessee and Kansas.",
+    "question": "What is the action of Target Corporation when expanding its store presence in new states during the late 1970s and early 1980s?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 1,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales. That year, the Target discount chain became Dayton-Hudson's top revenue producer. In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and Target opened four new units and reached $600 million in sales. Macke was promoted to president and chief executive officer of Target Stores. Inspired by the Dayton Hudson Foundation, the Minneapolis Chamber of Commerce started the 5% Club , which honored companies that donated 5% of their taxable incomes to charities. In 1977, Target Stores opened seven new units and Stephen Pistner became president of Dayton-Hudson, with Macke succeeding him as chairman and chief executive officer of Target Stores. The senior vice president of Dayton-Hudson, Bruce G. Allbright, moved to Target Stores and succeeded Kenneth Macke as president. In 1978, the company acquired Mervyn's and became the 7th largest general merchandise retailer in the United States. Target Stores opened eight new stores that year, including its first shopping mall anchor store in Grand Forks, North Dakota . In 1979, it opened 13 new units to a total of 80 Target stores in eleven states. Dayton-Hudson reached $3 billion in sales, with $1.12 billion coming from the Target store chain alone.\n\nDayton-Hudson sold its nine owned shopping centers in 1978 to Equitable Life Assurance Company, including the 5 owned in Michigan, and the 4 \"Dales\" shopping centers they developed and owned in Minnesota. In 1980, Dayton-Hudson sold its Lipman's department store chain of six units to Marshall Field's, which rebranded the stores as Frederick & Nelson.",
+    "token": 369,
+    "action": "It acquired the Ayr-Way discount retail chain of 40 stores and one distribution center from Indianapolis-based L.S. Ayres & Company.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The acquisition of the Ayr-Way discount retail chain can be reasonably attributed to Target Corporation as a collective actor, represents the interests and capacity of Target Corporation, has a meaningful impact at the corporate level, and does not introduce a historical or factual error when interpreted as part of Target's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Target Corporation acquired the Ayr-Way discount retail chain of 40 stores and one distribution center from Indianapolis-based L.S. Ayres & Company.",
+    "question": "What is the action of Target Corporation when it seeks to expand its retail presence and distribution capabilities in the context of its growth and acquisitions during the late 1970s?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 1,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales. That year, the Target discount chain became Dayton-Hudson's top revenue producer. In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and Target opened four new units and reached $600 million in sales. Macke was promoted to president and chief executive officer of Target Stores. Inspired by the Dayton Hudson Foundation, the Minneapolis Chamber of Commerce started the 5% Club , which honored companies that donated 5% of their taxable incomes to charities. In 1977, Target Stores opened seven new units and Stephen Pistner became president of Dayton-Hudson, with Macke succeeding him as chairman and chief executive officer of Target Stores. The senior vice president of Dayton-Hudson, Bruce G. Allbright, moved to Target Stores and succeeded Kenneth Macke as president. In 1978, the company acquired Mervyn's and became the 7th largest general merchandise retailer in the United States. Target Stores opened eight new stores that year, including its first shopping mall anchor store in Grand Forks, North Dakota . In 1979, it opened 13 new units to a total of 80 Target stores in eleven states. Dayton-Hudson reached $3 billion in sales, with $1.12 billion coming from the Target store chain alone.\n\nDayton-Hudson sold its nine owned shopping centers in 1978 to Equitable Life Assurance Company, including the 5 owned in Michigan, and the 4 \"Dales\" shopping centers they developed and owned in Minnesota. In 1980, Dayton-Hudson sold its Lipman's department store chain of six units to Marshall Field's, which rebranded the stores as Frederick & Nelson.   In 1981, Dayton-Hudson sold its interest in four regional shopping centers to Equitable Life Assurance Company.",
+    "token": 394,
+    "action": "Also in 1981, it reopened the stores acquired in the Ayr-Way acquisition as Target stores.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The reopening of stores acquired in the Ayr-Way acquisition as Target stores can be attributed to Target Corporation as a collective actor, representing its interests and capacity. This action had a meaningful impact on the corporation by expanding its store count and market presence. Rewriting the subject as 'Target Corporation' does not introduce any historical or factual errors, as it aligns with the company's expansion strategy during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Also in 1981, Target Corporation reopened the stores acquired in the Ayr-Way acquisition as Target stores.",
+    "question": "What is the action of Target Corporation when it acquires stores from Ayr-Way in 1981?"
+  },
+  {
+    "subsection": "1975–1981: Early prosperity",
+    "paragraph_id": 1,
+    "history": "In 1975, Target opened two stores, reaching 49 units in nine states and $511 million in sales. That year, the Target discount chain became Dayton-Hudson's top revenue producer. In 1976, Dayton-Hudson was the eighth largest retailer in the U.S., and Target opened four new units and reached $600 million in sales. Macke was promoted to president and chief executive officer of Target Stores. Inspired by the Dayton Hudson Foundation, the Minneapolis Chamber of Commerce started the 5% Club , which honored companies that donated 5% of their taxable incomes to charities. In 1977, Target Stores opened seven new units and Stephen Pistner became president of Dayton-Hudson, with Macke succeeding him as chairman and chief executive officer of Target Stores. The senior vice president of Dayton-Hudson, Bruce G. Allbright, moved to Target Stores and succeeded Kenneth Macke as president. In 1978, the company acquired Mervyn's and became the 7th largest general merchandise retailer in the United States. Target Stores opened eight new stores that year, including its first shopping mall anchor store in Grand Forks, North Dakota . In 1979, it opened 13 new units to a total of 80 Target stores in eleven states. Dayton-Hudson reached $3 billion in sales, with $1.12 billion coming from the Target store chain alone.\n\nDayton-Hudson sold its nine owned shopping centers in 1978 to Equitable Life Assurance Company, including the 5 owned in Michigan, and the 4 \"Dales\" shopping centers they developed and owned in Minnesota. In 1980, Dayton-Hudson sold its Lipman's department store chain of six units to Marshall Field's, which rebranded the stores as Frederick & Nelson.   In 1981, Dayton-Hudson sold its interest in four regional shopping centers to Equitable Life Assurance Company.  Stephen Pistner left the parent company to join Montgomery Ward, and Kenneth Macke succeeded him as president of Dayton-Hudson. Floyd Hall succeeded Kenneth Macke as chairman and chief executive officer of Target Stores. Bruce Allbright left the company to work for Woolworth, where he was named chairman and chief executive officer of Woolco. Bob Ulrich became president and chief executive officer of Diamond's Department Stores.",
+    "token": 477,
+    "action": "In addition to the Ayr-Way acquisition, Target Stores expanded by opening fourteen new units and a third distribution center in Little Rock, Arkansas, to a total of 151 units and $2.05 billion in sales.",
+    "group": "Target Corporation",
+    "evaluation_reason": "The candidate action of expanding by opening fourteen new units and a third distribution center in Little Rock, Arkansas, is a strategic business decision that can be reasonably attributed to Target Corporation as a collective actor. It represents the interests and capacity of Target Corporation and has a meaningful impact on the corporation's growth and sales. Rewriting the subject as 'Target Corporation' does not introduce any historical or factual errors in the context of the provided history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In addition to the Ayr-Way acquisition, Target Corporation expanded by opening fourteen new units and a third distribution center in Little Rock, Arkansas, to a total of 151 units and $2.05 billion in sales.",
+    "question": "What is the action of Target Corporation when it expands its operations and infrastructure in response to increasing sales and store openings, as seen in the historical context provided?"
+  }
+]

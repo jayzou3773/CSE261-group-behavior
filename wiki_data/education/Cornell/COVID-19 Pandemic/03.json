@@ -1,0 +1,74 @@
+[
+  {
+    "subsection": "COVID-19 Pandemic",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "On March 10, 2020, Cornell announced that all classes were moving to virtual instruction for the rest of the spring semester.",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of moving all classes to virtual instruction for the rest of the spring semester can be reasonably attributed to Cornell University as a collective decision, likely made by its administration. It represents the interests and authority of the university, impacting the entire institution rather than just an individual. Rewriting the action with Cornell University as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On March 10, 2020, Cornell University announced that all classes were moving to virtual instruction for the rest of the spring semester.",
+    "question": "What is the action of Cornell University when faced with the need to adapt its instructional methods during a public health crisis in March 2020?"
+  },
+  {
+    "subsection": "COVID-19 Pandemic",
+    "paragraph_id": 0,
+    "history": "Research facilities reopened in late May 2020. Classes in the Fall 2020 and Spring 2021 semesters were largely conducted virtually, though some offered in-person opportunities and experiences.",
+    "token": 37,
+    "action": "Cornell held a virtual graduation event for the Class of 2020 on June 13, 2021, and an in-person event on September 19, 2021.",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action of holding virtual and in-person graduation events can be attributed to Cornell University as a collective actor, representing the university's interests and authority. It impacts the university community as a whole and aligns with the historical context of adapting to virtual and in-person formats due to the pandemic. Replacing the subject with Cornell University does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University held a virtual graduation event for the Class of 2020 on June 13, 2021, and an in-person event on September 19, 2021.",
+    "question": "What is the action of Cornell University when planning graduation events for the Class of 2020, considering the circumstances of the Fall 2020 and Spring 2021 semesters?"
+  },
+  {
+    "subsection": "COVID-19 Pandemic",
+    "paragraph_id": 1,
+    "history": "On March 10, 2020, Cornell announced that all classes were moving to virtual instruction for the rest of the spring semester. Research facilities reopened in late May 2020. Classes in the Fall 2020 and Spring 2021 semesters were largely conducted virtually, though some offered in-person opportunities and experiences. Cornell held a virtual graduation event for the Class of 2020 on June 13, 2021, and an in-person event on September 19, 2021.",
+    "token": 100,
+    "action": "In June 2021, Cornell announced that the Fall 2021 semester would be fully in-person provided cases remained low;",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action of announcing that the Fall 2021 semester would be fully in-person provided cases remained low can be reasonably attributed to Cornell University as a collective actor. It represents the interests and authority of the university, impacting the entire institution and its community. Replacing the subject with Cornell University does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In June 2021, Cornell University announced that the Fall 2021 semester would be fully in-person provided cases remained low.",
+    "question": "What is the action of Cornell University when planning for the Fall 2021 semester, given the historical context of virtual instruction and events due to the pandemic?"
+  },
+  {
+    "subsection": "COVID-19 Pandemic",
+    "paragraph_id": 1,
+    "history": "On March 10, 2020, Cornell announced that all classes were moving to virtual instruction for the rest of the spring semester. Research facilities reopened in late May 2020. Classes in the Fall 2020 and Spring 2021 semesters were largely conducted virtually, though some offered in-person opportunities and experiences. Cornell held a virtual graduation event for the Class of 2020 on June 13, 2021, and an in-person event on September 19, 2021.",
+    "token": 100,
+    "action": "in December 2021, Cornell moved all classes online at its Ithaca campus in response to a surge in positive cases and detection of the omicron variant.",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of moving all classes online in December 2021 can be reasonably attributed to Cornell University as a collective decision in response to a public health concern, satisfying the Attribution Test. It represents the interests and authority of Cornell University to ensure the safety of its community, satisfying the Successor Test. The action had a meaningful impact on the entire university community, satisfying the Evaluation Scope. Rewriting the action with Cornell University as the subject does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In December 2021, Cornell University moved all classes online at its Ithaca campus in response to a surge in positive cases and detection of the omicron variant.",
+    "question": "What is the action of Cornell University when there is a surge in positive cases and detection of a new COVID-19 variant on its Ithaca campus?"
+  },
+  {
+    "subsection": "COVID-19 Pandemic",
+    "paragraph_id": 2,
+    "history": "On March 10, 2020, Cornell announced that all classes were moving to virtual instruction for the rest of the spring semester. Research facilities reopened in late May 2020. Classes in the Fall 2020 and Spring 2021 semesters were largely conducted virtually, though some offered in-person opportunities and experiences. Cornell held a virtual graduation event for the Class of 2020 on June 13, 2021, and an in-person event on September 19, 2021.\n\nIn June 2021, Cornell announced that the Fall 2021 semester would be fully in-person provided cases remained low; in December 2021, Cornell moved all classes online at its Ithaca campus in response to a surge in positive cases and detection of the omicron variant .",
+    "token": 157,
+    "action": "Following the rollout of COVID-19 vaccines in the United States, Cornell mandated all students be fully vaccinated by December 15, 2021, and all faculty and staff by January 18, 2022.",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action of mandating COVID-19 vaccinations for students, faculty, and staff can be reasonably attributed to Cornell University as a collective actor. It represents the interests and authority of the university, has a meaningful impact at the institutional level, and does not introduce any factual errors when Cornell University is considered the subject of the action.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Following the rollout of COVID-19 vaccines in the United States, Cornell University mandated all students be fully vaccinated by December 15, 2021, and all faculty and staff by January 18, 2022.",
+    "question": "What is the action of Cornell University when COVID-19 vaccines become widely available in the United States?"
+  },
+  {
+    "subsection": "Vaccine Mandate",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Following the rollout of COVID-19 vaccines in the United States, Cornell mandated all students be fully vaccinated by December 15, 2021, and all faculty and staff by January 18, 2022.",
+    "group": "Cornell University",
+    "evaluation_reason": "The action of mandating COVID-19 vaccinations for students, faculty, and staff can be reasonably attributed to Cornell University as a collective actor, as it is a policy decision made by the institution. It represents the interests and authority of Cornell University and has a meaningful impact at the university level. Rewriting the action with Cornell University as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Following the rollout of COVID-19 vaccines in the United States, Cornell University mandated all students be fully vaccinated by December 15, 2021, and all faculty and staff by January 18, 2022.",
+    "question": "What is the action of Cornell University when COVID-19 vaccines become widely available in the United States?"
+  }
+]

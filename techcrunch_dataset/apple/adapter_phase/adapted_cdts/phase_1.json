@@ -1,0 +1,124 @@
+{
+  "statements": [
+    "Apple often updates or introduces products in response to market demands and competitive pressures.",
+    "Apple focuses on integrating advanced technologies to improve user experience and maintain its competitive edge.",
+    "Apple often collaborates with external entities to innovate and enhance its product and service offerings.",
+    "Apple seeks to diversify its operational strategies to adapt to global market conditions.",
+    "Apple aligns its updates with user feedback and trends to maintain competitiveness.",
+    "Apple is expanding its AI capabilities to enhance its product offerings and attract more developers.",
+    "Apple is diversifying its manufacturing base to reduce reliance on specific regions and manage geopolitical risks.",
+    "Apple is actively managing its supply chain to mitigate the impact of tariffs and geopolitical tensions."
+  ],
+  "gates": [
+    "Is Apple facing regulatory or legal challenges that might require changes to its business practices?",
+    "Is Apple addressing security or privacy concerns that could impact user trust?",
+    "Is Apple likely to unveil new features or updates at major events to showcase innovation?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Apple could change its strategies to enhance market competitiveness.",
+        "Apple may focus on enhancing its ecosystem to stay competitive.",
+        "Apple might expand its technological capabilities to meet compliance needs.",
+        "Apple could introduce updates to improve user experience and developer relations.",
+        "Apple often adjusts its policies to protect its brand and user trust.",
+        "Apple updates its App Store policies in response to legal rulings.",
+        "Apple is diversifying its supply chain to mitigate risks associated with geopolitical tensions.",
+        "Apple files appeals against court rulings that impact its business model."
+      ],
+      "gates": [
+        "Is Apple likely to contest decisions that impact its business model?",
+        "Are security and privacy concerns driving Apple's next action?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "Apple may adjust its policies to comply with new legal requirements.",
+            "Apple could modify its practices to avoid penalties and ensure market presence.",
+            "Apple might alter its strategies to mitigate legal risks and maintain competitiveness.",
+            "Apple could take steps to protect its business model while addressing external pressures.",
+            "Apple may balance compliance with maintaining its competitive edge.",
+            "Apple may strategically alter offerings to navigate regulatory landscapes.",
+            "Apple might prioritize control over its ecosystem when facing external demands.",
+            "Apple files motions to delay or contest court rulings impacting its business model.",
+            "Apple changes its App Store rules to allow external payment links in response to legal rulings."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple could challenge legal demands that conflict with its privacy policies.",
+            "Apple might adjust its offerings to align with its privacy and security standards."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Apple prioritizes user experience by integrating feedback into its services.",
+        "Apple actively manages its brand to maintain user trust.",
+        "Apple adapts to regional legal and market conditions.",
+        "Apple is enhancing its health-related services by integrating advanced technology and collaborating with healthcare professionals.",
+        "Apple is increasing its manufacturing capabilities in regions like India to manage costs and diversify its supply chain.",
+        "Apple is exploring innovative technologies to improve accessibility and user experience."
+      ],
+      "gates": [
+        "Is Apple’s next action driven by the goal to expand its AI capabilities?",
+        "Is there a regulatory change that could influence Apple's next action?",
+        "Is there evidence of a new threat prompting Apple to enhance security?",
+        "Are specific groups targeted by attacks that might trigger Apple's response?",
+        "Does a newly discovered vulnerability lead to Apple's software update?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "Apple focuses on enhancing AI technologies across its platforms.",
+            "Apple is exploring AI technologies to improve accessibility and user experience."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple may prioritize regulatory compliance to avoid legal penalties and maintain market access.",
+            "Apple might adapt its product offerings and services to align with regional legal requirements."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple prioritizes security by responding to emerging threats."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple collaborates with researchers to address security vulnerabilities."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Apple informs and protects users against identified threats."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Apple introduces new features and improvements during major events to highlight its innovation.",
+        "Apple plans to release new AI products and frameworks at its Worldwide Developers Conference."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

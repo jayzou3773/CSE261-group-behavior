@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "2003–2004: Second relegation",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In its centenary year, 2003, Grêmio narrowly avoided relegation, securing safety in the final round with a 3–0 victory over Corinthians.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The action of narrowly avoiding relegation with a victory over Corinthians can be attributed to Grêmio FBPA as a collective entity. It represents the interests and capacity of the club, as it was a team effort to secure their position in the league. The action had a significant impact on the club's status and history, and rewriting the subject as Grêmio FBPA does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In its centenary year, 2003, Grêmio FBPA narrowly avoided relegation, securing safety in the final round with a 3–0 victory over Corinthians.",
+    "question": "What is the action of Grêmio FBPA when facing the possibility of relegation in the final round of their centenary year, 2003?"
+  },
+  {
+    "subsection": "2003–2004: Second relegation",
+    "paragraph_id": 1,
+    "history": "In its centenary year, 2003, Grêmio narrowly avoided relegation, securing safety in the final round with a 3–0 victory over Corinthians . From that year onward, Grêmio faced the peak of its financial crisis. Due to the situation left by ISL and previous administrations, the club reached an unsustainable state.",
+    "token": 68,
+    "action": "The Tricolor accumulated debts in labor obligations to players, staff, and other clubs.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The accumulation of debts in labor obligations to players, staff, and other clubs can be reasonably attributed to Grêmio FBPA as a collective actor, as it reflects the financial management and decisions of the club as an organization. This action represents the interests and capacity of Grêmio FBPA, as it directly relates to the club's financial operations and obligations. The impact of this action is meaningful at the level of Grêmio FBPA, as it affects the club's financial stability and operations. Rewriting the subject as Grêmio FBPA does not introduce a historical or factual error, as it aligns with the club's financial struggles mentioned in the history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Grêmio FBPA accumulated debts in labor obligations to players, staff, and other clubs.",
+    "question": "What is the action of Grêmio FBPA when facing financial difficulties due to debts in labor obligations to players, staff, and other clubs?"
+  },
+  {
+    "subsection": "2003–2004: Second relegation",
+    "paragraph_id": 1,
+    "history": "In its centenary year, 2003, Grêmio narrowly avoided relegation, securing safety in the final round with a 3–0 victory over Corinthians . From that year onward, Grêmio faced the peak of its financial crisis. Due to the situation left by ISL and previous administrations, the club reached an unsustainable state.\n\nIn 2004, with little cash and a debt of 101.7 million reais,",
+    "token": 87,
+    "action": "the team was assembled on a limited budget and performed poorly.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The action of assembling a team on a limited budget in 2004 can be attributed to Grêmio FBPA as a collective actor because it was a response to the club's financial crisis, representing the interests and capacity of the club. It had a meaningful impact on the club's performance and history, and replacing the subject with Grêmio FBPA does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Grêmio FBPA was assembled on a limited budget and performed poorly.",
+    "question": "What is the action of Grêmio FBPA when faced with financial constraints and a significant debt in 2004?"
+  },
+  {
+    "subsection": "2003–2004: Second relegation",
+    "paragraph_id": 2,
+    "history": "In its centenary year, 2003, Grêmio narrowly avoided relegation, securing safety in the final round with a 3–0 victory over Corinthians . From that year onward, Grêmio faced the peak of its financial crisis. Due to the situation left by ISL and previous administrations, the club reached an unsustainable state.\n\nThe Tricolor accumulated debts in labor obligations to players, staff, and other clubs. In 2004, with little cash and a debt of 101.7 million reais, the team was assembled on a limited budget and performed poorly.",
+    "token": 116,
+    "action": "In the 2004 Campeonato Brasileiro, Grêmio won only nine of forty-six possible matches and was relegated to the Série B for the second time.",
+    "group": "Grêmio FBPA",
+    "evaluation_reason": "The candidate action of Grêmio being relegated to Série B in 2004 can be attributed to the collective performance of the team, which is a direct representation of the club's actions and decisions. It reflects the interests and capacity of Grêmio FBPA as it was a result of the team's performance in the Campeonato Brasileiro, which is an institutional activity. The relegation had a meaningful impact on the club as a whole, affecting its status and operations. Rewriting the action with Grêmio FBPA as the subject does not introduce a historical or factual error, as it aligns with the club's history of relegation in 2004.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In the 2004 Campeonato Brasileiro, Grêmio FBPA won only nine of forty-six possible matches and was relegated to the Série B for the second time.",
+    "question": "What is the action of Grêmio FBPA when they face financial difficulties and perform poorly in the 2004 Campeonato Brasileiro?"
+  }
+]

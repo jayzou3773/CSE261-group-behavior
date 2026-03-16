@@ -1,0 +1,90 @@
+[
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 0,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates.",
+    "token": 13,
+    "action": "Wilson also served as president of Princeton from 1902 to 1910.",
+    "group": "Princeton University",
+    "evaluation_reason": "Wilson serving as president of Princeton University can be attributed to the institution as it was a formal role within the university, representing its interests and authority. The action had a meaningful impact on the university, shaping its policies and direction during his tenure. Replacing the subject with Princeton University does not introduce a factual error, as it is accurate to say that Princeton University had Wilson as its president from 1902 to 1910.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University had Wilson as its president from 1902 to 1910."
+  },
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 1,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates. Two were alumni: James Madison , the fourth president and an influential founding father , graduated in 1771; and Woodrow Wilson , the 28th president, graduated in 1879. Wilson also served as president of Princeton from 1902 to 1910. Future President John F. Kennedy began his studies at Princeton in the fall of 1935 until a period of illness precipitated his withdrawal from the university and eventual transfer to Harvard University during his freshman year.",
+    "token": 109,
+    "action": "Princeton University has produced 29 Nobel laureates.",
+    "group": "Princeton University",
+    "evaluation_reason": "The action of producing 29 Nobel laureates can be reasonably attributed to Princeton University as a collective actor, as it reflects the institution's academic environment, resources, and support systems that contribute to such achievements. This action represents the interests and capacity of Princeton University, as it aligns with the university's mission to foster academic excellence and innovation. The impact is meaningful at the university level, enhancing its reputation and legacy. Rewriting the subject as 'Princeton University' does not introduce a factual error, as it is consistent with the university's history and achievements.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "**Princeton University** has produced 29 Nobel laureates."
+  },
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 1,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates. Two were alumni: James Madison , the fourth president and an influential founding father , graduated in 1771; and Woodrow Wilson , the 28th president, graduated in 1879. Wilson also served as president of Princeton from 1902 to 1910. Future President John F. Kennedy began his studies at Princeton in the fall of 1935 until a period of illness precipitated his withdrawal from the university and eventual transfer to Harvard University during his freshman year.\n\nSome of the greatest minds of 20th century were associated with Princeton University.",
+    "token": 125,
+    "action": "Princeton has also produced several Fields Medallists.",
+    "group": "Princeton University",
+    "evaluation_reason": "The production of several Fields Medallists can be attributed to Princeton University as a collective actor, as it reflects the university's academic environment and support for mathematical excellence. This achievement aligns with the university's interests and capacity, and it has a meaningful impact on Princeton's reputation. Rewriting the subject as 'Princeton University' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University has also produced several Fields Medallists."
+  },
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 2,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates. Two were alumni: James Madison , the fourth president and an influential founding father , graduated in 1771; and Woodrow Wilson , the 28th president, graduated in 1879. Wilson also served as president of Princeton from 1902 to 1910. Future President John F. Kennedy began his studies at Princeton in the fall of 1935 until a period of illness precipitated his withdrawal from the university and eventual transfer to Harvard University during his freshman year.\n\nPrinceton University has produced 29 Nobel laureates . Some of the greatest minds of 20th century were associated with Princeton University. Princeton has also produced several Fields Medallists . Before World War II, most elite university faculties were gentlemen's clubs, with few, if any, Jews, blacks, women, or other minorities. By 1980, this condition had been altered dramatically, as numerous members of those groups held faculty positions.\n\nPrinceton's students and faculty share the tradition of educational excellence begun more than 250 years ago.",
+    "token": 218,
+    "action": "The few books in the Dickinson parlor were the seeds for 55 miles of shelving and more than five million volumes in Firestone Library.",
+    "group": "Princeton University",
+    "evaluation_reason": "The action of the few books in the Dickinson parlor leading to the extensive collection in Firestone Library can be attributed to Princeton University as a collective actor. It represents the university's interests and capacity to expand its library resources, impacting the institution as a whole. Rewriting the action with Princeton University as the subject does not introduce a factual error, as it aligns with the university's history of educational excellence and resource development.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University had the few books in the Dickinson parlor that were the seeds for 55 miles of shelving and more than five million volumes in Firestone Library."
+  },
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 2,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates. Two were alumni: James Madison , the fourth president and an influential founding father , graduated in 1771; and Woodrow Wilson , the 28th president, graduated in 1879. Wilson also served as president of Princeton from 1902 to 1910. Future President John F. Kennedy began his studies at Princeton in the fall of 1935 until a period of illness precipitated his withdrawal from the university and eventual transfer to Harvard University during his freshman year.\n\nPrinceton University has produced 29 Nobel laureates . Some of the greatest minds of 20th century were associated with Princeton University. Princeton has also produced several Fields Medallists . Before World War II, most elite university faculties were gentlemen's clubs, with few, if any, Jews, blacks, women, or other minorities. By 1980, this condition had been altered dramatically, as numerous members of those groups held faculty positions.\n\nPrinceton's students and faculty share the tradition of educational excellence begun more than 250 years ago.",
+    "token": 218,
+    "action": "The original quadrangle—Nassau Hall, the president's house, and two flanking halls—has grown into a 600-acre main campus with more than 160 buildings.",
+    "group": "Princeton University",
+    "evaluation_reason": "The expansion of the original quadrangle into a 600-acre main campus with more than 160 buildings can be reasonably attributed to Princeton University as a collective actor. This action represents the interests and capacity of Princeton University and has a meaningful impact at the institutional level. Rewriting the subject as 'Princeton University' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University has grown from the original quadrangle—Nassau Hall, the president's house, and two flanking halls—into a 600-acre main campus with more than 160 buildings."
+  },
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 3,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates. Two were alumni: James Madison , the fourth president and an influential founding father , graduated in 1771; and Woodrow Wilson , the 28th president, graduated in 1879. Wilson also served as president of Princeton from 1902 to 1910. Future President John F. Kennedy began his studies at Princeton in the fall of 1935 until a period of illness precipitated his withdrawal from the university and eventual transfer to Harvard University during his freshman year.\n\nPrinceton University has produced 29 Nobel laureates . Some of the greatest minds of 20th century were associated with Princeton University. Princeton has also produced several Fields Medallists . Before World War II, most elite university faculties were gentlemen's clubs, with few, if any, Jews, blacks, women, or other minorities. By 1980, this condition had been altered dramatically, as numerous members of those groups held faculty positions.\n\nPrinceton's students and faculty share the tradition of educational excellence begun more than 250 years ago. The few books in the Dickinson parlor were the seeds for 55 miles of shelving and more than five million volumes in Firestone Library . The original quadrangle—Nassau Hall, the president's house, and two flanking halls—has grown into a 600-acre main campus with more than 160 buildings. The “learned languages”—Latin and Greek—have been joined by many ancient and modern languages and an array of computer dialects.",
+    "token": 310,
+    "action": "Today, more than 1,200 full and part-time faculty members teach at Princeton; collectively they publish more than 2,000 scholarly documents a year.",
+    "group": "Princeton University",
+    "evaluation_reason": "The action of more than 1,200 full and part-time faculty members collectively publishing more than 2,000 scholarly documents a year can be reasonably attributed to Princeton University as a collective actor. This action represents the interests, authority, and capacity of Princeton University, as it is part of its academic mission and institutionalized practice. The action has a meaningful impact at the level of Princeton University, contributing to its reputation and academic output. Rewriting the subject as 'Princeton University publishes more than 2,000 scholarly documents a year' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Today, Princeton University has more than 1,200 full and part-time faculty members who collectively publish more than 2,000 scholarly documents a year."
+  },
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 3,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates. Two were alumni: James Madison , the fourth president and an influential founding father , graduated in 1771; and Woodrow Wilson , the 28th president, graduated in 1879. Wilson also served as president of Princeton from 1902 to 1910. Future President John F. Kennedy began his studies at Princeton in the fall of 1935 until a period of illness precipitated his withdrawal from the university and eventual transfer to Harvard University during his freshman year.\n\nPrinceton University has produced 29 Nobel laureates . Some of the greatest minds of 20th century were associated with Princeton University. Princeton has also produced several Fields Medallists . Before World War II, most elite university faculties were gentlemen's clubs, with few, if any, Jews, blacks, women, or other minorities. By 1980, this condition had been altered dramatically, as numerous members of those groups held faculty positions.\n\nPrinceton's students and faculty share the tradition of educational excellence begun more than 250 years ago. The few books in the Dickinson parlor were the seeds for 55 miles of shelving and more than five million volumes in Firestone Library . The original quadrangle—Nassau Hall, the president's house, and two flanking halls—has grown into a 600-acre main campus with more than 160 buildings. The “learned languages”—Latin and Greek—have been joined by many ancient and modern languages and an array of computer dialects.",
+    "token": 310,
+    "action": "Princeton's professors form a single faculty that teaches both undergraduate and graduate students.",
+    "group": "Princeton University",
+    "evaluation_reason": "The candidate action of Princeton's professors forming a single faculty that teaches both undergraduate and graduate students can be reasonably attributed to Princeton University as a collective actor. This structure represents the interests and authority of Princeton University and has a meaningful impact at the institutional level. Replacing the subject with Princeton University does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University forms a single faculty that teaches both undergraduate and graduate students."
+  },
+  {
+    "subsection": "In service to the nation",
+    "paragraph_id": 4,
+    "history": "Three future U.S. presidents studied at Princeton as undergraduates. Two were alumni: James Madison , the fourth president and an influential founding father , graduated in 1771; and Woodrow Wilson , the 28th president, graduated in 1879. Wilson also served as president of Princeton from 1902 to 1910. Future President John F. Kennedy began his studies at Princeton in the fall of 1935 until a period of illness precipitated his withdrawal from the university and eventual transfer to Harvard University during his freshman year.\n\nPrinceton University has produced 29 Nobel laureates . Some of the greatest minds of 20th century were associated with Princeton University. Princeton has also produced several Fields Medallists . Before World War II, most elite university faculties were gentlemen's clubs, with few, if any, Jews, blacks, women, or other minorities. By 1980, this condition had been altered dramatically, as numerous members of those groups held faculty positions.\n\nPrinceton's students and faculty share the tradition of educational excellence begun more than 250 years ago. The few books in the Dickinson parlor were the seeds for 55 miles of shelving and more than five million volumes in Firestone Library . The original quadrangle—Nassau Hall, the president's house, and two flanking halls—has grown into a 600-acre main campus with more than 160 buildings. The “learned languages”—Latin and Greek—have been joined by many ancient and modern languages and an array of computer dialects.\n\nToday, more than 1,200 full and part-time faculty members teach at Princeton; collectively they publish more than 2,000 scholarly documents a year. Princeton's professors form a single faculty that teaches both undergraduate and graduate students. Originally an institution devoted to the education of young men, Princeton became coeducational in 1969. Today, approximately 5,000 undergraduates and 2,500 graduate students are enrolled here. Virtually all undergraduates and about two-thirds of graduate students live on campus.\n\nPrinceton is one of the smallest of the nation's leading research universities.",
+    "token": 428,
+    "action": "Its size permits close interaction among students and faculty members in settings ranging from introductory courses to senior theses.",
+    "group": "Princeton University",
+    "evaluation_reason": "The candidate action of Princeton University being one of the smallest of the nation's leading research universities can be attributed to the institution as a whole. This characteristic reflects the university's structure and strategic choices, representing its interests and capacity. It impacts the university at a collective level, influencing its educational approach and interaction dynamics. Replacing the subject with 'Princeton University' does not introduce a factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University's size permits close interaction among students and faculty members in settings ranging from introductory courses to senior theses."
+  }
+]

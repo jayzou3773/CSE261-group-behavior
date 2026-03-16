@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 100)",
+    "chunk_size": 100,
+    "train": 100,
+    "test": 0,
+    "phase_name": "Al_Ahly_SC phase 0"
+  },
+  "phase_1": {
+    "data_range": "[100, 115)",
+    "chunk_size": 15,
+    "train": 100,
+    "test": 15,
+    "phase_name": "Al_Ahly_SC phase 1"
+  },
+  "phase_2": {
+    "data_range": "[115, 130)",
+    "chunk_size": 15,
+    "train": 115,
+    "test": 15,
+    "phase_name": "Al_Ahly_SC phase 2"
+  },
+  "phase_3": {
+    "data_range": "[130, 144)",
+    "chunk_size": 14,
+    "train": 130,
+    "test": 14,
+    "phase_name": "Al_Ahly_SC phase 3"
+  }
+}

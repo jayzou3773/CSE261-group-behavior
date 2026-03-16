@@ -1,0 +1,38 @@
+[
+  {
+    "subsection": "Republican era",
+    "paragraph_id": 0,
+    "history": "Tsinghua received a charter from the Republic of China in 1928 and became a national university.",
+    "token": 21,
+    "action": "At the onset of Second Sino-Japanese War, Tsinghua, Peking University and Nankai University moved to Changsha and formed the National Changsha Provisional University.",
+    "group": "Tsinghua University",
+    "evaluation_reason": "The action of moving to Changsha and forming the National Changsha Provisional University can be reasonably attributed to Tsinghua University as a collective actor, as it was a coordinated effort involving the university as an institution. It represents the interests and capacity of Tsinghua University during the war, and the action had a meaningful impact on the university's operations and history. Rewriting the subject as Tsinghua University does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "At the onset of the Second Sino-Japanese War, Tsinghua University, along with Peking University and Nankai University, moved to Changsha and formed the National Changsha Provisional University.",
+    "question": "What is the action of Tsinghua University when the Second Sino-Japanese War begins?"
+  },
+  {
+    "subsection": "Republican era",
+    "paragraph_id": 0,
+    "history": "Tsinghua received a charter from the Republic of China in 1928 and became a national university.",
+    "token": 21,
+    "action": "The combined school relocated to Kunming in 1938 and was renamed as National Southwest Associated University.",
+    "group": "Tsinghua University",
+    "evaluation_reason": "The action of relocating to Kunming and being renamed as National Southwest Associated University was a collective decision involving Tsinghua University along with other institutions. It can be attributed to Tsinghua University as part of a group action, representing its interests during a historical period of war and upheaval. The action had a significant impact on the university's history and does not introduce a historical error when interpreted as part of Tsinghua's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Tsinghua University relocated to Kunming in 1938 and was renamed as National Southwest Associated University.",
+    "question": "What is the action of Tsinghua University when it faced significant changes during the late 1930s?"
+  },
+  {
+    "subsection": "Republican era",
+    "paragraph_id": 1,
+    "history": "Tsinghua received a charter from the Republic of China in 1928 and became a national university . At the onset of Second Sino-Japanese War , Tsinghua, Peking University and Nankai University moved to Changsha and formed the National Changsha Provisional University. The combined school relocated to Kunming in 1938 and was renamed as National Southwest Associated University .",
+    "token": 77,
+    "action": "Tsinghua was restored in 1946 at Tsinghua Garden.",
+    "group": "Tsinghua University",
+    "evaluation_reason": "The restoration of Tsinghua University in 1946 at Tsinghua Garden can be attributed to the collective action of the university as an institution. It represents the interests and authority of Tsinghua University, as it was a significant event in its history. The action had a meaningful impact on the university as a whole, marking its re-establishment after the war. Rewriting the subject as 'Tsinghua University was restored in 1946 at Tsinghua Garden' does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Tsinghua University was restored in 1946 at Tsinghua Garden.",
+    "question": "What is the action of Tsinghua University when the National Southwest Associated University period ended after World War II?"
+  }
+]

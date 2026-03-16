@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 93)",
+    "chunk_size": 93,
+    "train": 93,
+    "test": 0,
+    "phase_name": "Red_Bull_Racing phase 0"
+  },
+  "phase_1": {
+    "data_range": "[93, 107)",
+    "chunk_size": 14,
+    "train": 93,
+    "test": 14,
+    "phase_name": "Red_Bull_Racing phase 1"
+  },
+  "phase_2": {
+    "data_range": "[107, 121)",
+    "chunk_size": 14,
+    "train": 107,
+    "test": 14,
+    "phase_name": "Red_Bull_Racing phase 2"
+  },
+  "phase_3": {
+    "data_range": "[121, 134)",
+    "chunk_size": 13,
+    "train": 121,
+    "test": 13,
+    "phase_name": "Red_Bull_Racing phase 3"
+  }
+}

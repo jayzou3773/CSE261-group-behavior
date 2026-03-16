@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 109)",
+    "chunk_size": 109,
+    "train": 109,
+    "test": 0,
+    "phase_name": "ExxonMobil phase 0"
+  },
+  "phase_1": {
+    "data_range": "[109, 125)",
+    "chunk_size": 16,
+    "train": 109,
+    "test": 16,
+    "phase_name": "ExxonMobil phase 1"
+  },
+  "phase_2": {
+    "data_range": "[125, 141)",
+    "chunk_size": 16,
+    "train": 125,
+    "test": 16,
+    "phase_name": "ExxonMobil phase 2"
+  },
+  "phase_3": {
+    "data_range": "[141, 157)",
+    "chunk_size": 16,
+    "train": 141,
+    "test": 16,
+    "phase_name": "ExxonMobil phase 3"
+  }
+}

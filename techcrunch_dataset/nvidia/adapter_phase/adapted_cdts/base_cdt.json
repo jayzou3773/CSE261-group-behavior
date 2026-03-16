@@ -1,0 +1,23 @@
+{
+  "statements": [
+    "Nvidia aims to maintain market presence despite regulatory challenges.",
+    "Nvidia forms partnerships with leading innovators in technology.",
+    "Nvidia develops advanced AI tools to enhance technological capabilities.",
+    "Nvidia announces new technologies at major events to showcase innovation.",
+    "Nvidia frequently advances AI and GPU technology to meet computational needs.",
+    "Nvidia invests in companies at the forefront of AI innovation."
+  ],
+  "gates": [
+    "Are there new or existing export restrictions that might influence Nvidia's next action?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Nvidia seeks to mitigate financial impacts through strategic investments and manufacturing shifts.",
+        "Nvidia actively engages in public discourse to influence policy and protect its business interests."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

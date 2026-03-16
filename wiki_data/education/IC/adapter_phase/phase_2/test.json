@@ -1,0 +1,54 @@
+[
+  {
+    "subsection": "21st century",
+    "paragraph_id": 3,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering, Medicine, Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005. Strong opposition from academics, particularly at UCL where a \"takeover by Imperial\" was feared, led to the proposals being dropped a month later. In 2003, Imperial was granted degree-awarding powers in its own right by the Privy Council. It was renamed the Imperial College Business School in 2008.",
+    "token": 317,
+    "action": "On 9 December 2005, Imperial announced that it would commence negotiations to secede from the University of London.",
+    "group": "Imperial College London",
+    "evaluation_reason": "The action of announcing negotiations to secede from the University of London can be reasonably attributed to Imperial College London as a collective actor, as it represents a significant institutional decision. The action represents the interests and authority of Imperial College London and has a meaningful impact at the institutional level. Rewriting the subject as 'Imperial College London' does not introduce a historical or factual error, as it aligns with the historical context of the college's actions and decisions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On 9 December 2005, Imperial College London announced that it would commence negotiations to secede from the University of London.",
+    "question": "What is the action of Imperial College London when considering its future relationship with the University of London after the developments and changes between 2001 and 2005?",
+    "event_id": "IC_0031"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 3,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering, Medicine, Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005. Strong opposition from academics, particularly at UCL where a \"takeover by Imperial\" was feared, led to the proposals being dropped a month later. In 2003, Imperial was granted degree-awarding powers in its own right by the Privy Council. It was renamed the Imperial College Business School in 2008.",
+    "token": 317,
+    "action": "Imperial became fully independent of the University of London in July 2007.",
+    "group": "Imperial College London",
+    "evaluation_reason": "The candidate action of Imperial becoming fully independent of the University of London in July 2007 satisfies all conditions: it can be attributed to Imperial College London as a collective decision (Attribution Test), it represents the interests and authority of the institution (Successor Test), it has a meaningful impact at the institutional level (Evaluation Scope), and rewriting the subject as Imperial College London does not introduce a factual error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Imperial College London became fully independent of the University of London in July 2007.",
+    "question": "What is the action of Imperial College London when it gains autonomy from another institution in 2007?",
+    "event_id": "IC_0032"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 4,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering, Medicine, Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005. Strong opposition from academics, particularly at UCL where a \"takeover by Imperial\" was feared, led to the proposals being dropped a month later. In 2003, Imperial was granted degree-awarding powers in its own right by the Privy Council. It was renamed the Imperial College Business School in 2008. In July 2008 the Centre for Advanced Structural Ceramics was opened in the Materials department.",
+    "token": 375,
+    "action": "In April 2011, Imperial and King's College London joined the UK Centre for Medical Research and Innovation as partners with a commitment of £40 million each to the project.",
+    "group": "Imperial College London",
+    "evaluation_reason": "The action of joining the UK Centre for Medical Research and Innovation as partners with a commitment of £40 million can be reasonably attributed to Imperial College London as a collective actor. It represents the interests and authority of the institution, and it has a meaningful impact at the level of Imperial College London. Replacing the subject with Imperial College London does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In April 2011, Imperial College London joined the UK Centre for Medical Research and Innovation as a partner with a commitment of £40 million to the project.",
+    "question": "What is the action of Imperial College London when it becomes a partner in a major medical research initiative with a significant financial commitment?",
+    "event_id": "IC_0033"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 4,
+    "history": "In 2001, the college announced that constituent colleges which had been incorporated into the college in the early 20th century would become fully integrated and lose their individual identity, with the college transitioning to a faculty system. This process was completed by 2003, forming the Faculties of Engineering, Medicine, Life Sciences, and Physical Sciences. The faculties of life and physical sciences were later merged to form the Faculty of Natural Sciences in 2005. Strong opposition from academics, particularly at UCL where a \"takeover by Imperial\" was feared, led to the proposals being dropped a month later. In 2003, Imperial was granted degree-awarding powers in its own right by the Privy Council. It was renamed the Imperial College Business School in 2008. In July 2008 the Centre for Advanced Structural Ceramics was opened in the Materials department. The centre was later renamed the Francis Crick Institute and opened on 9 November 2016. It is the largest single biomedical laboratory in Europe. The centre researches financial economics and risk, and promotes investment and productivity across disciplines. The centre is designed as a bridge between the business school and business, policy-makers, academic experts, and the public.",
+    "token": 446,
+    "action": "In 2014 the Dyson School of Design Engineering was opened following a £12m donation by the James Dyson Foundation, along with undergraduate courses in Design Engineering.",
+    "group": "Imperial College London",
+    "evaluation_reason": "The opening of the Dyson School of Design Engineering in 2014 can be attributed to Imperial College London as a collective actor, as it involved a significant donation and the establishment of a new school within the college. This action represents the interests and capacity of Imperial College London, and it has a meaningful impact at the institutional level. Replacing the subject with 'Imperial College London' does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2014 Imperial College London opened the Dyson School of Design Engineering following a £12m donation by the James Dyson Foundation, along with undergraduate courses in Design Engineering.",
+    "question": "What is the action of Imperial College London when it receives a significant financial contribution from a foundation, specifically in the context of expanding its academic offerings?",
+    "event_id": "IC_0034"
+  }
+]

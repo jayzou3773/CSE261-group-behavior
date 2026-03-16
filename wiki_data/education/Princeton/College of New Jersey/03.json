@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "College of New Jersey",
+    "paragraph_id": 1,
+    "history": "Christianity • Protestantism",
+    "token": 5,
+    "action": "Princeton University was founded at Elizabeth, New Jersey, in 1746 as the College of New Jersey.",
+    "group": "Princeton University",
+    "evaluation_reason": "The founding of Princeton University as the College of New Jersey in 1746 can be reasonably attributed to the institution as a collective actor. The action represents the interests and authority of the university, as it marks the establishment of the institution itself. It has a meaningful impact at the level of Princeton University, as it signifies the beginning of its existence. Rewriting the subject of the action as Princeton University does not introduce a historical or factual error, as it aligns with the historical fact of its founding.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University was founded at Elizabeth, New Jersey, in 1746 as the College of New Jersey.",
+    "question": "What is the action of Princeton University when it was established in Elizabeth, New Jersey, in 1746?"
+  },
+  {
+    "subsection": "College of New Jersey",
+    "paragraph_id": 2,
+    "history": "Christianity • Protestantism\n\nPrinceton University was founded at Elizabeth, New Jersey , in 1746 as the College of New Jersey.\n\nNew Light Presbyterians founded the College of New Jersey, later Princeton University, in 1746 in order to train ministers dedicated to their views. The college was the educational and religious capital of Scottish-Irish America. By 1808, a loss of confidence in the college within the Presbyterian Church led to the establishment in 1812 of the separate Princeton Theological Seminary, but deep Presbyterian influence at the college continued through the 1910s.",
+    "token": 119,
+    "action": "The Province of New Jersey granted a charter on October 22, 1746 for “the Education of Youth in the Learned Languages and in the Liberal Arts and Sciences”.",
+    "group": "Princeton University",
+    "evaluation_reason": "The granting of a charter for the College of New Jersey, later Princeton University, is a foundational action that can be attributed to the institution as a collective entity. It represents the interests and authority of the institution and has a meaningful impact at the level of Princeton University. Rewriting the subject as Princeton University does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University was granted a charter on October 22, 1746 for “the Education of Youth in the Learned Languages and in the Liberal Arts and Sciences”.",
+    "question": "What is the action of Princeton University when it was granted a charter on October 22, 1746, for the purpose of educating youth in various academic disciplines?"
+  },
+  {
+    "subsection": "College of New Jersey",
+    "paragraph_id": 2,
+    "history": "Christianity • Protestantism\n\nPrinceton University was founded at Elizabeth, New Jersey , in 1746 as the College of New Jersey.\n\nNew Light Presbyterians founded the College of New Jersey, later Princeton University, in 1746 in order to train ministers dedicated to their views. The college was the educational and religious capital of Scottish-Irish America. By 1808, a loss of confidence in the college within the Presbyterian Church led to the establishment in 1812 of the separate Princeton Theological Seminary, but deep Presbyterian influence at the college continued through the 1910s.  The charter was unique in the colonies, for it specified that “any Person of any religious Denomination whatsoever” might attend.",
+    "token": 145,
+    "action": "The College's enrollment totaled 10 young men, who met for classes in the Reverend Jonathan Dickinson's parlor in Elizabeth.",
+    "group": "Princeton University",
+    "evaluation_reason": "The action of the College's enrollment totaling 10 young men who met for classes in the Reverend Jonathan Dickinson's parlor can be attributed to Princeton University as a collective actor because it represents the initial establishment and operation of the institution. This action was institutionalized by Princeton University as it reflects the early phase of the university's history and its role in education. The action has a meaningful impact at the level of Princeton University as it marks the beginning of its educational activities. Rewriting the subject as 'Princeton University' does not introduce a historical or factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University's enrollment totaled 10 young men, who met for classes in the Reverend Jonathan Dickinson's parlor in Elizabeth.",
+    "question": "What is the action of Princeton University when it first began its educational activities in Elizabeth, New Jersey, in 1746?"
+  },
+  {
+    "subsection": "College of New Jersey",
+    "paragraph_id": 2,
+    "history": "Christianity • Protestantism\n\nPrinceton University was founded at Elizabeth, New Jersey , in 1746 as the College of New Jersey.\n\nNew Light Presbyterians founded the College of New Jersey, later Princeton University, in 1746 in order to train ministers dedicated to their views. The college was the educational and religious capital of Scottish-Irish America. By 1808, a loss of confidence in the college within the Presbyterian Church led to the establishment in 1812 of the separate Princeton Theological Seminary, but deep Presbyterian influence at the college continued through the 1910s.  The charter was unique in the colonies, for it specified that “any Person of any religious Denomination whatsoever” might attend.  Dickinson died soon after and was replaced by Aaron Burr Sr., pastor of the Presbyterian Church in Newark, New Jersey.",
+    "token": 169,
+    "action": "The College moved to Newark in the fall of 1747, where in 1748 a class of six men became the first to graduate.",
+    "group": "Princeton University",
+    "evaluation_reason": "The action of moving the College to Newark in 1747 can be attributed to the College of New Jersey (later Princeton University) as a collective decision rather than an individual act. This move represents the interests and capacity of the institution, as it was a strategic decision to relocate the college. The action had a meaningful impact on the institution's history and development. Rewriting the subject as 'Princeton University' does not introduce a historical error, as the College of New Jersey is the predecessor of Princeton University.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University moved to Newark in the fall of 1747, where in 1748 a class of six men became the first to graduate.",
+    "question": "What is the action of Princeton University when it was initially founded in Elizabeth, New Jersey, and later experienced a change in location in the fall of 1747?"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "subsection": "Recapitalization, restructuring",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In April 2000 the Ford Motor Company announced its recapitalization plan distributing about half of its $24 billion cash hoard, and paying a $10 billion special dividend, and the issuance of additional stock to the Ford family, to provide more flexibility for the Ford family in terms of estate planning.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The recapitalization plan, including the distribution of cash and issuance of stock, was a strategic decision made by Ford Motor Company as a whole. It was not a private act of an individual, but rather a corporate action representing the interests and authority of the company. The action had a significant impact on the company's financial structure and strategy, affecting shareholders and the Ford family. Replacing the subject with Ford Motor Company does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In April 2000, Ford Motor Company announced its recapitalization plan, distributing about half of its $24 billion cash hoard, paying a $10 billion special dividend, and issuing additional stock to the Ford family to provide more flexibility for the Ford family in terms of estate planning.",
+    "question": "What is the action of Ford Motor Company when it decides to utilize its substantial cash reserves for strategic financial restructuring in April 2000?"
+  },
+  {
+    "subsection": "Recapitalization, restructuring",
+    "paragraph_id": 2,
+    "history": "In April 2000 the Ford Motor Company announced its recapitalization plan distributing about half of its $24 billion cash hoard , and paying a $10 billion special dividend, and the issuance of additional stock to the Ford family, to provide more flexibility for the Ford family in terms of estate planning. In 2000 Ford's cash hoard was the largest of any company in the world.\n\nAs of 2006, the Ford family owned about 5% of company shares outstanding.",
+    "token": 99,
+    "action": "In December 2006, Ford announced it would mortgage all assets, including factories and equipment, office property, intellectual property, and its stakes in subsidiaries, to raise $23.4 billion in cash.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The candidate action of mortgaging all assets to raise $23.4 billion in cash can be reasonably attributed to Ford Motor Company as a collective actor, as it involves major corporate assets and strategic financial decisions. It represents the interests and authority of Ford Motor Company, likely initiated by its leadership, and has a meaningful impact on the company as a whole. Replacing the subject with 'Ford Motor Company' does not introduce a factual error in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In December 2006, Ford Motor Company announced it would mortgage all assets, including factories and equipment, office property, intellectual property, and its stakes in subsidiaries, to raise $23.4 billion in cash.",
+    "question": "What is the action of Ford Motor Company when it needs to raise a significant amount of cash in 2006, considering its previous financial decisions and asset holdings?"
+  },
+  {
+    "subsection": "Recapitalization, restructuring",
+    "paragraph_id": 2,
+    "history": "In April 2000 the Ford Motor Company announced its recapitalization plan distributing about half of its $24 billion cash hoard , and paying a $10 billion special dividend, and the issuance of additional stock to the Ford family, to provide more flexibility for the Ford family in terms of estate planning. In 2000 Ford's cash hoard was the largest of any company in the world.\n\nAs of 2006, the Ford family owned about 5% of company shares outstanding.",
+    "token": 99,
+    "action": "The secured credit line was expected to finance product development during the restructuring through 2009, as the company expected to burn through $17 billion in cash before turning a profit.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The secured credit line to finance product development during restructuring is a strategic financial decision that can be attributed to Ford Motor Company as a collective entity. It represents the interests and capacity of the company to manage its financial resources and aligns with its restructuring efforts. The action has a significant impact on the company's operations and financial strategy, and replacing the subject with Ford Motor Company does not introduce any factual errors in the historical context.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Ford Motor Company was expected to finance product development during the restructuring through 2009, as the company expected to burn through $17 billion in cash before turning a profit.",
+    "question": "What is the action of Ford Motor Company when it anticipates a significant cash burn through 2009 while undergoing restructuring, given its previous recapitalization plan and cash distribution in 2000?"
+  },
+  {
+    "subsection": "Cash hoarding",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In April 2000 the Ford Motor Company announced its recapitalization plan distributing about half of its $24 billion cash hoard, and paying a $10 billion special dividend, and the issuance of additional stock to the Ford family, to provide more flexibility for the Ford family in terms of estate planning.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The candidate action satisfies all conditions: (1) The recapitalization plan and special dividend distribution can be attributed to Ford Motor Company as a collective decision, not an individual act. (2) The action represents the interests and authority of Ford Motor Company, likely initiated by its leadership and institutionalized within the company. (3) The action has a significant impact on Ford Motor Company, affecting its financial structure and shareholder relations. (4) Replacing the subject with Ford Motor Company does not introduce any factual errors, as the action is consistent with the company's historical financial decisions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In April 2000, Ford Motor Company announced its recapitalization plan, distributing about half of its $24 billion cash hoard, paying a $10 billion special dividend, and issuing additional stock to the Ford family to provide more flexibility for the Ford family in terms of estate planning.",
+    "question": "What is the action of Ford Motor Company when it decides to utilize its substantial cash reserves for strategic financial restructuring and family estate planning purposes?"
+  },
+  {
+    "subsection": "Cash hoarding",
+    "paragraph_id": 2,
+    "history": "In April 2000 the Ford Motor Company announced its recapitalization plan distributing about half of its $24 billion cash hoard , and paying a $10 billion special dividend, and the issuance of additional stock to the Ford family, to provide more flexibility for the Ford family in terms of estate planning. In 2000 Ford's cash hoard was the largest of any company in the world.\n\nAs of 2006, the Ford family owned about 5% of company shares outstanding.",
+    "token": 99,
+    "action": "In December 2006, Ford announced it would mortgage all assets, including factories and equipment, office property, intellectual property, and its stakes in subsidiaries, to raise $23.4 billion in cash.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The candidate action of mortgaging all assets to raise $23.4 billion in cash can be reasonably attributed to Ford Motor Company as a collective actor. It represents the interests and authority of Ford Motor Company, as it was a strategic financial decision impacting the entire company. The action had a meaningful impact at the level of Ford Motor Company, affecting its financial structure and operations. Rewriting the subject as Ford Motor Company does not introduce any historical or factual error, as it aligns with the company's history of significant financial maneuvers.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In December 2006, Ford Motor Company announced it would mortgage all assets, including factories and equipment, office property, intellectual property, and its stakes in subsidiaries, to raise $23.4 billion in cash.",
+    "question": "What is the action of Ford Motor Company when it needs to raise a significant amount of cash in December 2006, considering its previous financial strategies and asset holdings?"
+  },
+  {
+    "subsection": "Cash hoarding",
+    "paragraph_id": 2,
+    "history": "In April 2000 the Ford Motor Company announced its recapitalization plan distributing about half of its $24 billion cash hoard , and paying a $10 billion special dividend, and the issuance of additional stock to the Ford family, to provide more flexibility for the Ford family in terms of estate planning. In 2000 Ford's cash hoard was the largest of any company in the world.\n\nAs of 2006, the Ford family owned about 5% of company shares outstanding.",
+    "token": 99,
+    "action": "The secured credit line was expected to finance product development during the restructuring through 2009, as the company expected to burn through $17 billion in cash before turning a profit.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The secured credit line was expected to finance product development during the restructuring, which is a strategic action attributed to Ford Motor Company as a collective entity. It represents the interests and capacity of the company, has a meaningful impact on the company's operations, and aligns with historical actions taken by Ford Motor Company. There is no historical or factual error when the subject is replaced with Ford Motor Company.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Ford Motor Company was expected to finance product development during the restructuring through 2009, as the company expected to burn through $17 billion in cash before turning a profit.",
+    "question": "What is the action of Ford Motor Company when it anticipates burning through a significant portion of its cash reserves before returning to profitability during its restructuring phase?"
+  }
+]

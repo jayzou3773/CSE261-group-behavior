@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 89)",
+    "chunk_size": 89,
+    "train": 89,
+    "test": 0,
+    "phase_name": "GaTech phase 0"
+  },
+  "phase_1": {
+    "data_range": "[89, 102)",
+    "chunk_size": 13,
+    "train": 89,
+    "test": 13,
+    "phase_name": "GaTech phase 1"
+  },
+  "phase_2": {
+    "data_range": "[102, 115)",
+    "chunk_size": 13,
+    "train": 102,
+    "test": 13,
+    "phase_name": "GaTech phase 2"
+  },
+  "phase_3": {
+    "data_range": "[115, 128)",
+    "chunk_size": 13,
+    "train": 115,
+    "test": 13,
+    "phase_name": "GaTech phase 3"
+  }
+}

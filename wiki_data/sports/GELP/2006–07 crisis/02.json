@@ -1,0 +1,35 @@
+[
+  {
+    "subsection": "2006–07 crisis",
+    "paragraph_id": 0,
+    "history": "On September 10, 2006, during the halftime of a match against Boca Juniors, ) Muñoz was suspended for six months by the football association but",
+    "token": 34,
+    "action": "was confirmed in his post by the club's board.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of confirming Muñoz in his post by the club's board can be attributed to Club de Gimnasia y Esgrima La Plata as a collective decision, satisfying the Attribution Test. It represents the interests and authority of the club, satisfying the Successor Test. The decision impacts the club at an organizational level, satisfying the Evaluation Scope. Replacing the subject with the club does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) was confirmed in his post by the club's board."
+  },
+  {
+    "subsection": "2006–07 crisis",
+    "paragraph_id": 1,
+    "history": "On September 10, 2006, during the halftime of a match against Boca Juniors , club president Juan José Muñoz confronted referee Daniel Giménez , who called off the match immediately, with Gimnasia leading 1–0. Muñoz was suspended for six months by the football association but was confirmed in his post by the club's board.\n\nOn October 15, 2006, Gimnasia suffered their worst derby defeat ever, a 7-0 Estudiantes victory. It was the first derby played in the new La Plata city stadium with Estudiantes as home team.",
+    "token": 122,
+    "action": "A few days later, Gimnasia was eliminated from the Copa Sudamericana by the Chilean Colo Colo, in a match so marred by Gimnasia's violence that Argentine Football Association's president Julio Grondona wrote a letter of apology to the president of the ANFP.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of violence during the match against Colo Colo can be attributed to the collective behavior of the team as it led to a formal apology from the Argentine Football Association, indicating it was seen as a group issue. The action represents the interests and capacity of the club, as it affected their reputation and standing in the Copa Sudamericana. The impact was significant at the club level, as it involved the team's conduct during an official match. Rewriting the subject as Club de Gimnasia y Esgrima La Plata (football does not introduce a factual error, as it aligns with the historical context of the club's behavior during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "A few days later, Club de Gimnasia y Esgrima La Plata (football) was eliminated from the Copa Sudamericana by the Chilean Colo Colo, in a match so marred by Gimnasia's violence that Argentine Football Association's president Julio Grondona wrote a letter of apology to the president of the ANFP."
+  },
+  {
+    "subsection": "2006–07 crisis",
+    "paragraph_id": 4,
+    "history": "On September 10, 2006, during the halftime of a match against Boca Juniors , club president Juan José Muñoz confronted referee Daniel Giménez , who called off the match immediately, with Gimnasia leading 1–0. Muñoz was suspended for six months by the football association but was confirmed in his post by the club's board.\n\nOn October 15, 2006, Gimnasia suffered their worst derby defeat ever, a 7-0 Estudiantes victory. It was the first derby played in the new La Plata city stadium with Estudiantes as home team. A few days later, Gimnasia was eliminated from the Copa Sudamericana by the Chilean Colo Colo , in a match so marred by Gimnasia's violence that Argentine Football Association 's president Julio Grondona wrote a letter of apology to the president of the ANFP .\n\nThe pending second half against Boca Juniors was played on 8 November 2006. Boca Juniors scored four goals and won the match. After the match, Troglio and some of the players hinted that the team had received death threats from a fraction of their own supporters, who wanted to benefit Boca in its championship bid against Gimnasia's archrivals Estudiantes. Nevertheless, Estudiantes obtained the title in the end.\n\nLa Plata District Attorney Marcelo Romero opened a criminal case and cited some club players and officers to testify. Player Marcelo Goux refused to play the next match and quit the team; he was soon followed by fellow players Martín Cardetti and Ariel Franco . Many articles condemned Muñoz's handling of the situation, accusing him of lying to the press, and of treating violent fans as his protégés.\n\nAfter a string of losses in the local championship and the Copa Libertadores, there were renewed calls for Muñoz to resign. )",
+    "token": 373,
+    "action": "Gimnasia hired first famed Colombian trainer Francisco Maturana, and then Julio César Falcioni, both with limited success.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The hiring of trainers Francisco Maturana and Julio César Falcioni can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, as hiring decisions are typically made by the club's management or board. This action represents the interests and authority of the club, as hiring a trainer is a strategic decision aimed at improving team performance. The action has a meaningful impact at the club level, as the success or failure of a trainer affects the team's performance and reputation. Replacing the subject with the club's name does not introduce a factual error, as it is consistent with the club's history of making managerial decisions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) hired first famed Colombian trainer Francisco Maturana, and then Julio César Falcioni, both with limited success."
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 1,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.",
+    "token": 20,
+    "action": "In April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect.",
+    "group": "Twitter",
+    "evaluation_reason": "The redesign of Twitter in April 2014 can be attributed to Twitter as a collective actor, as such changes are typically made by the company as a whole rather than an individual. The redesign represents the interests and authority of Twitter, as it aligns with company-wide strategic decisions to improve user experience and possibly address market concerns. The action had a meaningful impact on Twitter as it affected the user interface and experience for all users. Rewriting the action with Twitter as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In April 2014, Twitter underwent a redesign that made it resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect.",
+    "question": "What is the action of Twitter when facing a challenging year in 2014 with market and analyst pessimism?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 1,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.",
+    "token": 20,
+    "action": "That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action of changing the layout for the desktop front end and making modifications over time can be reasonably attributed to Twitter as a collective actor, as it involves decisions made by the company for its platform. It represents the interests and authority of Twitter, as such changes are typically institutionalized and reflect the company's strategic direction for user interface design. The action has a meaningful impact on Twitter as it affects all desktop users and is part of the company's history of interface updates. Rewriting the subject as Twitter does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter used that layout as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017.",
+    "question": "What is the action of Twitter when faced with market pessimism and analyst skepticism in 2014?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 2,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.\n\nIn April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect. [ a ] That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017. [ original research? ] Twitter still struggled to turn a profit.",
+    "token": 133,
+    "action": "In April 2015, the Twitter.com desktop homepage changed.",
+    "group": "Twitter",
+    "evaluation_reason": "The change to the Twitter.com desktop homepage in April 2015 can be reasonably attributed to Twitter as a collective actor, as it involves a redesign of the platform's interface, which is a decision typically made by the company. This action represents the interests and authority of Twitter, as it affects the user experience of the platform and aligns with the company's ongoing efforts to improve and update its service. The change has a meaningful impact at the level of Twitter, as it affects all users accessing the platform via the desktop site. Rewriting the action as part of Twitter's history does not introduce any historical or factual error. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In April 2015, Twitter changed the Twitter.com desktop homepage.",
+    "question": "What is the action of Twitter when facing ongoing struggles to turn a profit and after implementing a redesign in April 2014?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 3,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.\n\nIn April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect. [ a ] That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017. [ original research? ] Twitter still struggled to turn a profit.\n\nIn April 2015, the Twitter.com desktop homepage changed. Later in the year it became apparent that growth had slowed.\n\nIn September 2016, Twitter shares rose 20% after a report that it had received takeover approaches.",
+    "token": 180,
+    "action": "Twitter's board of directors were open to a deal, which could have come by the end of 2016.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action, Twitter's board of directors being open to a deal, satisfies all conditions for being considered a valid group behavior. It can be attributed to Twitter as a collective actor (Attribution Test), represents the interests and authority of Twitter (Successor Test), has a meaningful impact at the level of Twitter (Evaluation Scope), and does not introduce a factual error when rewritten with Twitter as the subject (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter was open to a deal, which could have come by the end of 2016.",
+    "question": "What is the action of Twitter when it receives takeover approaches and experiences a rise in shares in September 2016?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 4,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.\n\nIn April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect. [ a ] That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017. [ original research? ] Twitter still struggled to turn a profit.\n\nIn April 2015, the Twitter.com desktop homepage changed. Later in the year it became apparent that growth had slowed.\n\nIn September 2016, Twitter shares rose 20% after a report that it had received takeover approaches. Potential buyers were Alphabet , Microsoft , Salesforce.com , Verizon , and The Walt Disney Company . Twitter's board of directors were open to a deal, which could have come by the end of 2016. However, no deal was made, with reports in October stating that all the potential buyers dropped out partly due to concerns over abuse and harassment on the service.\n\nIn 2017 Elon Musk first tweeted his interest in acquiring Twitter.",
+    "token": 266,
+    "action": "In June 2017, Twitter revamped its dashboard to improve the new user experience.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of revamping the dashboard to improve the new user experience can be reasonably attributed to Twitter as a collective actor, representing the interests and authority of the company. It has a meaningful impact on the platform as a whole, and rewriting the subject as Twitter does not introduce any factual errors in the context of the company's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In June 2017, Twitter revamped its dashboard to improve the new user experience.",
+    "question": "What is the action of Twitter when faced with challenges in user growth and market pessimism, as well as potential acquisition interest from major companies, during the period leading up to and including 2017?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 5,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.\n\nIn April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect. [ a ] That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017. [ original research? ] Twitter still struggled to turn a profit.\n\nIn April 2015, the Twitter.com desktop homepage changed. Later in the year it became apparent that growth had slowed.\n\nIn September 2016, Twitter shares rose 20% after a report that it had received takeover approaches. Potential buyers were Alphabet , Microsoft , Salesforce.com , Verizon , and The Walt Disney Company . Twitter's board of directors were open to a deal, which could have come by the end of 2016. However, no deal was made, with reports in October stating that all the potential buyers dropped out partly due to concerns over abuse and harassment on the service.\n\nIn 2017 Elon Musk first tweeted his interest in acquiring Twitter. In June 2017, Twitter revamped its dashboard to improve the new user experience. Vine was shut down in 2017.\n\nOn April 29, 2018, the first commercial tweet from space was sent by Solstar utilizing solely commercial infrastructure during a New Shepard flight.",
+    "token": 322,
+    "action": "In May 2018, Twitter announced that tweet replies deemed by an algorithm to be detractive from the conversation would initially be hidden and only load by actuating a \"Show more replies\" element at the bottom.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of hiding tweet replies deemed detractive by an algorithm can be attributed to Twitter as a collective actor, as it involves a change in the platform's functionality and policy. It represents the interests and authority of Twitter to manage conversations on its platform, and it has a meaningful impact on the user experience at the level of Twitter. Rewriting the subject as Twitter does not introduce a factual error in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In May 2018, Twitter announced that tweet replies deemed by an algorithm to be detractive from the conversation would initially be hidden and only load by actuating a \"Show more replies\" element at the bottom.",
+    "question": "What is the action of Twitter when it identifies tweet replies that are considered detractive from the conversation?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 6,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.\n\nIn April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect. [ a ] That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017. [ original research? ] Twitter still struggled to turn a profit.\n\nIn April 2015, the Twitter.com desktop homepage changed. Later in the year it became apparent that growth had slowed.\n\nIn September 2016, Twitter shares rose 20% after a report that it had received takeover approaches. Potential buyers were Alphabet , Microsoft , Salesforce.com , Verizon , and The Walt Disney Company . Twitter's board of directors were open to a deal, which could have come by the end of 2016. However, no deal was made, with reports in October stating that all the potential buyers dropped out partly due to concerns over abuse and harassment on the service.\n\nIn 2017 Elon Musk first tweeted his interest in acquiring Twitter. In June 2017, Twitter revamped its dashboard to improve the new user experience. Vine was shut down in 2017.\n\nOn April 29, 2018, the first commercial tweet from space was sent by Solstar utilizing solely commercial infrastructure during a New Shepard flight. In May 2018, Twitter announced that tweet replies deemed by an algorithm to be detractive from the conversation would initially be hidden and only load by actuating a \"Show more replies\" element at the bottom.",
+    "token": 365,
+    "action": "Moderation of terrorism and violent extremism on the platform was a significant challenge with Twitter suspending more than a million accounts on terrorism grounds from 2015 to 2018.",
+    "group": "Twitter",
+    "evaluation_reason": "The moderation of terrorism and violent extremism on the platform can be attributed to Twitter as a collective actor (Attribution Test), as it involves policy and enforcement decisions made by the company. It represents the interests and authority of Twitter as it aligns with their platform policies and security measures (Successor Test). The action has a meaningful impact at the level of Twitter, as it affects the platform's overall safety and user experience (Evaluation Scope). Rewriting the subject as Twitter does not introduce a historical or factual error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter faced a significant challenge in moderating terrorism and violent extremism on the platform, suspending more than a million accounts on terrorism grounds from 2015 to 2018.",
+    "question": "What is the action of Twitter when faced with the challenge of moderating terrorism and violent extremism on the platform between 2015 and 2018?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 7,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.\n\nIn April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect. [ a ] That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017. [ original research? ] Twitter still struggled to turn a profit.\n\nIn April 2015, the Twitter.com desktop homepage changed. Later in the year it became apparent that growth had slowed.\n\nIn September 2016, Twitter shares rose 20% after a report that it had received takeover approaches. Potential buyers were Alphabet , Microsoft , Salesforce.com , Verizon , and The Walt Disney Company . Twitter's board of directors were open to a deal, which could have come by the end of 2016. However, no deal was made, with reports in October stating that all the potential buyers dropped out partly due to concerns over abuse and harassment on the service.\n\nIn 2017 Elon Musk first tweeted his interest in acquiring Twitter. In June 2017, Twitter revamped its dashboard to improve the new user experience. Vine was shut down in 2017.\n\nOn April 29, 2018, the first commercial tweet from space was sent by Solstar utilizing solely commercial infrastructure during a New Shepard flight. In May 2018, Twitter announced that tweet replies deemed by an algorithm to be detractive from the conversation would initially be hidden and only load by actuating a \"Show more replies\" element at the bottom.\n\nModeration of terrorism and violent extremism on the platform was a significant challenge with Twitter suspending more than a million accounts on terrorism grounds from 2015 to 2018.",
+    "token": 401,
+    "action": "In 2018 the tweet size limit was raised from 140 characters to 280 characters.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of raising the tweet size limit from 140 characters to 280 characters can be reasonably attributed to Twitter as a collective actor, as it was a platform-wide change affecting all users. It represents the interests and authority of Twitter, as it was a decision made to enhance user experience and engagement on the platform. The change had a meaningful impact on the platform, allowing users to express themselves more fully and potentially increasing user activity. Rewriting the subject of the action as Twitter does not introduce any historical or factual errors, as it aligns with the platform's history of updates and changes. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2018, Twitter raised the tweet size limit from 140 characters to 280 characters.",
+    "question": "What is the action of Twitter when considering changes to enhance user engagement and address platform challenges in 2018?"
+  },
+  {
+    "subsection": "2014–2020",
+    "paragraph_id": 8,
+    "history": "2014 was a hard year for Twitter with analysts and the market both pessimistic about the company.\n\nIn April 2014, Twitter underwent a redesign that made the site resemble Facebook somewhat, with a profile picture and biography in a column left to the timeline, and a full-width header image with parallax scrolling effect. [ a ] That layout was used as the main for the desktop front end until July 2019, undergoing changes over time such as the removal of shortcut buttons to jump to the previous or next tweet in early 2017, and rounded profile pictures since June 2017. [ original research? ] Twitter still struggled to turn a profit.\n\nIn April 2015, the Twitter.com desktop homepage changed. Later in the year it became apparent that growth had slowed.\n\nIn September 2016, Twitter shares rose 20% after a report that it had received takeover approaches. Potential buyers were Alphabet , Microsoft , Salesforce.com , Verizon , and The Walt Disney Company . Twitter's board of directors were open to a deal, which could have come by the end of 2016. However, no deal was made, with reports in October stating that all the potential buyers dropped out partly due to concerns over abuse and harassment on the service.\n\nIn 2017 Elon Musk first tweeted his interest in acquiring Twitter. In June 2017, Twitter revamped its dashboard to improve the new user experience. Vine was shut down in 2017.\n\nOn April 29, 2018, the first commercial tweet from space was sent by Solstar utilizing solely commercial infrastructure during a New Shepard flight. In May 2018, Twitter announced that tweet replies deemed by an algorithm to be detractive from the conversation would initially be hidden and only load by actuating a \"Show more replies\" element at the bottom.\n\nModeration of terrorism and violent extremism on the platform was a significant challenge with Twitter suspending more than a million accounts on terrorism grounds from 2015 to 2018.\n\nIn 2018 the tweet size limit was raised from 140 characters to 280 characters. This change was trialed in 2017.",
+    "token": 430,
+    "action": "In 2019, Twitter released another redesign of its user interface.",
+    "group": "Twitter",
+    "evaluation_reason": "The 2019 redesign of Twitter's user interface can be reasonably attributed to Twitter as a collective actor, as it involves changes to the platform's design and functionality, which are typically decisions made by the company. The action represents the interests and authority of Twitter, as redesigns are part of the company's strategy to improve user experience and engagement. The redesign has a meaningful impact on the platform as a whole, affecting all users. Rewriting the action with Twitter as the subject does not introduce any historical or factual errors, as it aligns with the company's history of making changes to its interface.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2019, Twitter released another redesign of its user interface.",
+    "question": "What is the action of Twitter when faced with the need to update its user interface in 2019?"
+  }
+]

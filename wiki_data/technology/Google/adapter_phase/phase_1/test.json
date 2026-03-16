@@ -1,0 +1,80 @@
+[
+  {
+    "subsection": "2010s",
+    "paragraph_id": 2,
+    "history": "In 2011, the company launched Google+, its fourth foray into social networking, following Google Buzz, Google Friend Connect, and Orkut In 2015, Google reorganized its interests as a holding company, Alphabet Inc., with Google as its leading subsidiary.",
+    "token": 77,
+    "action": "On September 1, 2017, Google Inc. announced its plans of restructuring as a limited liability company , Google LLC, as a wholly owned subsidiary of XXVI Holdings, Inc. , which is formed as a subsidiary of Alphabet Inc. to hold the equity of its other subsidiaries, including Google LLC and other bets.",
+    "group": "Google",
+    "evaluation_reason": "The restructuring of Google Inc. into Google LLC as a wholly owned subsidiary of XXVI Holdings, Inc. is a corporate action that can be attributed to Google as a collective entity. It represents the interests and authority of Google and has a meaningful impact at the organizational level. Rewriting the subject as Google does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On September 1, 2017, Google announced its plans of restructuring as a limited liability company, Google LLC, as a wholly owned subsidiary of XXVI Holdings, Inc., which is formed as a subsidiary of Alphabet Inc. to hold the equity of its other subsidiaries, including Google LLC and other bets.",
+    "question": "What is the action of Google when it decides to change its corporate structure in 2017 under the Alphabet Inc. umbrella?",
+    "event_id": "Google_0040"
+  },
+  {
+    "subsection": "2010s",
+    "paragraph_id": 3,
+    "history": "In 2011, the company launched Google+, its fourth foray into social networking, following Google Buzz, Google Friend Connect, and Orkut In 2015, Google reorganized its interests as a holding company, Alphabet Inc., with Google as its leading subsidiary. Between 2018 and 2019, tensions between the company's leadership and its workers escalated as staff protested company decisions on internal sexual harassment, Dragonfly, a censored Chinese search engine, and Project Maven, a military drone artificial intelligence, which had been seen as areas of revenue growth for the company. On 25 October 2018, The New York Times published an exposé, \"How Google Protected Andy Rubin, the 'Father of Android'\".",
+    "token": 248,
+    "action": "The company subsequently announced that \"48 employees have been fired over the last two years\" for sexual misconduct.",
+    "group": "Google",
+    "evaluation_reason": "The action of firing 48 employees for sexual misconduct can be reasonably attributed to Google as a collective actor, representing the company's interests and authority. It has a meaningful impact at the level of Google, as it reflects the company's stance on addressing internal issues of sexual misconduct. Rewriting the action as part of Google's history does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Google subsequently announced that \"48 employees have been fired over the last two years\" for sexual misconduct.",
+    "question": "What is the action of Google when faced with internal protests and public scrutiny regarding sexual misconduct allegations within the company?",
+    "event_id": "Google_0041"
+  },
+  {
+    "subsection": "2010s",
+    "paragraph_id": 4,
+    "history": "In 2011, the company launched Google+, its fourth foray into social networking, following Google Buzz, Google Friend Connect, and Orkut In 2015, Google reorganized its interests as a holding company, Alphabet Inc., with Google as its leading subsidiary. Between 2018 and 2019, tensions between the company's leadership and its workers escalated as staff protested company decisions on internal sexual harassment, Dragonfly, a censored Chinese search engine, and Project Maven, a military drone artificial intelligence, which had been seen as areas of revenue growth for the company. On 25 October 2018, The New York Times published an exposé, \"How Google Protected Andy Rubin, the 'Father of Android'\". On 1 November 2018, Google employees staged a global walk-out to protest the company's handling of sexual harassment complaints, including the golden parachute exit of former executive Andy Rubin; more than 20,000 employees and contractors participated. CEO Sundar Pichai was reported to be in support of the protests.",
+    "token": 333,
+    "action": "On March 19, 2019, Google announced that it would enter the video game market, launching a cloud gaming platform called Google Stadia.",
+    "group": "Google",
+    "evaluation_reason": "The action of launching Google Stadia can be reasonably attributed to Google as a collective actor, as it involves strategic business decisions and resource allocation at the company level. It represents the interests and capacity of Google to enter new markets, aligning with its history of expanding into various technology sectors. The action has a meaningful impact on Google, as it marks its entry into the video game market, which is a significant business move. Rewriting the subject as Google does not introduce any historical or factual error, as it fits within Google's history of launching new products and services.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On March 19, 2019, Google announced that Google would enter the video game market, launching a cloud gaming platform called Google Stadia.",
+    "question": "What is the action of Google when considering expanding into a new market segment in 2019, given the company's history of restructuring and addressing internal challenges?",
+    "event_id": "Google_0042"
+  },
+  {
+    "subsection": "2010s",
+    "paragraph_id": 6,
+    "history": "In 2011, the company launched Google+, its fourth foray into social networking, following Google Buzz, Google Friend Connect, and Orkut In 2015, Google reorganized its interests as a holding company, Alphabet Inc., with Google as its leading subsidiary. Between 2018 and 2019, tensions between the company's leadership and its workers escalated as staff protested company decisions on internal sexual harassment, Dragonfly, a censored Chinese search engine, and Project Maven, a military drone artificial intelligence, which had been seen as areas of revenue growth for the company. On 25 October 2018, The New York Times published an exposé, \"How Google Protected Andy Rubin, the 'Father of Android'\". On 1 November 2018, Google employees staged a global walk-out to protest the company's handling of sexual harassment complaints, including the golden parachute exit of former executive Andy Rubin; more than 20,000 employees and contractors participated. CEO Sundar Pichai was reported to be in support of the protests. On June 3, 2019, the United States Department of Justice reported that it would investigate Google for antitrust violations. This led to the filing of an antitrust lawsuit in October 2020, on the grounds the company had abused a monopoly position in the search and search advertising markets.",
+    "token": 423,
+    "action": "In December 2019, former PayPal chief operating officer Bill Ready became Google's new commerce chief.",
+    "group": "Google",
+    "evaluation_reason": "The appointment of Bill Ready as Google's new commerce chief can be attributed to Google as a collective actor, as it represents a strategic decision by the company to enhance its commerce operations. This action aligns with Google's interests and authority, and it has a meaningful impact on the company by potentially influencing its commerce strategy. Rewriting the subject as Google does not introduce a historical or factual error, as it is consistent with Google's history of appointing key executives to lead important business areas.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In December 2019, Google appointed former PayPal chief operating officer Bill Ready as its new commerce chief.",
+    "question": "What is the action of Google when it seeks to strengthen its position in the commerce sector towards the end of 2019?",
+    "event_id": "Google_0043"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 1,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic.",
+    "token": 69,
+    "action": "Google and Apple collaborated on the development of smartphone-based contact tracing solutions to address the COVID-19 pandemic.",
+    "group": "Google",
+    "evaluation_reason": "The candidate action of Google collaborating with Apple on smartphone-based contact tracing solutions can be reasonably attributed to Google as a collective actor, representing the company's interests and capacity to address the COVID-19 pandemic. This action was not solely a private or incidental act of an individual. It was a significant initiative that had a meaningful impact at the organizational level, aligning with Google's strategic response to the pandemic. Replacing the subject with Google in the historical context does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Google collaborated with Apple on the development of smartphone-based contact tracing solutions to address the COVID-19 pandemic.",
+    "question": "What is the action of Google when addressing the COVID-19 pandemic, considering their cost-cutting measures and strategic focus areas?",
+    "event_id": "Google_0044"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 2,
+    "history": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020. The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications.",
+    "token": 175,
+    "action": "All three outages were resolved within hours.",
+    "group": "Google",
+    "evaluation_reason": "The resolution of the Google services outages can be reasonably attributed to Google as a collective actor, as it involves the company's resources and teams working to resolve the issues. It represents the interests and capacity of Google, as maintaining the functionality of its services is crucial to its operations. The action has a meaningful impact at the level of Google, as service outages affect a large number of users and Google's reputation. Rewriting the subject as Google does not introduce any historical or factual errors, as it is consistent with Google's responsibility to manage and resolve such outages.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Google resolved all three outages within hours.",
+    "question": "What is the action of Google when their services experience outages, such as those affecting Google Drive in August, YouTube in November, and the entire suite of applications in December 2020?",
+    "event_id": "Google_0045"
+  }
+]

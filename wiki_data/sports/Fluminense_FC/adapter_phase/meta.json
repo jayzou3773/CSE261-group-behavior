@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 296)",
+    "chunk_size": 296,
+    "train": 296,
+    "test": 0,
+    "phase_name": "Fluminense_FC phase 0"
+  },
+  "phase_1": {
+    "data_range": "[296, 339)",
+    "chunk_size": 43,
+    "train": 296,
+    "test": 43,
+    "phase_name": "Fluminense_FC phase 1"
+  },
+  "phase_2": {
+    "data_range": "[339, 381)",
+    "chunk_size": 42,
+    "train": 339,
+    "test": 42,
+    "phase_name": "Fluminense_FC phase 2"
+  },
+  "phase_3": {
+    "data_range": "[381, 423)",
+    "chunk_size": 42,
+    "train": 381,
+    "test": 42,
+    "phase_name": "Fluminense_FC phase 3"
+  }
+}

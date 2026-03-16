@@ -1,0 +1,80 @@
+{
+  "statements": [
+    "Microsoft aligns financial strategies with long-term business goals.",
+    "Microsoft adjusts strategies to address market dynamics and regulatory issues.",
+    "Microsoft optimizes workforce and operations to enhance efficiency and competitiveness.",
+    "Microsoft diversifies AI partnerships to reduce reliance on a single provider.",
+    "Microsoft integrates AI capabilities to enhance user experience across products.",
+    "Microsoft experiences significant cost savings due to AI tools, boosting productivity.",
+    "Microsoft addresses security vulnerabilities promptly to protect sensitive data.",
+    "Microsoft reduces workforce as part of broader industry trends to streamline operations.",
+    "Microsoft is in advanced talks with OpenAI to secure ongoing access to its technology."
+  ],
+  "gates": [
+    "Is Microsoft facing environmental challenges that could prompt investment in carbon offset initiatives?",
+    "Is there a need for Microsoft to enhance its technological infrastructure through partnerships?",
+    "Is there a focus on AI advancements that might lead to expanding data center capabilities?",
+    "Are competitive pressures in the tech industry influencing Microsoft's actions?",
+    "Is there a trend towards forming partnerships with AI developers?",
+    "Are community or environmental concerns prompting Microsoft to focus on sustainable practices?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Microsoft prioritizes carbon offsetting to meet environmental goals.",
+        "Microsoft increases investments in carbon removal to offset emissions from data centers."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft engages in strategic partnerships to boost technological capabilities.",
+        "Microsoft partners with emerging platforms to expand its reach and enhance cloud services.",
+        "Microsoft partners with platforms like Replit to enhance Azure's revenue and reach."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft invests in AI and cloud technologies to maintain competitiveness.",
+        "Microsoft enhances AI infrastructure and talent to position itself in the competitive AI industry.",
+        "Microsoft integrates AI into its products to improve user experience and efficiency.",
+        "Microsoft incorporates diverse AI models into its offerings to enhance product functionality.",
+        "Microsoft offers versions of OpenAI's new models optimized for Windows devices."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft enhances products with AI features to stay competitive.",
+        "Microsoft streamlines management structure and reduces workforce to align with industry trends.",
+        "Microsoft negotiates strategic deals to secure access to cutting-edge AI technologies.",
+        "Microsoft laid off employees as part of a broader strategy to invest in AI infrastructure.",
+        "Microsoft laid off 9,000 employees."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft expands AI capabilities across platforms to improve user experience.",
+        "Microsoft incorporates diverse AI models into its offerings to enhance product functionality.",
+        "Microsoft incorporates AI models from companies like Anthropic into its Office 365 apps.",
+        "Microsoft decided to incorporate Anthropic's AI into its Office 365 apps."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft adopts community-focused approaches in response to external pressures.",
+        "Microsoft addresses environmental concerns by investing in sustainable practices."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

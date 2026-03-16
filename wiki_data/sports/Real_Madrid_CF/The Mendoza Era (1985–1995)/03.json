@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "<i>La Quinta del Buitre</i>",
+    "paragraph_id": 1,
+    "history": "\"La Quinta del Buitre\" was the name given by Spanish sport journalist Julio César Iglesias to the five homegrown Real Madrid players who were at the core of the team that dominated Spanish football in the 1980s. The name, meaning \"Vulture's Cohort\" in English, was derived from the nickname given to its most charismatic member, Emilio Butragueño . The other four members included Manolo Sanchís , Martín Vázquez , Míchel and Miguel Pardeza .",
+    "token": 101,
+    "action": "Sanchís and Martín Vázquez were the first to play for the first team of Real Madrid, making their debut at Murcia on 4 December 1983 under coach Alfredo Di Stéfano.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The debut of Sanchís and Martín Vázquez for the first team of Real Madrid can be attributed to the club as a collective actor, as it was a decision made by the coach of the team, Alfredo Di Stéfano, representing the interests and authority of Real Madrid CF. The action had a meaningful impact at the level of Real Madrid CF, as it marked the beginning of the involvement of key players from 'La Quinta del Buitre' in the first team, which was significant for the club's history. Rewriting the action with Real Madrid CF as the subject does not introduce a factual error, as it accurately reflects the club's decision to debut these players.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Real Madrid CF had Sanchís and Martín Vázquez play for the first team, making their debut at Murcia on 4 December 1983 under coach Alfredo Di Stéfano.",
+    "question": "What is the action of Real Madrid CF when Sanchís and Martín Vázquez are ready to join the first team under coach Alfredo Di Stéfano?"
+  },
+  {
+    "subsection": "<i>La Quinta del Buitre</i>",
+    "paragraph_id": 1,
+    "history": "\"La Quinta del Buitre\" was the name given by Spanish sport journalist Julio César Iglesias to the five homegrown Real Madrid players who were at the core of the team that dominated Spanish football in the 1980s. The name, meaning \"Vulture's Cohort\" in English, was derived from the nickname given to its most charismatic member, Emilio Butragueño . The other four members included Manolo Sanchís , Martín Vázquez , Míchel and Miguel Pardeza .\n\nBoth played surprisingly well, with Sanchís scoring the game's winner.  El Buitre was an instant sensation and scored twice.",
+    "token": 128,
+    "action": "Pardeza was added to the first team that same season and Míchel followed at the start of the next.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The candidate action of Pardeza being added to the first team and Míchel following at the start of the next season is an action that can be attributed to Real Madrid CF as a collective decision. It represents the interests and authority of the club, as player promotions are typically decisions made by the club's management and coaching staff. This action has a meaningful impact on Real Madrid CF as it involves changes to the first team roster, which is a significant aspect of the club's operations. Rewriting the subject as Real Madrid CF does not introduce a factual error, as it would be consistent to say that Real Madrid CF promoted these players to the first team. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Real Madrid CF added Pardeza to the first team that same season and Míchel followed at the start of the next.",
+    "question": "What is the action of Real Madrid CF when Emilio Butragueño and Manolo Sanchís perform exceptionally well in a game, with Sanchís scoring the winning goal and Butragueño scoring twice?"
+  },
+  {
+    "subsection": "<i>La Quinta del Buitre</i>",
+    "paragraph_id": 2,
+    "history": "\"La Quinta del Buitre\" was the name given by Spanish sport journalist Julio César Iglesias to the five homegrown Real Madrid players who were at the core of the team that dominated Spanish football in the 1980s. The name, meaning \"Vulture's Cohort\" in English, was derived from the nickname given to its most charismatic member, Emilio Butragueño . The other four members included Manolo Sanchís , Martín Vázquez , Míchel and Miguel Pardeza .\n\nSanchís and Martín Vázquez were the first to play for the first team of Real Madrid, making their debut at Murcia on 4 December 1983 under coach Alfredo Di Stéfano . Both played surprisingly well, with Sanchís scoring the game's winner. A few months later, on 5 February 1984, Butragueño debuted in an away match at Cádiz . El Buitre was an instant sensation and scored twice. Pardeza was added to the first team that same season and Míchel followed at the start of the next.",
+    "token": 216,
+    "action": "With La Quinta del Buitre, Real Madrid had one of the best teams in Spain and Europe during the second half of the 1980s, winning, amongst others, two UEFA Cups and five Spanish championships in a row.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The success of 'La Quinta del Buitre' is attributed to Real Madrid CF as a collective group, representing the club's interests and having a significant impact on its history. The achievements of this group are a part of Real Madrid's legacy, satisfying all conditions for group behavior.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "With Real Madrid CF, the team had one of the best squads in Spain and Europe during the second half of the 1980s, winning, amongst others, two UEFA Cups and five Spanish championships in a row.",
+    "question": "What is the action of Real Madrid CF when they have one of the best squads in Spain and Europe during the second half of the 1980s?"
+  },
+  {
+    "subsection": "<i>La Quinta del Buitre</i>",
+    "paragraph_id": 4,
+    "history": "\"La Quinta del Buitre\" was the name given by Spanish sport journalist Julio César Iglesias to the five homegrown Real Madrid players who were at the core of the team that dominated Spanish football in the 1980s. The name, meaning \"Vulture's Cohort\" in English, was derived from the nickname given to its most charismatic member, Emilio Butragueño . The other four members included Manolo Sanchís , Martín Vázquez , Míchel and Miguel Pardeza .\n\nSanchís and Martín Vázquez were the first to play for the first team of Real Madrid, making their debut at Murcia on 4 December 1983 under coach Alfredo Di Stéfano . Both played surprisingly well, with Sanchís scoring the game's winner. A few months later, on 5 February 1984, Butragueño debuted in an away match at Cádiz . El Buitre was an instant sensation and scored twice. Pardeza was added to the first team that same season and Míchel followed at the start of the next.\n\nWith La Quinta del Buitre , Real Madrid had one of the best teams in Spain and Europe during the second half of the 1980s, winning, amongst others, two UEFA Cups and five Spanish championships in a row. Their record was only blemished by their failure to win the European Cup, and their continued abject defeats against the far superior Milan side of the time.\n\nMartín Vázquez went to play for Torino in 1990, later returning to Madrid in 1992 only to leave again in 1995 for Deportivo de La Coruña . Butragueño left the club in 1995 and Míchel in 1996, both joining Atlético Celaya in Mexico.\n\nSanchís was the only member of La Quinta to play his entire career with Madrid.",
+    "token": 376,
+    "action": "By winning the Champions League twice, he accomplished what La Quinta had failed to achieve in its glory days.",
+    "group": "Real Madrid CF",
+    "evaluation_reason": "The action of winning the Champions League twice is a collective achievement of Real Madrid CF as a club, not solely attributable to an individual. It represents the club's interests and has a significant impact on its history. Replacing the subject with Real Madrid CF does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "By winning the Champions League twice, Real Madrid CF accomplished what La Quinta had failed to achieve in its glory days.",
+    "question": "What is the action of Real Madrid CF when they achieve a significant European victory that La Quinta del Buitre could not accomplish during their peak years?"
+  }
+]

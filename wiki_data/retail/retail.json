@@ -1,0 +1,18 @@
+[
+    {
+        "id": "Target",
+        "page": "History_of_Target_Corporation",
+        "section": "1902–1961: Dayton Company;1962–1975: Founding of Target;1975–1981: Early prosperity;1982–1999: Nationwide expansion;2000–2011: Target Corporation;2011–2015: Initiatives, Canada and data breach;2016–2020: Later years;Since 2020",
+        "name": "Target Corporation",
+        "benchmark_count": 136,
+        "category": "retail"
+    },
+    {
+        "id": "Walmart",
+        "page": "History_of_Walmart",
+        "section": "1960s and 1970s;1980s and 1990s;21st century",
+        "name": "Walmart",
+        "benchmark_count": 46,
+        "category": "retail"
+    }
+]

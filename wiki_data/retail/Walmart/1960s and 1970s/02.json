@@ -1,0 +1,90 @@
+[
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 0,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin.",
+    "token": 28,
+    "action": "Inspired by the successes of other discount department store chains, Walton opened the second store in Harrison, Arkansas, that year.",
+    "group": "Walmart",
+    "evaluation_reason": "The action of opening the second store in Harrison, Arkansas, can be attributed to Walmart as a collective actor because it aligns with Walmart's strategy of expansion and discount retailing. It represents the interests and authority of Walmart, as it was part of the company's growth strategy. The action had a meaningful impact on Walmart by contributing to its expansion and success. Replacing the subject with 'Walmart' does not introduce a factual error, as it accurately reflects the company's actions and history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Inspired by the successes of other discount department store chains, Walmart opened the second store in Harrison, Arkansas, that year."
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 0,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin.  Responsible for the purchase and maintenance of signage, Walton's assistant, Bob Bogle, came up with the name \"Wal-Mart\" for the new chain.",
+    "token": 60,
+    "action": "By 1967, the company grew to 24 stores across the state of Arkansas, and had reached $12.6 million in sales,",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of growing to 24 stores across Arkansas and reaching $12.6 million in sales can be reasonably attributed to Walmart as a collective actor, as it reflects the company's expansion strategy and success. This action represents the interests and capacity of Walmart, as it aligns with the company's goals of growth and increased sales volume. The impact of this action is meaningful at the level of Walmart, as it signifies significant growth and success for the company. Rewriting the subject as 'Walmart' does not introduce any historical or factual errors, as the action is consistent with Walmart's history of expansion and success.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "By 1967, Walmart grew to 24 stores across the state of Arkansas, and had reached $12.6 million in sales."
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 0,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin.  Responsible for the purchase and maintenance of signage, Walton's assistant, Bob Bogle, came up with the name \"Wal-Mart\" for the new chain.  and by 1968,",
+    "token": 67,
+    "action": "the company opened its first stores outside of Arkansas in Sikeston, Missouri, and Claremore, Oklahoma.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of opening the first stores outside of Arkansas in Sikeston, Missouri, and Claremore, Oklahoma, can be reasonably attributed to Walmart as a collective actor and represents the interests and authority of Walmart as a company. It has a meaningful impact at the level of Walmart, as it signifies the expansion of the company beyond its initial state, and rewriting the action with Walmart as the subject does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart opened its first stores outside of Arkansas in Sikeston, Missouri, and Claremore, Oklahoma."
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 1,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin. Inspired by the successes of other discount department store chains, Walton opened the second store in Harrison, Arkansas , that year. Responsible for the purchase and maintenance of signage, Walton's assistant, Bob Bogle, came up with the name \"Wal-Mart\" for the new chain. By 1967, the company grew to 24 stores across the state of Arkansas , and had reached $ 12.6 million in sales, and by 1968, the company opened its first stores outside of Arkansas in Sikeston, Missouri , and Claremore, Oklahoma .\n\nThe company's first stock split occurred in May 1972 at a market price of $47.",
+    "token": 159,
+    "action": "By this time, Walmart was operating in five states: Arkansas, Kansas, Louisiana, Missouri, and Oklahoma, and expanded into Tennessee in 1973 and Kentucky and Mississippi in 1974.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of Walmart expanding into Tennessee in 1973 and Kentucky and Mississippi in 1974 satisfies all conditions: it can be attributed to Walmart as a collective actor, represents the interests and authority of Walmart, has a meaningful impact on the company, and does not introduce any historical or factual errors when rewritten as part of Walmart's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "By this time, Walmart was operating in five states: Arkansas, Kansas, Louisiana, Missouri, and Oklahoma, and expanded into Tennessee in 1973 and Kentucky and Mississippi in 1974."
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 1,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin. Inspired by the successes of other discount department store chains, Walton opened the second store in Harrison, Arkansas , that year. Responsible for the purchase and maintenance of signage, Walton's assistant, Bob Bogle, came up with the name \"Wal-Mart\" for the new chain. By 1967, the company grew to 24 stores across the state of Arkansas , and had reached $ 12.6 million in sales, and by 1968, the company opened its first stores outside of Arkansas in Sikeston, Missouri , and Claremore, Oklahoma .\n\nThe company's first stock split occurred in May 1972 at a market price of $47.",
+    "token": 159,
+    "action": "As the company expanded into Texas in 1975, there were 125 stores with 7,500 associates, and total sales of $340.3 million.",
+    "group": "Walmart",
+    "evaluation_reason": "The expansion into Texas in 1975, resulting in 125 stores with 7,500 associates and total sales of $340.3 million, satisfies all conditions for group behavior. It can be attributed to Walmart as a collective actor (Attribution Test), represents the interests and capacity of Walmart (Successor Test), has a meaningful impact on the company level (Evaluation Scope), and does not introduce a historical error when attributed to Walmart (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "As Walmart expanded into Texas in 1975, there were 125 stores with 7,500 associates, and total sales of $340.3 million."
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 2,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin. Inspired by the successes of other discount department store chains, Walton opened the second store in Harrison, Arkansas , that year. Responsible for the purchase and maintenance of signage, Walton's assistant, Bob Bogle, came up with the name \"Wal-Mart\" for the new chain. By 1967, the company grew to 24 stores across the state of Arkansas , and had reached $ 12.6 million in sales, and by 1968, the company opened its first stores outside of Arkansas in Sikeston, Missouri , and Claremore, Oklahoma .\n\nThe company's first stock split occurred in May 1972 at a market price of $47 . By this time, Walmart was operating in five states : Arkansas , Kansas , Louisiana , Missouri , and Oklahoma , and expanded into Tennessee in 1973 and Kentucky and Mississippi in 1974. As the company expanded into Texas in 1975, there were 125 stores with 7,500 associates, and total sales of $340.3 million .",
+    "token": 231,
+    "action": "By 1977, Walmart expanded into Illinois and made its first corporate acquisition, assuming ownership and operation of 16 Mohr-Value stores, which operated in Missouri and Illinois.",
+    "group": "Walmart",
+    "evaluation_reason": "The acquisition of 16 Mohr-Value stores can be reasonably attributed to Walmart as a collective actor, as it was a corporate acquisition decision. This action represents the interests and authority of Walmart, as acquisitions are typically strategic decisions made at the corporate level. The acquisition had a meaningful impact on Walmart by expanding its operations and presence in Illinois and Missouri. Rewriting the action with Walmart as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "By 1977, Walmart expanded into Illinois and made its first corporate acquisition, assuming ownership and operation of 16 Mohr-Value stores, which operated in Missouri and Illinois."
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 2,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin. Inspired by the successes of other discount department store chains, Walton opened the second store in Harrison, Arkansas , that year. Responsible for the purchase and maintenance of signage, Walton's assistant, Bob Bogle, came up with the name \"Wal-Mart\" for the new chain. By 1967, the company grew to 24 stores across the state of Arkansas , and had reached $ 12.6 million in sales, and by 1968, the company opened its first stores outside of Arkansas in Sikeston, Missouri , and Claremore, Oklahoma .\n\nThe company's first stock split occurred in May 1972 at a market price of $47 . By this time, Walmart was operating in five states : Arkansas , Kansas , Louisiana , Missouri , and Oklahoma , and expanded into Tennessee in 1973 and Kentucky and Mississippi in 1974. As the company expanded into Texas in 1975, there were 125 stores with 7,500 associates, and total sales of $340.3 million .",
+    "token": 231,
+    "action": "This was followed by the acquisition of the Hutcheson Shoe Company in 1978.",
+    "group": "Walmart",
+    "evaluation_reason": "The acquisition of the Hutcheson Shoe Company in 1978 can be attributed to Walmart as a collective actor, as acquisitions are typically corporate-level decisions. This action represents the interests and authority of Walmart, likely initiated by its leadership and absorbed into its operations. The acquisition has a meaningful impact on Walmart's business strategy and expansion, not just on an individual. Replacing the subject with Walmart does not introduce any factual errors in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Walmart followed this with the acquisition of the Hutcheson Shoe Company in 1978."
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 2,
+    "history": "At some point, Sam Walton made the decision to achieve higher sales volumes by keeping sales prices lower than his competitors by reducing his profit margin. Inspired by the successes of other discount department store chains, Walton opened the second store in Harrison, Arkansas , that year. Responsible for the purchase and maintenance of signage, Walton's assistant, Bob Bogle, came up with the name \"Wal-Mart\" for the new chain. By 1967, the company grew to 24 stores across the state of Arkansas , and had reached $ 12.6 million in sales, and by 1968, the company opened its first stores outside of Arkansas in Sikeston, Missouri , and Claremore, Oklahoma .\n\nThe company's first stock split occurred in May 1972 at a market price of $47 . By this time, Walmart was operating in five states : Arkansas , Kansas , Louisiana , Missouri , and Oklahoma , and expanded into Tennessee in 1973 and Kentucky and Mississippi in 1974. As the company expanded into Texas in 1975, there were 125 stores with 7,500 associates, and total sales of $340.3 million .",
+    "token": 231,
+    "action": "In the same year, Walmart also branched out into several new specialty divisions, creating its first wholly-owned pharmacies, auto service centers, and jewelry departments.",
+    "group": "Walmart",
+    "evaluation_reason": "The candidate action of branching out into new specialty divisions, such as pharmacies, auto service centers, and jewelry departments, can be reasonably attributed to Walmart as a collective actor. It represents the interests and strategic expansion of Walmart, impacting the company as a whole. Rewriting the subject as Walmart does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In the same year, Walmart branched out into several new specialty divisions, creating its first wholly-owned pharmacies, auto service centers, and jewelry departments."
+  }
+]

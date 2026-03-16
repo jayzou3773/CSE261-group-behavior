@@ -1,0 +1,26 @@
+[
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 0,
+    "history": "Princeton was hardly untouched by the Vietnam War.",
+    "token": 10,
+    "action": "Three students were suspended over the incident.",
+    "group": "Princeton University",
+    "evaluation_reason": "The suspension of students is an action that can be attributed to Princeton University as an institution, as it likely involves university policies and administrative decisions. This action represents the authority and capacity of the university, impacting the students and possibly the university community. Replacing the subject with Princeton University does not introduce a factual error, as it is reasonable to say 'Princeton University suspended three students.' Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Princeton University suspended three students over the incident.",
+    "question": "What is the action of Princeton University when faced with an incident related to the Vietnam War?"
+  },
+  {
+    "subsection": "1960s and 1970s",
+    "paragraph_id": 1,
+    "history": "Princeton was hardly untouched by the Vietnam War. Students for a Democratic Society had an active Princeton chapter, which organized protests against the Institute for Defense Analysis and staged a protest that came to be known as the \"Hickel Heckle,\" in which several SDS members demanded that Interior Secretary Walter J. Hickel \"Talk About the War!\" Three students were suspended over the incident.",
+    "token": 76,
+    "action": "In 1971, the Third World Center, now the Carl A. Fields Center, was founded to address the concerns of minority students to have a facility of their own making for academic, political and social functions.",
+    "group": "Princeton University",
+    "evaluation_reason": "The founding of the Third World Center, now the Carl A. Fields Center, can be attributed to Princeton University as it was established to address the concerns of minority students, representing the interests and capacity of the university. It had a meaningful impact at the university level by providing a dedicated facility for academic, political, and social functions. Rewriting the action as Princeton University founding the center does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1971, Princeton University founded the Third World Center, now the Carl A. Fields Center, to address the concerns of minority students to have a facility of their own making for academic, political, and social functions.",
+    "question": "What is the action of Princeton University when addressing the concerns of minority students for a dedicated facility for their academic, political, and social needs?"
+  }
+]

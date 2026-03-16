@@ -1,0 +1,46 @@
+[
+  {
+    "subsection": "Stock",
+    "paragraph_id": 0,
+    "history": "'AAPL' is the stock symbol under which Apple Inc. trades on the NASDAQ stock market.",
+    "token": 20,
+    "action": "Apple originally went public on December 12, 1980, with an initial public offering at US$22.00 per share.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The initial public offering (IPO) of Apple Inc. is a significant corporate action that can be attributed to the company as a collective entity. It represents the interests and authority of Apple Inc. and has a meaningful impact on the company as a whole. Replacing the subject with Apple Inc. does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc. originally went public on December 12, 1980, with an initial public offering at US$22.00 per share."
+  },
+  {
+    "subsection": "Stock",
+    "paragraph_id": 0,
+    "history": "'AAPL' is the stock symbol under which Apple Inc. trades on the NASDAQ stock market.",
+    "token": 20,
+    "action": "The stock has split 2 for 1 three times on June 15, 1987, June 21, 2000, and February 28, 2005.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The stock splits are corporate actions that are decided and executed by Apple Inc. as a company, not by individual actors. These actions represent the interests and authority of Apple Inc., have a significant impact on the company as a whole, and are factually consistent with Apple's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc. has split its stock 2 for 1 three times on June 15, 1987, June 21, 2000, and February 28, 2005."
+  },
+  {
+    "subsection": "Stock",
+    "paragraph_id": 0,
+    "history": "'AAPL' is the stock symbol under which Apple Inc. trades on the NASDAQ stock market.",
+    "token": 20,
+    "action": "Apple initially paid dividends from June 15, 1987, to December 15, 1995.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The action of paying dividends from June 15, 1987, to December 15, 1995, can be attributed to Apple Inc. as a collective actor, as it was a corporate decision reflecting the company's financial strategy. It represents the interests and authority of Apple Inc., impacting the company as a whole rather than an individual. Replacing the subject with Apple Inc. does not introduce any factual errors, as it aligns with the historical record of Apple's dividend payments during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Apple Inc. initially paid dividends from June 15, 1987, to December 15, 1995."
+  },
+  {
+    "subsection": "Stock",
+    "paragraph_id": 0,
+    "history": "'AAPL' is the stock symbol under which Apple Inc. trades on the NASDAQ stock market.",
+    "token": 20,
+    "action": "On March 19, 2012, Apple announced that it would again start paying a dividend of $2.65 per quarter along a $10 billion share buyback that would commence September 30, 2012, the start of its fiscal 2013 year.",
+    "group": "Apple Inc.",
+    "evaluation_reason": "The candidate action of announcing a dividend and share buyback can be attributed to Apple Inc. as a collective decision made by its board of directors or executive team, representing the company as a whole. It reflects the interests and authority of Apple Inc., and has a meaningful impact on the company's financial strategy and shareholder value. Rewriting the action with Apple Inc. as the subject does not introduce any factual errors in the historical context.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On March 19, 2012, Apple Inc. announced that it would again start paying a dividend of $2.65 per quarter along with a $10 billion share buyback that would commence September 30, 2012, the start of its fiscal 2013 year."
+  }
+]

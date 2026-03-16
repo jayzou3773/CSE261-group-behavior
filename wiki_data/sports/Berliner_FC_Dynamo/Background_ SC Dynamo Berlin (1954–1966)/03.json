@@ -1,0 +1,98 @@
+[
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The action of BFC Dynamo starting as a football department of sports club SC Dynamo Berlin can be attributed to the collective decision and organization of the club as a whole, rather than an individual. It represents the interests and authority of Berliner FC Dynamo and has a meaningful impact on the club's history. Replacing the subject with Berliner FC Dynamo does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo started as a football department of sports club SC Dynamo Berlin.",
+    "question": "What is the action of Berliner FC Dynamo when discussing its origins as part of SC Dynamo Berlin?"
+  },
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 1,
+    "history": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin . SC Dynamo Berlin was founded on 1 October 1954 as one of the new elite sports clubs in East Germany. The sports club was affiliated to sports association SV Dynamo .\n\nThe new sports club SC Dynamo Berlin became a center of excellence of sports association SV Dynamo.",
+    "token": 68,
+    "action": "The relocation was designed to give the capital a team that would rival teams from West Berlin, such as Hertha BSC, which were still popular in East Berlin.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The candidate action of relocating a team to give the capital a rival team to those in West Berlin can be reasonably attributed to Berliner FC Dynamo as a collective actor, as it aligns with the strategic interests of the club and the sports association SV Dynamo. This action represents the interests of Berliner FC Dynamo and was likely institutionalized by the club, given its historical context. The action has a meaningful impact on the club as it involves its strategic positioning and rivalry. Rewriting the subject as Berliner FC Dynamo does not introduce a historical or factual error, as it aligns with the club's history of being established to rival West Berlin teams.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo's relocation was designed to give the capital a team that would rival teams from West Berlin, such as Hertha BSC, which were still popular in East Berlin.",
+    "question": "What is the action of Berliner FC Dynamo when they aimed to establish a competitive presence in East Berlin against popular West Berlin teams like Hertha BSC?"
+  },
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 1,
+    "history": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin . SC Dynamo Berlin was founded on 1 October 1954 as one of the new elite sports clubs in East Germany. The sports club was affiliated to sports association SV Dynamo .\n\nThe new sports club SC Dynamo Berlin became a center of excellence of sports association SV Dynamo.",
+    "token": 68,
+    "action": "The team played its first match as SC Dynamo Berlin against BSG Rotation Babelsberg in the 1954-55 DDR-Oberliga on 21 November 1954.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The action of playing the first match as SC Dynamo Berlin can be attributed to Berliner FC Dynamo as a collective actor because SC Dynamo Berlin was the precursor to Berliner FC Dynamo. The action represents the interests and capacity of the club as it was part of their participation in the DDR-Oberliga. The action has a meaningful impact on the club's history as it marks their debut in the league. Replacing the subject with Berliner FC Dynamo does not introduce a historical error, as SC Dynamo Berlin evolved into Berliner FC Dynamo.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo played its first match as SC Dynamo Berlin against BSG Rotation Babelsberg in the 1954-55 DDR-Oberliga on 21 November 1954.",
+    "question": "What is the action of Berliner FC Dynamo when they first participated in the 1954-55 DDR-Oberliga season?"
+  },
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 2,
+    "history": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin . SC Dynamo Berlin was founded on 1 October 1954 as one of the new elite sports clubs in East Germany. The sports club was affiliated to sports association SV Dynamo .\n\nThe new sports club SC Dynamo Berlin became a center of excellence of sports association SV Dynamo. In order to establish a competitive side in Berlin, the team of SG Dynamo Dresden and its place in the DDR-Oberliga was transferred to the new sports club SC Dynamo Berlin. The relocation was designed to give the capital a team that would rival teams from West Berlin , such as Hertha BSC , which were still popular in East Berlin . [ nb 1 ] [ nb 2 ] The team played its first match as SC Dynamo Berlin against BSG Rotation Babelsberg in the 1954-55 DDR-Oberliga on 21 November 1954. Among the players delegated from SG Dynamo Dresden were Johannes Matzen , Herbert Schoen and Günter Schröter . SC Dynamo Berlin finished its first season in the DDR-Oberliga in seventh place, ahead of local rival ZSK Vorwärts Berlin . ZSK Vorwärts Berlin had been relocated to East Berlin in a similar way one year before. SC Dynamo suffered relegation to the second tier DDR-Liga after the 1956 DDR-Oberliga , but immediately bounced back.\n\nSchröter would remain a central player to the team into early the 1960s, but most other players of the former SG Dynamo Dresden team had aged by the late 1950s.",
+    "token": 320,
+    "action": "The team was now shaped by a new generation of players, including Martin Skaba, Werner Heine, Waldemar Mühlbächer, Hermann Bley, and Konrad Dorner.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The candidate action describes the shaping of the team by a new generation of players, which is a collective action attributed to Berliner FC Dynamo as a club. It represents the interests and capacity of Berliner FC Dynamo, as it involves the development and composition of the team. The action has a meaningful impact at the level of the club, as it pertains to the team's composition and performance. Rewriting the subject as Berliner FC Dynamo does not introduce a historical or factual error, as it aligns with the club's history of team development.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo was now shaped by a new generation of players, including Martin Skaba, Werner Heine, Waldemar Mühlbächer, Hermann Bley, and Konrad Dorner.",
+    "question": "What is the action of Berliner FC Dynamo when the team transitions from relying on older players from SG Dynamo Dresden to incorporating a new generation of players?"
+  },
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 2,
+    "history": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin . SC Dynamo Berlin was founded on 1 October 1954 as one of the new elite sports clubs in East Germany. The sports club was affiliated to sports association SV Dynamo .\n\nThe new sports club SC Dynamo Berlin became a center of excellence of sports association SV Dynamo. In order to establish a competitive side in Berlin, the team of SG Dynamo Dresden and its place in the DDR-Oberliga was transferred to the new sports club SC Dynamo Berlin. The relocation was designed to give the capital a team that would rival teams from West Berlin , such as Hertha BSC , which were still popular in East Berlin . [ nb 1 ] [ nb 2 ] The team played its first match as SC Dynamo Berlin against BSG Rotation Babelsberg in the 1954-55 DDR-Oberliga on 21 November 1954. Among the players delegated from SG Dynamo Dresden were Johannes Matzen , Herbert Schoen and Günter Schröter . SC Dynamo Berlin finished its first season in the DDR-Oberliga in seventh place, ahead of local rival ZSK Vorwärts Berlin . ZSK Vorwärts Berlin had been relocated to East Berlin in a similar way one year before. SC Dynamo suffered relegation to the second tier DDR-Liga after the 1956 DDR-Oberliga , but immediately bounced back.\n\nSchröter would remain a central player to the team into early the 1960s, but most other players of the former SG Dynamo Dresden team had aged by the late 1950s.",
+    "token": 320,
+    "action": "SC Dynamo Berlin finally won its first trophy in the 1959 FDGB-Pokal.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The action of winning the 1959 FDGB-Pokal can be attributed to SC Dynamo Berlin, which is the predecessor of Berliner FC Dynamo. The action represents the interests and capacity of the club as a collective entity, not just an individual. It had a meaningful impact on the club's history as it was their first trophy. Replacing the subject with Berliner FC Dynamo does not introduce a factual error, as SC Dynamo Berlin is the historical predecessor of Berliner FC Dynamo.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo finally won its first trophy in the 1959 FDGB-Pokal.",
+    "question": "What is the action of Berliner FC Dynamo when they achieve a significant milestone in the late 1950s after overcoming challenges in the DDR-Oberliga and DDR-Liga?"
+  },
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 3,
+    "history": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin . SC Dynamo Berlin was founded on 1 October 1954 as one of the new elite sports clubs in East Germany. The sports club was affiliated to sports association SV Dynamo .\n\nThe new sports club SC Dynamo Berlin became a center of excellence of sports association SV Dynamo. In order to establish a competitive side in Berlin, the team of SG Dynamo Dresden and its place in the DDR-Oberliga was transferred to the new sports club SC Dynamo Berlin. The relocation was designed to give the capital a team that would rival teams from West Berlin , such as Hertha BSC , which were still popular in East Berlin . [ nb 1 ] [ nb 2 ] The team played its first match as SC Dynamo Berlin against BSG Rotation Babelsberg in the 1954-55 DDR-Oberliga on 21 November 1954. Among the players delegated from SG Dynamo Dresden were Johannes Matzen , Herbert Schoen and Günter Schröter . SC Dynamo Berlin finished its first season in the DDR-Oberliga in seventh place, ahead of local rival ZSK Vorwärts Berlin . ZSK Vorwärts Berlin had been relocated to East Berlin in a similar way one year before. SC Dynamo suffered relegation to the second tier DDR-Liga after the 1956 DDR-Oberliga , but immediately bounced back.\n\nSchröter would remain a central player to the team into early the 1960s, but most other players of the former SG Dynamo Dresden team had aged by the late 1950s. The team was now shaped by a new generation of players, including Martin Skaba , Werner Heine , Waldemar Mühlbächer , Hermann Bley and Konrad Dorner. SC Dynamo Berlin finally won its first trophy in the 1959 FDGB-Pokal . However, the German Football Association of the GDR stopped the team from participating in the 1960–61 European Cup Winners' Cup , in favor of ASK Vorwärts Berlin .\n\nSC Dynamo Berlin had some success in the first seasons of the 1960s.",
+    "token": 429,
+    "action": "The team finished the 1960 DDR-Oberliga as runner-up and was a top team also in the 1961-62 DDR-Oberliga.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The candidate action of finishing the 1960 DDR-Oberliga as runner-up and being a top team in the 1961-62 DDR-Oberliga can be attributed to SC Dynamo Berlin as a collective actor, which is the predecessor of Berliner FC Dynamo. This action represents the interests and capacity of the team as a whole, not just an individual. The action has a meaningful impact at the level of the team, as it reflects their competitive performance in the league. Rewriting the subject as Berliner FC Dynamo does not introduce a historical or factual error, given that SC Dynamo Berlin is the predecessor of Berliner FC Dynamo.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo finished the 1960 DDR-Oberliga as runner-up and was a top team also in the 1961-62 DDR-Oberliga.",
+    "question": "What is the action of Berliner FC Dynamo when they conclude the 1960 DDR-Oberliga season?"
+  },
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 3,
+    "history": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin . SC Dynamo Berlin was founded on 1 October 1954 as one of the new elite sports clubs in East Germany. The sports club was affiliated to sports association SV Dynamo .\n\nThe new sports club SC Dynamo Berlin became a center of excellence of sports association SV Dynamo. In order to establish a competitive side in Berlin, the team of SG Dynamo Dresden and its place in the DDR-Oberliga was transferred to the new sports club SC Dynamo Berlin. The relocation was designed to give the capital a team that would rival teams from West Berlin , such as Hertha BSC , which were still popular in East Berlin . [ nb 1 ] [ nb 2 ] The team played its first match as SC Dynamo Berlin against BSG Rotation Babelsberg in the 1954-55 DDR-Oberliga on 21 November 1954. Among the players delegated from SG Dynamo Dresden were Johannes Matzen , Herbert Schoen and Günter Schröter . SC Dynamo Berlin finished its first season in the DDR-Oberliga in seventh place, ahead of local rival ZSK Vorwärts Berlin . ZSK Vorwärts Berlin had been relocated to East Berlin in a similar way one year before. SC Dynamo suffered relegation to the second tier DDR-Liga after the 1956 DDR-Oberliga , but immediately bounced back.\n\nSchröter would remain a central player to the team into early the 1960s, but most other players of the former SG Dynamo Dresden team had aged by the late 1950s. The team was now shaped by a new generation of players, including Martin Skaba , Werner Heine , Waldemar Mühlbächer , Hermann Bley and Konrad Dorner. SC Dynamo Berlin finally won its first trophy in the 1959 FDGB-Pokal . However, the German Football Association of the GDR stopped the team from participating in the 1960–61 European Cup Winners' Cup , in favor of ASK Vorwärts Berlin .\n\nSC Dynamo Berlin had some success in the first seasons of the 1960s.",
+    "token": 429,
+    "action": "The team participated in the 1961–62 International Football Cup.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The participation in the 1961–62 International Football Cup can be attributed to SC Dynamo Berlin, which is the predecessor of Berliner FC Dynamo. The action represents the interests and capacity of the club as a collective entity, and it has a meaningful impact on the club's history. Replacing the subject with Berliner FC Dynamo does not introduce a factual error, as the club is a continuation of SC Dynamo Berlin.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo participated in the 1961–62 International Football Cup.",
+    "question": "What is the action of Berliner FC Dynamo when they are involved in an international competition during the early 1960s?"
+  },
+  {
+    "subsection": "Background: SC Dynamo Berlin (1954–1966)",
+    "paragraph_id": 4,
+    "history": "BFC Dynamo started as a football department of sports club SC Dynamo Berlin . SC Dynamo Berlin was founded on 1 October 1954 as one of the new elite sports clubs in East Germany. The sports club was affiliated to sports association SV Dynamo .\n\nThe new sports club SC Dynamo Berlin became a center of excellence of sports association SV Dynamo. In order to establish a competitive side in Berlin, the team of SG Dynamo Dresden and its place in the DDR-Oberliga was transferred to the new sports club SC Dynamo Berlin. The relocation was designed to give the capital a team that would rival teams from West Berlin , such as Hertha BSC , which were still popular in East Berlin . [ nb 1 ] [ nb 2 ] The team played its first match as SC Dynamo Berlin against BSG Rotation Babelsberg in the 1954-55 DDR-Oberliga on 21 November 1954. Among the players delegated from SG Dynamo Dresden were Johannes Matzen , Herbert Schoen and Günter Schröter . SC Dynamo Berlin finished its first season in the DDR-Oberliga in seventh place, ahead of local rival ZSK Vorwärts Berlin . ZSK Vorwärts Berlin had been relocated to East Berlin in a similar way one year before. SC Dynamo suffered relegation to the second tier DDR-Liga after the 1956 DDR-Oberliga , but immediately bounced back.\n\nSchröter would remain a central player to the team into early the 1960s, but most other players of the former SG Dynamo Dresden team had aged by the late 1950s. The team was now shaped by a new generation of players, including Martin Skaba , Werner Heine , Waldemar Mühlbächer , Hermann Bley and Konrad Dorner. SC Dynamo Berlin finally won its first trophy in the 1959 FDGB-Pokal . However, the German Football Association of the GDR stopped the team from participating in the 1960–61 European Cup Winners' Cup , in favor of ASK Vorwärts Berlin .\n\nSC Dynamo Berlin had some success in the first seasons of the 1960s. The team fished the 1960 DDR-Oberliga as runner-up and was a top team also in the 1961-62 DDR-Oberliga. The team participated in the 1961–62 International Football Cup . However, SC Dynamo Berlin found itself overshadowed in the capital by the army-sponsored ASK Vorwärts Berlin. The team of SC Dynamo Berlin during the 1960s would eventually prove relatively weak. By the end of the 1962–63 DDR-Oberliga , SC Dynamo Berlin had become a lower table side.\n\nAs part of a general reorganization of East German football during the winter break 1965–1966,",
+    "token": 562,
+    "action": "the football department of SC Dynamo Berlin was separated from the sports club and reorganized as football club BFC Dynamo.",
+    "group": "Berliner FC Dynamo",
+    "evaluation_reason": "The action of separating the football department from SC Dynamo Berlin and reorganizing it as BFC Dynamo can be attributed to the collective decision-making process of the organization overseeing East German football, rather than an individual. This action represents the interests and capacity of Berliner FC Dynamo as it marked the formal establishment of the club. The reorganization had a significant impact on the club's identity and structure. Replacing the subject with Berliner FC Dynamo does not introduce a factual error, as this action is directly related to the club's formation.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Berliner FC Dynamo was separated from the sports club and reorganized as football club BFC Dynamo.",
+    "question": "What is the action of Berliner FC Dynamo when the team undergoes a reorganization during the winter break of the 1965–1966 season?"
+  }
+]

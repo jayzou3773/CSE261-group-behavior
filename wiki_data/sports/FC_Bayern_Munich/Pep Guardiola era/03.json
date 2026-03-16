@@ -1,0 +1,74 @@
+[
+  {
+    "subsection": "Pep Guardiola era",
+    "paragraph_id": 0,
+    "history": "Following Bayern Munich's historic treble, the club hired Pep Guardiola – who himself had coached FC Barcelona to a treble of their own four years prior – as their manager on a three-year deal. Guardiola's first game as Bayern manager was a disappointing DFL Supercup loss to Borussia Dortmund.",
+    "token": 59,
+    "action": "Bayern won the UEFA Supercup and FIFA Club World Cup in Guardiola's first season, in addition to a Bundesliga triumph as early as March, a record in German football.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The candidate action of winning the UEFA Supercup, FIFA Club World Cup, and Bundesliga in Guardiola's first season can be attributed to FC Bayern Munich as a collective entity. These achievements represent the interests and capacity of the club, have a meaningful impact at the club level, and do not introduce any historical or factual errors when attributed to FC Bayern Munich.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich won the UEFA Supercup and FIFA Club World Cup in Guardiola's first season, in addition to a Bundesliga triumph as early as March, a record in German football.",
+    "question": "What is the action of FC Bayern Munich when Pep Guardiola becomes their manager after a disappointing DFL Supercup loss to Borussia Dortmund?"
+  },
+  {
+    "subsection": "Pep Guardiola era",
+    "paragraph_id": 0,
+    "history": "Following Bayern Munich's historic treble, the club hired Pep Guardiola – who himself had coached FC Barcelona to a treble of their own four years prior – as their manager on a three-year deal. Guardiola's first game as Bayern manager was a disappointing DFL Supercup loss to Borussia Dortmund.  Despite winning the Bundesliga with a joint-record 29 wins, Bayern were eliminated in the semi-finals of the Champions League 5–0 on aggregate at the hands of Real Madrid, notably losing at home 0–4.",
+    "token": 105,
+    "action": "Despite this enormous setback, Bayern Munich bounced back with a DFB Pokal win that sealed their second consecutive domestic double.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The DFB Pokal win is an achievement that can be attributed to FC Bayern Munich as a collective entity, representing the club's interests and having a significant impact on the club's history. It meets all the conditions for group behavior.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Despite this enormous setback, FC Bayern Munich bounced back with a DFB Pokal win that sealed their second consecutive domestic double.",
+    "question": "What is the action of FC Bayern Munich when they face a significant setback in the Champions League semi-finals against Real Madrid, following a successful Bundesliga season under Pep Guardiola's management?"
+  },
+  {
+    "subsection": "Pep Guardiola era",
+    "paragraph_id": 1,
+    "history": "Following Bayern Munich's historic treble, the club hired Pep Guardiola – who himself had coached FC Barcelona to a treble of their own four years prior – as their manager on a three-year deal. Guardiola's first game as Bayern manager was a disappointing DFL Supercup loss to Borussia Dortmund . Bayern won the UEFA Supercup and FIFA Club World Cup in Guardiola's first season, in addition to a Bundesliga triumph as early as March, a record in German football. Despite winning the Bundesliga with a joint-record 29 wins, Bayern were eliminated in the semi-finals of the Champions League 5–0 on aggregate at the hands of Real Madrid, notably losing at home 0–4. Despite this enormous setback, Bayern Munich bounced back with a DFB Pokal win that sealed their second consecutive domestic double.",
+    "token": 162,
+    "action": "For the 2014/15 season, Bayern Munich reinforced its team with the signing of Dortmund striker Robert Lewandowski.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The signing of Robert Lewandowski can be attributed to FC Bayern Munich as a collective decision by the club's management. It represents the interests and capacity of the club to strengthen its team, and it has a meaningful impact on the club's performance. Replacing the subject with FC Bayern Munich does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "For the 2014/15 season, FC Bayern Munich reinforced its team with the signing of Dortmund striker Robert Lewandowski.",
+    "question": "What is the action of FC Bayern Munich when they aim to strengthen their squad following a season where they won the Bundesliga and DFB Pokal but faced a significant defeat in the Champions League semi-finals?"
+  },
+  {
+    "subsection": "Pep Guardiola era",
+    "paragraph_id": 1,
+    "history": "Following Bayern Munich's historic treble, the club hired Pep Guardiola – who himself had coached FC Barcelona to a treble of their own four years prior – as their manager on a three-year deal. Guardiola's first game as Bayern manager was a disappointing DFL Supercup loss to Borussia Dortmund . Bayern won the UEFA Supercup and FIFA Club World Cup in Guardiola's first season, in addition to a Bundesliga triumph as early as March, a record in German football. Despite winning the Bundesliga with a joint-record 29 wins, Bayern were eliminated in the semi-finals of the Champions League 5–0 on aggregate at the hands of Real Madrid, notably losing at home 0–4. Despite this enormous setback, Bayern Munich bounced back with a DFB Pokal win that sealed their second consecutive domestic double.\n\nThey lost the DFL Supercup to Dortmund and failed to retain its DFB Pokal title. They also bowed out of the Champions League semi final stage again, losing 5–3 on aggregate to Barcelona.",
+    "token": 205,
+    "action": "They did however clinch their third consecutive Bundesliga title.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The action of clinching their third consecutive Bundesliga title can be attributed to FC Bayern Munich as a collective effort, representing the club's interests and having a significant impact on the club's history. Replacing the subject with FC Bayern Munich does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich did however clinch their third consecutive Bundesliga title.",
+    "question": "What is the action of FC Bayern Munich when they experience setbacks in the DFL Supercup, DFB Pokal, and Champions League, but still have the opportunity to achieve success in the Bundesliga?"
+  },
+  {
+    "subsection": "Pep Guardiola era",
+    "paragraph_id": 2,
+    "history": "Following Bayern Munich's historic treble, the club hired Pep Guardiola – who himself had coached FC Barcelona to a treble of their own four years prior – as their manager on a three-year deal. Guardiola's first game as Bayern manager was a disappointing DFL Supercup loss to Borussia Dortmund . Bayern won the UEFA Supercup and FIFA Club World Cup in Guardiola's first season, in addition to a Bundesliga triumph as early as March, a record in German football. Despite winning the Bundesliga with a joint-record 29 wins, Bayern were eliminated in the semi-finals of the Champions League 5–0 on aggregate at the hands of Real Madrid, notably losing at home 0–4. Despite this enormous setback, Bayern Munich bounced back with a DFB Pokal win that sealed their second consecutive domestic double.\n\nFor the 2014/15 season , Bayern Munich reinforced its team with the signing of Dortmund striker Robert Lewandowski . They lost the DFL Supercup to Dortmund and failed to retain its DFB Pokal title. They also bowed out of the Champions League semi final stage again, losing 5–3 on aggregate to Barcelona. They did however clinch their third consecutive Bundesliga title.",
+    "token": 241,
+    "action": "In Pep Guardiola's final season in charge, Bayern Munich clinched its fourth consecutive Bundesliga title while conceding least goals in a single Bundesliga campaign,",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The action of clinching the fourth consecutive Bundesliga title can be reasonably attributed to FC Bayern Munich as a collective entity, as it involved the entire team and management, not just an individual. This success represents the interests and capacity of the club, as winning titles is a primary goal of the organization. The action has a meaningful impact on FC Bayern Munich's history and legacy, and rewriting the action with FC Bayern Munich as the subject does not introduce any factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In FC Bayern Munich's final season under Pep Guardiola, the team clinched its fourth consecutive Bundesliga title while conceding the least goals in a single Bundesliga campaign.",
+    "question": "What is the action of FC Bayern Munich when they are in their final season under Pep Guardiola and have the opportunity to achieve a significant defensive record in the Bundesliga?"
+  },
+  {
+    "subsection": "Pep Guardiola era",
+    "paragraph_id": 2,
+    "history": "Following Bayern Munich's historic treble, the club hired Pep Guardiola – who himself had coached FC Barcelona to a treble of their own four years prior – as their manager on a three-year deal. Guardiola's first game as Bayern manager was a disappointing DFL Supercup loss to Borussia Dortmund . Bayern won the UEFA Supercup and FIFA Club World Cup in Guardiola's first season, in addition to a Bundesliga triumph as early as March, a record in German football. Despite winning the Bundesliga with a joint-record 29 wins, Bayern were eliminated in the semi-finals of the Champions League 5–0 on aggregate at the hands of Real Madrid, notably losing at home 0–4. Despite this enormous setback, Bayern Munich bounced back with a DFB Pokal win that sealed their second consecutive domestic double.\n\nFor the 2014/15 season , Bayern Munich reinforced its team with the signing of Dortmund striker Robert Lewandowski . They lost the DFL Supercup to Dortmund and failed to retain its DFB Pokal title. They also bowed out of the Champions League semi final stage again, losing 5–3 on aggregate to Barcelona. They did however clinch their third consecutive Bundesliga title.\n\nbut failed once again to win the Champions League, losing to Atletico Madrid on away goals in the semi-finals.",
+    "token": 263,
+    "action": "Consolation arrived in the form of a DFB Pokal triumph over arch-rivals Borussia Dortmund.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The action of winning the DFB Pokal over Borussia Dortmund can be reasonably attributed to FC Bayern Munich as a collective entity. It represents the interests and capacity of the club, has a meaningful impact on the club's achievements, and does not introduce any factual errors when considered as part of the club's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich's consolation arrived in the form of a DFB Pokal triumph over arch-rivals Borussia Dortmund.",
+    "question": "What is the action of FC Bayern Munich when they face Borussia Dortmund in a crucial domestic cup final after a series of setbacks in the Champions League?"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "subsection": "Motorcycles",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "BMW's motorcycle history began in 1921 when the company commenced manufacturing engines for other companies.",
+    "group": "BMW",
+    "evaluation_reason": "The action of BMW commencing manufacturing engines for other companies can be reasonably attributed to BMW as a collective actor, as it was a strategic business decision made by the company. This action represents the interests and capacity of BMW as it marked the beginning of their involvement in motorcycle manufacturing, which was later institutionalized as part of their business operations. The action had a meaningful impact on BMW as it set the foundation for their future in the motorcycle industry. Rewriting the subject as BMW does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "BMW began its motorcycle history in 1921 when the company commenced manufacturing engines for other companies.",
+    "question": "What is the action of BMW when it started its involvement in the motorcycle industry in 1921?"
+  },
+  {
+    "subsection": "Motorcycles",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "BMW's own motorcycles—sold under the BMW Motorrad brand—began in 1923 with the BMW R 32, which was powered by a flat-twin engine.",
+    "group": "BMW",
+    "evaluation_reason": "The introduction of BMW's own motorcycles under the BMW Motorrad brand in 1923 with the BMW R 32 is a valid group behavior of BMW. It satisfies all conditions: (1) The action is attributed to BMW as a collective entity, not an individual. (2) The action represents BMW's interests and was institutionalized as part of their product line. (3) It has a meaningful impact on BMW as it marked the beginning of their motorcycle production. (4) Replacing the subject with BMW does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "BMW began its own motorcycles—sold under the BMW Motorrad brand—in 1923 with the BMW R 32, which was powered by a flat-twin engine.",
+    "question": "What is the action of BMW when it first started producing motorcycles under the BMW Motorrad brand in 1923?"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "subsection": "Predecessors",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "United Airlines is a combination of a number of air carriers that have merged with each other starting in the 1930s, with the most recent being in 2010 with Continental Airlines thus reflecting changes in focus of both United and the U.S. air transport market.",
+    "group": "United Airlines",
+    "evaluation_reason": "The merging of air carriers, including the 2010 merger with Continental Airlines, can be reasonably attributed to United Airlines as a collective actor. This action represents the interests and authority of United Airlines and has a significant impact on the company as a whole. Replacing the subject with United Airlines does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "United Airlines is a combination of a number of air carriers that have merged with each other starting in the 1930s, with the most recent being in 2010 with Continental Airlines, thus reflecting changes in focus of both United Airlines and the U.S. air transport market.",
+    "question": "What is the action of United Airlines when it undergoes mergers with other air carriers, reflecting changes in its focus and the U.S. air transport market?"
+  },
+  {
+    "subsection": "Predecessors",
+    "paragraph_id": 1,
+    "history": "United Airlines is a combination of a number of air carriers that have merged with each other starting in the 1930s, with the most recent being in 2010 with Continental Airlines thus reflecting changes in focus of both United and the U.S. air transport market.",
+    "token": 54,
+    "action": "United Airlines was originally formed in 1931 to manage the airlines controlled by the United Aircraft and Transport Corporation.",
+    "group": "United Airlines",
+    "evaluation_reason": "The candidate action states that United Airlines was originally formed in 1931 to manage the airlines controlled by the United Aircraft and Transport Corporation. This action can be attributed to United Airlines as a collective entity (Attribution Test), represents the interests and authority of United Airlines (Successor Test), has a meaningful impact on the level of United Airlines (Evaluation Scope), and does not introduce a historical or factual error when United Airlines is the subject (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "United Airlines was originally formed in 1931 to manage the airlines controlled by the United Aircraft and Transport Corporation.",
+    "question": "What is the action of United Airlines when it was initially established to oversee the airlines under the United Aircraft and Transport Corporation in 1931?"
+  },
+  {
+    "subsection": "Predecessors",
+    "paragraph_id": 2,
+    "history": "United Airlines is a combination of a number of air carriers that have merged with each other starting in the 1930s, with the most recent being in 2010 with Continental Airlines thus reflecting changes in focus of both United and the U.S. air transport market.\n\nUnited Airlines was originally formed in 1931 to manage the airlines controlled by the United Aircraft and Transport Corporation :",
+    "token": 76,
+    "action": "All four airlines operated under their own names until 1934 when they merged to form one airline operating under the United name.",
+    "group": "United Airlines",
+    "evaluation_reason": "The candidate action of merging four airlines to form one under the United name satisfies all conditions: it is attributable to United Airlines as a collective actor (Attribution Test), it represents the interests and authority of United Airlines (Successor Test), it has a meaningful impact on United Airlines as it defines its formation and identity (Evaluation Scope), and rewriting the subject as United Airlines does not introduce a historical error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "United Airlines operated under its own name until 1934 when it merged to form one airline operating under the United name.",
+    "question": "What is the action of United Airlines when it was originally formed to manage the airlines controlled by the United Aircraft and Transport Corporation in 1931?"
+  },
+  {
+    "subsection": "Predecessors",
+    "paragraph_id": 3,
+    "history": "United Airlines is a combination of a number of air carriers that have merged with each other starting in the 1930s, with the most recent being in 2010 with Continental Airlines thus reflecting changes in focus of both United and the U.S. air transport market.\n\nUnited Airlines was originally formed in 1931 to manage the airlines controlled by the United Aircraft and Transport Corporation :\n\nAll four airlines operated under their own names until 1934 when they merged to form one airline operating under the United name. Other predecessor air carriers that form the present United Airlines include:\n\nMany of these acquisitions and mergers were completed by Continental Airlines when this carrier was under the ownership and control of Texas Air Corporation from 1982 to 1987. During that time period, New York Air and Texas International Airlines were merged into Continental. Texas Air Corporation subsequently acquired People Express Airlines and then folded these air carriers into Continental as well.",
+    "token": 182,
+    "action": "As for United, before merging with Continental in 2010, it had acquired Capital Airlines in 1961 and had also purchased Pan Am's Pacific Division as well as Pan Am's transatlantic route rights into Heathrow Airport in 1990.",
+    "group": "United Airlines",
+    "evaluation_reason": "The candidate action involves United Airlines acquiring Capital Airlines in 1961 and purchasing Pan Am's Pacific Division and transatlantic route rights in 1990. This action can be reasonably attributed to United Airlines as a collective entity, representing its strategic business decisions and interests. The acquisitions have a meaningful impact at the level of United Airlines, as they expanded its operational capacity and market presence. Rewriting the subject as United Airlines does not introduce any historical or factual errors, as these actions are consistent with the airline's history of mergers and acquisitions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "United Airlines, before merging with Continental in 2010, had acquired Capital Airlines in 1961 and had also purchased Pan Am's Pacific Division as well as Pan Am's transatlantic route rights into Heathrow Airport in 1990.",
+    "question": "What is the action of United Airlines when it seeks to expand its international route network through strategic acquisitions?"
+  }
+]

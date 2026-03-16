@@ -1,0 +1,332 @@
+[
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 0,
+    "paragraph": "Google has its origins in \" BackRub \", a research project started in 1996 by Larry Page and Sergey Brin when they were both PhD students at Stanford University in Stanford, California . The project initially involved an unofficial \"third founder\", lead programmer Scott Hassan , who left before Google was officially founded as a company."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 1,
+    "paragraph": "While finding a topic for his doctoral thesis in 1995, Page considered exploring the mathematical properties of the World Wide Web by understanding its link structure as a huge graph . His supervisor, Terry Winograd , encouraged him to pick this idea . Page focused on the problem of finding out which web pages link to a given page, comparing the importance of tracking such backlinks to the role of citations in academic publishing . Page told his ideas to Hassan, who began writing the code to implement Page's ideas."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 2,
+    "paragraph": "The research project was nicknamed \"BackRub\", and it was soon joined by Brin, who was supported by a National Science Foundation Graduate Fellowship . The two had first met in the summer of 1995, when Page was part of a group of potential new students that Brin had volunteered to give a tour around the campus and nearby San Francisco. Both Brin and Page were working on the Stanford Digital Library Project , whose goal was \"to develop the enabling technologies for a single, integrated and universal digital library\". The SDLP was funded through U.S. federal agencies including the National Science Foundation . Brin and Page also received funding from Massive Digital Data Systems , a program by the Central Intelligence Agency and the National Security Agency to fund the improvement of intelligence databases on the disorganized World Wide Web."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 3,
+    "paragraph": "Page's web crawler began exploring the web in March 1996, with Page's own Stanford home page serving as the only starting point. Brin and Page developed the PageRank algorithm to convert the backlink data they gathered for a given web page into a measure of importance. The pair realized that a search engine based on PageRank would produce better results than existing search engines, which ranked results according to how many times the search term appeared on a page."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 4,
+    "paragraph": "Convinced that the pages with the most links to them from other highly relevant Web pages must be the most relevant pages associated with the search, Page and Brin tested their thesis as part of their studies and laid the foundation for their search engine. The first version of Google was released in August 1996 on the Stanford website and used nearly half of Stanford's entire network bandwidth."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 5,
+    "paragraph": "Some Rough Statistics"
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 6,
+    "paragraph": "Total indexable HTML urls: 75.2306 Million"
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 7,
+    "paragraph": "Total content downloaded: 207.022 gigabytes"
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 8,
+    "paragraph": "..."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 9,
+    "paragraph": "BackRub is written in Java and Python and runs on several Sun Ultras and Intel Pentiums running Linux. The primary database is kept on a Sun Ultra II with 28GB of disk. Scott Hassan and Alan Steremberg have provided a great deal of very talented implementation help. Sergey Brin has also been very involved and deserves many thanks."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 10,
+    "paragraph": "— Larry Page"
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 11,
+    "paragraph": "Scott Hassan and Alan Steremberg were cited by Page and Brin as being critical to the development of Google. Rajeev Motwani and Terry Winograd later co-authored with Page and Brin the first paper about the project, describing PageRank and the initial prototype of the Google search engine, published in 1998. Héctor García-Molina and Jeff Ullman were also cited as contributors to the project."
+  },
+  {
+    "section": "History",
+    "subsection": "Beginnings",
+    "paragraph_id": 12,
+    "paragraph": "PageRank was influenced by a similar page-ranking and site-scoring algorithm earlier used for RankDex , developed by Robin Li in 1996. Larry Page's patent for PageRank filed in 1998 includes a citation to Li's earlier patent. Li later went on to create the Chinese search engine Baidu in 2000."
+  },
+  {
+    "section": "History",
+    "subsection": "Late 1990s",
+    "paragraph_id": 0,
+    "paragraph": "Originally the search engine used Stanford's website with the domains google.stanford.edu and z.stanford.edu . The domain google.com was registered on September 15, 1997. They formally incorporated their company, Google , on September 4, 1998, in their friend Susan Wojcicki 's garage in Menlo Park, California . Wojcicki eventually became an executive at Google and CEO at YouTube . Page invited Craig Nevill-Manning , whom he had met while Nevill-Manning was a postdoctoral fellow at Stanford, to join Google. Nevill-Manning declined and joined years later."
+  },
+  {
+    "section": "History",
+    "subsection": "Late 1990s",
+    "paragraph_id": 1,
+    "paragraph": "Both Brin and Page had been against using advertising pop-ups in a search engine, or an \"advertising funded search engines\" model, and they wrote a research paper in 1998 on the topic while still students. They changed their minds early on and allowed simple text ads."
+  },
+  {
+    "section": "History",
+    "subsection": "Late 1990s",
+    "paragraph_id": 2,
+    "paragraph": "By the end of 1998, Google had an index of about 60 million pages. The home page was still marked \" BETA \", but an article in Salon.com already argued that Google's search results were better than those of competitors like Hotbot or Excite.com , and praised it for being more technologically innovative than the overloaded portal sites which, during the growing dot-com bubble , were seen as \"the future of the Web\", especially by stock market investors."
+  },
+  {
+    "section": "History",
+    "subsection": "Late 1990s",
+    "paragraph_id": 3,
+    "paragraph": "Early in 1999, Brin and Page decided they wanted to sell Google to Excite . They went to Excite CEO George Bell and offered to sell it to him for $1 million. He rejected the offer. Vinod Khosla , one of Excite's venture capitalists, talked the duo down to $750,000, but Bell still rejected it."
+  },
+  {
+    "section": "History",
+    "subsection": "Late 1990s",
+    "paragraph_id": 4,
+    "paragraph": "In March 1999, the company moved into offices at 165 University Avenue in Palo Alto , home to several other noted Silicon Valley technology startups. After quickly outgrowing two other sites, the company leased a complex of buildings in Mountain View at 1600 Amphitheatre Parkway from Silicon Graphics in 2003. The company has remained at this location ever since, and the complex has since become known as the Googleplex . In 2006, Google bought the property from SGI for US$319 million."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 0,
+    "paragraph": "The Google search engine attracted a loyal following among the growing number of Internet users, who liked its simple design. In 2000, Google began selling advertisements associated with search keywords . The ads were text-based to maintain an uncluttered page design and to maximize page loading speed. Keywords were sold based on a combination of price bid and click-throughs, with bidding starting at $.05 per click. This model of selling keyword advertising was first pioneered by Goto.com , an Idealab spin-off created by Bill Gross . When the company changed names to Overture Services, it sued Google over alleged infringements of the company's pay-per-click and bidding patents. Overture Services would later be bought by Yahoo! and renamed Yahoo! Search Marketing . The case was then settled out of court; Google agreed to issue shares of common stock to Yahoo! in exchange for a perpetual license. While many of its dot-com rivals failed in the new Internet marketplace, Google quietly rose in stature while generating revenue."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 1,
+    "paragraph": "Google's declared code of conduct is \" Don't be evil \", a phrase which they went so far as to include in their prospectus for their 2004 IPO , noting that \"We believe strongly that in the long term, we will be better served—as shareholders and in all other ways—by a company that does good things for the world even if we forgo some short term gains.\""
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 2,
+    "paragraph": "In February 2003, Google acquired Pyra Labs , owner of the Blogger website. The acquisition secured the company's competitive ability to use information gleaned from blog postings to improve the speed and relevance of articles contained in a companion product to the search engine Google News ."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 3,
+    "paragraph": "In February 2004, Yahoo! dropped its partnership with Google, providing an independent search engine of its own. This cost Google some market share , yet Yahoo!'s move highlighted Google's own distinctiveness. The verb \" to google \" has entered a number of languages , meaning \"to perform a web search\" ."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 4,
+    "paragraph": "After the IPO, Google's stock market capitalization rose greatly and the stock price more than quadrupled. On August 19, 2004, the number of shares outstanding was 172.85 million while the \" free float \" was 19.60 million . Google has a dual-class stock structure in which each Class B share gets ten votes compared to each Class A share getting one. Page said in the prospectus that Google has \"a dual-class structure that is biased toward stability and independence and that requires investors to bet on the team, especially Sergey and me.\""
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 5,
+    "paragraph": "In June 2005, Google was valued at nearly $52 billion, making it one of the world's biggest media companies by stock market value."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 6,
+    "paragraph": "On August 18, 2005 , Google announced that it would sell 14,159,265 more shares of its stock to raise money. The move would double Google's cash stockpile to $7 billion. Google said it would use the money for \"acquisitions of complementary businesses, technologies or other assets\"."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 7,
+    "paragraph": "With Google's increased size came more competition from large mainstream technology companies. One such example is the rivalry between Microsoft and Google. Microsoft had been touting its Bing search engine to counter Google's competitive position. Furthermore, the two companies are increasingly offering overlapping services, such as webmail , search , and other applications . In addition to an Internet Explorer replacement, Google designed its own Linux -based operating system called ChromeOS to directly compete with Microsoft Windows . There were also rumors of a Google web browser , fueled much by the fact that Google was the owner of the domain name \"gbrowser.com\". [ citation needed ] These were later proven when Google released Google Chrome . This corporate feud boiled over into the courts when Kai-Fu Lee , a former vice-president of Microsoft, quit Microsoft to work for Google. Microsoft sued to stop his move by citing Lee's non-compete contract . Google and Microsoft reached a settlement out of court on December 22, 2005, the terms of which are confidential."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 8,
+    "paragraph": "Click fraud also became a growing problem for Google's business strategy. Google's CFO George Reyes said in a December 2004 investor conference that \"something has to be done about this really, really quickly, because I think, potentially, it threatens our business model.\""
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 9,
+    "paragraph": "While the company's primary market is in the web content arena, Google has experimented with other markets, such as radio and print publications. On January 17, 2006, Google announced that it had purchased the radio advertising company dMarc , which provides an automated system that allows companies to advertise on the radio. Google also began an experiment in selling advertisements from its advertisers in offline newspapers and magazines, with select advertisements in the Chicago Sun-Times ."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 10,
+    "paragraph": "During the third quarter of 2005 Google Conference Call, Eric Schmidt said, \"We don't do the same thing as everyone else does. And so if you try to predict our product strategy by simply saying well so and so has this and Google will do the same thing, it's almost always the wrong answer. We look at markets as they exist and we assume they are pretty well served by their existing players. We try to see new problems and new markets using the technology that others use and we build.\""
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 11,
+    "paragraph": "After months of speculation, Google was added to the Standard & Poor's 500 index on March 31, 2006. Google replaced Burlington Resources , a major oil producer based in Houston that had been acquired by ConocoPhillips . The day after the announcement Google's share price rose by 7%."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 12,
+    "paragraph": "In 2008, Google launched Knol , their own equivalent of Wikipedia, which failed four years later."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 13,
+    "paragraph": "Although Google was already deriving the vast majority of its income from advertising at the time of its 2004 IPO, it did not use any HTTP cookie -based web tracking until 2007. By 2006, Google's Ad revenue was already facing signs of decline, as \"a growing number of advertisers were refusing to buy display ads from Google.\" The Great Recession led Google to institute a hiring freeze."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 14,
+    "paragraph": "In 2007, Google agreed to buy DoubleClick for $3.1 billion, marking the start of its use of cookie-based tracking. Even with the purchase, Google only ended up with a 3% revenue in the second quarter of 2009, in the depth of the recession."
+  },
+  {
+    "section": "History",
+    "subsection": "2000s",
+    "paragraph_id": 15,
+    "paragraph": "Google initially separated the browsing habits collected from AD tracking from data collected by its other services by default. Google removed this last layer of protection in 2016, making its tracking personally-identifiable."
+  },
+  {
+    "section": "History",
+    "subsection": "2010s",
+    "paragraph_id": 0,
+    "paragraph": "In 2011, the company launched Google+ , its fourth foray into social networking, following Google Buzz , Google Friend Connect , and Orkut"
+  },
+  {
+    "section": "History",
+    "subsection": "2010s",
+    "paragraph_id": 1,
+    "paragraph": "As of November 2014, Google operated over 70 offices in more than 41 countries."
+  },
+  {
+    "section": "History",
+    "subsection": "2010s",
+    "paragraph_id": 2,
+    "paragraph": "In 2015, Google reorganized its interests as a holding company, Alphabet Inc. , with Google as its leading subsidiary. Google continued to serve as the umbrella for Alphabet's Internet interests. On September 1, 2017, Google Inc. announced its plans of restructuring as a limited liability company , Google LLC, as a wholly owned subsidiary of XXVI Holdings, Inc. , which is formed as a subsidiary of Alphabet Inc. to hold the equity of its other subsidiaries, including Google LLC and other bets."
+  },
+  {
+    "section": "History",
+    "subsection": "2010s",
+    "paragraph_id": 3,
+    "paragraph": "Between 2018 and 2019, tensions between the company's leadership and its workers escalated as staff protested company decisions on internal sexual harassment, Dragonfly , a censored Chinese search engine, and Project Maven , a military drone artificial intelligence, which had been seen as areas of revenue growth for the company. On 25 October 2018, The New York Times published an exposé, \"How Google Protected Andy Rubin , the 'Father of Android'\". The company subsequently announced that \"48 employees have been fired over the last two years\" for sexual misconduct. On 1 November 2018, Google employees staged a global walk-out to protest the company's handling of sexual harassment complaints, including the golden parachute exit of former executive Andy Rubin ; more than 20,000 employees and contractors participated. CEO Sundar Pichai was reported to be in support of the protests."
+  },
+  {
+    "section": "History",
+    "subsection": "2010s",
+    "paragraph_id": 4,
+    "paragraph": "On March 19, 2019, Google announced that it would enter the video game market, launching a cloud gaming platform called Google Stadia ."
+  },
+  {
+    "section": "History",
+    "subsection": "2010s",
+    "paragraph_id": 5,
+    "paragraph": "On June 3, 2019, the United States Department of Justice reported that it would investigate Google for antitrust violations. This led to the filing of an antitrust lawsuit in October 2020, on the grounds the company had abused a monopoly position in the search and search advertising markets."
+  },
+  {
+    "section": "History",
+    "subsection": "2010s",
+    "paragraph_id": 6,
+    "paragraph": "In December 2019, former PayPal chief operating officer Bill Ready became Google's new commerce chief. Ready's role will not be directly involved with Google Pay ."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 0,
+    "paragraph": "In April 2020, Google announced several cost-cutting measures due to the COVID-19 pandemic . Such measures included slowing down hiring for the remainder of 2020, except for a small number of strategic areas, recalibrating the focus and pace of investments in areas like data centers and machines, and non-business essential marketing and travel."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 1,
+    "paragraph": "Google and Apple collaborated on the development of smartphone-based contact tracing solutions to address the COVID-19 pandemic. Prominent examples of government initiatives in this field include Singapore's TraceTogether and Australia's COVID Safe apps. TraceTogether was notably the first national Bluetooth contact tracing app to be launched globally, debuting in March 2020."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 2,
+    "paragraph": "The 2020 Google services outages disrupted Google services: one in August that affected Google Drive among others, another in November affecting YouTube, and a third in December affecting the entire suite of Google applications. All three outages were resolved within hours."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 3,
+    "paragraph": "In January 2021, the Australian Government proposed legislation that would require Google and Facebook to pay media companies for the right to use their content. In response, Google threatened to close off access to its search engine in Australia."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 4,
+    "paragraph": "In March 2021, Google reportedly paid $20 million for Ubisoft ports on Google Stadia . Google spent \"tens of millions of dollars\" on getting major publishers such as Ubisoft and Take-Two to bring some of their biggest games to Stadia. [ citation needed ]"
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 5,
+    "paragraph": "In April 2021, The Wall Street Journal reported that Google ran a years-long program called 'Project Bernanke' that used data from past advertising bids to gain an advantage over competing ad services. This was revealed in documents concerning the antitrust lawsuit filed by ten US states against Google in December."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 6,
+    "paragraph": "In June 2023, Google stated it would remove Canadian news links from its services throughout the country due to legislation from the Canadian government that would require Google and other online platforms such as Facebook to pay for news articles being shown on their platforms."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 7,
+    "paragraph": "In September 2024, Google and its parent company Alphabet Inc. were fined 2.42 billion euros by the European Commission for an antitrust case surrounding Google's shopping service. The decision was later upheld by both the General Court and the European Court of Justice ."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 8,
+    "paragraph": "In October 2024, the U.S. Department of Justice formally proposed a range of structural and behavioral remedies against Google, including the potential break-up of the company. These proposals explored banning default search placement payments, regulating the use of artificial intelligence in search results, mandating licensing of Google’s search data to competitors, and requiring increased transparency in online ad pricing."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 9,
+    "paragraph": "In November 2024, the U.S. Department of Justice urged a federal court to impose significant changes on Google to address its monopoly in online search. The proposed measures included forcing Google to sell its Chrome browser, sharing data and search results with competitors, and implementing various other restrictions. The DoJ also sought to prohibit Google from re-entering the browser market for five years, selling its Android OS if needed, and halting investments in rival search engines or AI. It also pushed to end exclusive deals where Google paid device makers like Apple to set its search engine as the default. Google called these measures excessive and harmful for consumers, vowing to appeal and a trial was set for April 2025."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 10,
+    "paragraph": "In December 2024, Google responded with a counter‑proposal advocating for a narrower, three‑year ban on exclusive default search engine deals, including its long-standing arrangement with Apple. Rather than accepting divestitures of Chrome or Android, Google offered increased flexibility for browser developers and annual renegotiation of default search engine status. Privacy-focused competitors like DuckDuckGo criticized this as inadequate and insufficient to restore market competition. Both parties were expected to submit final remedy proposals ahead of the scheduled remedies trial in April 2025."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 11,
+    "paragraph": "In early February 2025, Google announced it was ending its targets for minority recruitment and reevaluating other diversity, equity, and inclusion efforts."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 12,
+    "paragraph": "In April 2025, the remedies trial commenced in Washington, D.C. before Judge Amit P. Mehta. The DOJ argued for substantial structural reforms and ongoing oversight, while Google maintained that such measures were excessive and would hinder innovation in the digital and AI sectors."
+  },
+  {
+    "section": "History",
+    "subsection": "2020s",
+    "paragraph_id": 13,
+    "paragraph": "In September 2025, Mehta ruled that Google would not be required to divest of Chrome or Android, but could no longer include search in exclusive contracts. Mehta also ruled that Google would be required to share certain search index and user interaction data with competitors."
+  }
+]

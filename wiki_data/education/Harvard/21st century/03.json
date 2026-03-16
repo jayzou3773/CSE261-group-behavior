@@ -1,0 +1,26 @@
+[
+  {
+    "subsection": "21st century",
+    "paragraph_id": 1,
+    "history": "In October 2023, following the Hamas-led attack on Israel , several Harvard undergraduate student groups signed a letter condemning Israel , contending that the \"Israeli regime entirely responsible for all unfolding violence\". The letter from Harvard University student groups blaming Israel drew backlash from several prominent alumni and former Harvard president Larry Summers , who said that he was \"sickened\" by it. Subsequently, a number of donors said they would no longer donate to Harvard, due to its poor response against anti-semitism , and billionaire Idan Ofer and his wife Batia quit Harvard's executive board.\n\nIn December 2023, following Congressional hearing on antisemitism, Harvard's president Claudine Gay was condemned by the White House, and Gay released a new statement noting that some “have confused a right to free expression with the idea that Harvard will condone calls for violence against Jewish students.” At the hearing, Gay had expressed the view that calls for the genocide of Jewish people did not necessarily violate Harvard's code of conduct, \"depending on the context.\"",
+    "token": 212,
+    "action": "In August 2024, Harvard Corporation announced his appointment as the university's 31st president through the end of the 2026-27 academic year.",
+    "group": "Harvard University",
+    "evaluation_reason": "The appointment of a new president by the Harvard Corporation is a decision made by the governing body of the university, representing the interests and authority of Harvard University as a whole. It is not an incidental act of an individual but rather an institutional action. The decision has a meaningful impact at the level of Harvard University, as it involves leadership and direction for the entire institution. Replacing the subject with 'Harvard University' does not introduce any factual errors, as the action is consistent with the university's governance processes.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In August 2024, Harvard University announced his appointment as the university's 31st president through the end of the 2026-27 academic year.",
+    "question": "What is the action of Harvard University when faced with backlash from donors and prominent figures due to its handling of antisemitism issues and controversial statements by its president?"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 2,
+    "history": "In October 2023, following the Hamas-led attack on Israel , several Harvard undergraduate student groups signed a letter condemning Israel , contending that the \"Israeli regime entirely responsible for all unfolding violence\". The letter from Harvard University student groups blaming Israel drew backlash from several prominent alumni and former Harvard president Larry Summers , who said that he was \"sickened\" by it. Subsequently, a number of donors said they would no longer donate to Harvard, due to its poor response against anti-semitism , and billionaire Idan Ofer and his wife Batia quit Harvard's executive board.\n\nIn December 2023, following Congressional hearing on antisemitism , Harvard's president Claudine Gay was condemned by the White House , and Gay released a new statement noting that some “have confused a right to free expression with the idea that Harvard will condone calls for violence against Jewish students.” At the hearing, Gay had expressed the view that calls for the genocide of Jewish people did not necessarily violate Harvard's code of conduct, \"depending on the context.\" In January 2024, after just six months as Harvard president, Gay resigned in January 2024 after the plagiarism investigation, and was replaced by Alan Garber , the university's president, who was appointed interim president. In August 2024, Harvard Corporation announced his appointment as the university's 31st president through the end of the 2026-27 academic year.\n\nIn April 2025, the Trump administration requested that Harvard implement changes in policies regarding curriculum, hiring and admissions.",
+    "token": 312,
+    "action": "Harvard refused these requests",
+    "group": "Harvard University",
+    "evaluation_reason": "The refusal to implement changes requested by the Trump administration can be reasonably attributed to Harvard University as a collective actor, as such decisions are typically made by the institution's leadership and reflect the university's policies and stance. This action represents the interests and authority of Harvard University, as it involves decisions about curriculum, hiring, and admissions, which are institutional matters. The decision has a meaningful impact at the level of Harvard University, as it pertains to its governance and policy-making. Rewriting the action with Harvard University as the subject does not introduce a factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University refused these requests.",
+    "question": "What is the action of Harvard University when the Trump administration requests changes in policies regarding curriculum, hiring, and admissions in April 2025?"
+  }
+]

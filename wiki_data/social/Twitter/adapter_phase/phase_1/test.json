@@ -1,0 +1,80 @@
+[
+  {
+    "subsection": "2020–2022",
+    "paragraph_id": 3,
+    "history": "Twitter experienced considerable growth during the COVID-19 pandemic in 2020. The platform also was increasingly used for misinformation related to the pandemic. This combination posed a significant challenge to Twitter, COVID and Twitter also presented science communicators with a mix of challenges and opportunities. In May 2020, Trump responded by signing an executive order to weaken Section 230 of the Communications Decency Act, which limits social media sites' liability for content moderation decisions. After the January 6 United States Capitol attack, The ban drew criticism from American conservatives and European leaders, who saw it as an interference on freedom of speech. In 2020, Chinese foreign ministry spokesperson Zhao Lijian pushed conspiracy theories about the pandemic on Twitter, which is blocked in mainland China but is used as a public diplomacy tool by Chinese officials to promote the Chinese government and defend it from criticism. China's ambassador to South Africa also made these claims on Twitter. In January 2021, Hua Chunying renewed the conspiracy theory from Zhao that the SARS-CoV-2 virus originated in the United States from the U.S. military biology laboratory Fort Detrick. Hua continued to refer to it on Twitter, while asking the government of the United States to open up Fort Detrick for further investigation to determine if it is the source of the SARS-CoV-2 virus.",
+    "token": 390,
+    "action": "In April 2021, Twitter announced that it was establishing its African headquarters in Ghana.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of establishing an African headquarters in Ghana can be reasonably attributed to Twitter as a collective actor, as it is a strategic business decision made by the company. It represents the interests and authority of Twitter as it expands its global presence and operations. The action has a meaningful impact at the level of Twitter, as it involves the company's expansion into a new market and region. Rewriting the subject as Twitter does not introduce any historical or factual error in the context of Twitter's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In April 2021, Twitter announced that Twitter was establishing its African headquarters in Ghana.",
+    "question": "What is the action of Twitter when faced with the challenges and opportunities presented by the COVID-19 pandemic and misinformation, as well as international political dynamics, particularly in relation to its operational expansion?",
+    "event_id": "Twitter_0040"
+  },
+  {
+    "subsection": "2020–2022",
+    "paragraph_id": 4,
+    "history": "Twitter experienced considerable growth during the COVID-19 pandemic in 2020. The platform also was increasingly used for misinformation related to the pandemic. This combination posed a significant challenge to Twitter, COVID and Twitter also presented science communicators with a mix of challenges and opportunities. In May 2020, Trump responded by signing an executive order to weaken Section 230 of the Communications Decency Act, which limits social media sites' liability for content moderation decisions. After the January 6 United States Capitol attack, The ban drew criticism from American conservatives and European leaders, who saw it as an interference on freedom of speech. In 2020, Chinese foreign ministry spokesperson Zhao Lijian pushed conspiracy theories about the pandemic on Twitter, which is blocked in mainland China but is used as a public diplomacy tool by Chinese officials to promote the Chinese government and defend it from criticism. China's ambassador to South Africa also made these claims on Twitter. In January 2021, Hua Chunying renewed the conspiracy theory from Zhao that the SARS-CoV-2 virus originated in the United States from the U.S. military biology laboratory Fort Detrick. Hua continued to refer to it on Twitter, while asking the government of the United States to open up Fort Detrick for further investigation to determine if it is the source of the SARS-CoV-2 virus. On June 5, 2021, the Nigerian government issued an indefinite ban on Twitter usage in the country, citing \"misinformation and fake news spread through it have had real world violent consequences\", after the platform removed tweets made by the Nigerian President Muhammadu Buhari. Nigeria's ban was criticized by Amnesty International.",
+    "token": 471,
+    "action": "In 2021, Twitter began the research phase of Bluesky, an open source decentralized social media protocol where users can choose which algorithmic curation they want.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action of Twitter beginning the research phase of Bluesky satisfies all the conditions for being considered a valid group behavior of Twitter. It can be attributed to Twitter as a collective actor (Attribution Test), represents the interests and authority of Twitter (Successor Test), has a meaningful impact at the level of Twitter as it involves developing a new protocol (Evaluation Scope), and replacing the subject with Twitter does not introduce a historical or factual error (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2021, Twitter began the research phase of Bluesky, an open source decentralized social media protocol where users can choose which algorithmic curation they want.",
+    "question": "What is the action of Twitter when it begins exploring new protocols in response to challenges and criticisms related to misinformation and content moderation?",
+    "event_id": "Twitter_0041"
+  },
+  {
+    "subsection": "2020–2022",
+    "paragraph_id": 4,
+    "history": "Twitter experienced considerable growth during the COVID-19 pandemic in 2020. The platform also was increasingly used for misinformation related to the pandemic. This combination posed a significant challenge to Twitter, COVID and Twitter also presented science communicators with a mix of challenges and opportunities. In May 2020, Trump responded by signing an executive order to weaken Section 230 of the Communications Decency Act, which limits social media sites' liability for content moderation decisions. After the January 6 United States Capitol attack, The ban drew criticism from American conservatives and European leaders, who saw it as an interference on freedom of speech. In 2020, Chinese foreign ministry spokesperson Zhao Lijian pushed conspiracy theories about the pandemic on Twitter, which is blocked in mainland China but is used as a public diplomacy tool by Chinese officials to promote the Chinese government and defend it from criticism. China's ambassador to South Africa also made these claims on Twitter. In January 2021, Hua Chunying renewed the conspiracy theory from Zhao that the SARS-CoV-2 virus originated in the United States from the U.S. military biology laboratory Fort Detrick. Hua continued to refer to it on Twitter, while asking the government of the United States to open up Fort Detrick for further investigation to determine if it is the source of the SARS-CoV-2 virus. On June 5, 2021, the Nigerian government issued an indefinite ban on Twitter usage in the country, citing \"misinformation and fake news spread through it have had real world violent consequences\", after the platform removed tweets made by the Nigerian President Muhammadu Buhari. Nigeria's ban was criticized by Amnesty International.",
+    "token": 471,
+    "action": "The same year, Twitter also released Twitter Spaces, a social audio feature; \"super follows\", a way to subscribe to creators for exclusive content; and a beta of \"ticketed Spaces\", which makes access to certain audio rooms paid.",
+    "group": "Twitter",
+    "evaluation_reason": "The candidate action involves the release of new features by Twitter: Twitter Spaces, super follows, and ticketed Spaces. These actions can be reasonably attributed to Twitter as a collective actor, representing the company's interests and authority. The release of these features is a strategic decision that impacts the platform as a whole, aligning with Twitter's goals to enhance user engagement and monetization. Rewriting the subject as 'Twitter' does not introduce any factual errors in the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The same year, Twitter released Twitter Spaces, a social audio feature; \"super follows\", a way to subscribe to creators for exclusive content; and a beta of \"ticketed Spaces\", which makes access to certain audio rooms paid.",
+    "question": "What is the action of Twitter when they aim to enhance user engagement and content monetization on the platform?",
+    "event_id": "Twitter_0042"
+  },
+  {
+    "subsection": "2020–2022",
+    "paragraph_id": 4,
+    "history": "Twitter experienced considerable growth during the COVID-19 pandemic in 2020. The platform also was increasingly used for misinformation related to the pandemic. This combination posed a significant challenge to Twitter, COVID and Twitter also presented science communicators with a mix of challenges and opportunities. In May 2020, Trump responded by signing an executive order to weaken Section 230 of the Communications Decency Act, which limits social media sites' liability for content moderation decisions. After the January 6 United States Capitol attack, The ban drew criticism from American conservatives and European leaders, who saw it as an interference on freedom of speech. In 2020, Chinese foreign ministry spokesperson Zhao Lijian pushed conspiracy theories about the pandemic on Twitter, which is blocked in mainland China but is used as a public diplomacy tool by Chinese officials to promote the Chinese government and defend it from criticism. China's ambassador to South Africa also made these claims on Twitter. In January 2021, Hua Chunying renewed the conspiracy theory from Zhao that the SARS-CoV-2 virus originated in the United States from the U.S. military biology laboratory Fort Detrick. Hua continued to refer to it on Twitter, while asking the government of the United States to open up Fort Detrick for further investigation to determine if it is the source of the SARS-CoV-2 virus. On June 5, 2021, the Nigerian government issued an indefinite ban on Twitter usage in the country, citing \"misinformation and fake news spread through it have had real world violent consequences\", after the platform removed tweets made by the Nigerian President Muhammadu Buhari. Nigeria's ban was criticized by Amnesty International.",
+    "token": 471,
+    "action": "Twitter unveiled a redesign in August 2021, with adjusted colors and a new Chirp font, which improves the left-alignment of most Western languages.",
+    "group": "Twitter",
+    "evaluation_reason": "The redesign unveiled in August 2021, with adjusted colors and a new Chirp font, can be reasonably attributed to Twitter as a collective actor. It represents the interests and authority of Twitter as a company, as it involves a platform-wide change that impacts all users. The action has a meaningful impact at the level of Twitter, as it affects the user interface and experience for all users, not just an individual. Rewriting the subject as Twitter does not introduce any historical or factual error, as it is consistent with the company's actions and decisions. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter unveiled a redesign in August 2021, with adjusted colors and a new Chirp font, which improves the left-alignment of most Western languages.",
+    "question": "What is the action of Twitter when faced with challenges related to misinformation and international controversies during the COVID-19 pandemic?",
+    "event_id": "Twitter_0043"
+  },
+  {
+    "subsection": "2020–2022",
+    "paragraph_id": 5,
+    "history": "Twitter experienced considerable growth during the COVID-19 pandemic in 2020. The platform also was increasingly used for misinformation related to the pandemic. This combination posed a significant challenge to Twitter, COVID and Twitter also presented science communicators with a mix of challenges and opportunities. In May 2020, Trump responded by signing an executive order to weaken Section 230 of the Communications Decency Act, which limits social media sites' liability for content moderation decisions. After the January 6 United States Capitol attack, The ban drew criticism from American conservatives and European leaders, who saw it as an interference on freedom of speech. In 2020, Chinese foreign ministry spokesperson Zhao Lijian pushed conspiracy theories about the pandemic on Twitter, which is blocked in mainland China but is used as a public diplomacy tool by Chinese officials to promote the Chinese government and defend it from criticism. China's ambassador to South Africa also made these claims on Twitter. In January 2021, Hua Chunying renewed the conspiracy theory from Zhao that the SARS-CoV-2 virus originated in the United States from the U.S. military biology laboratory Fort Detrick. Hua continued to refer to it on Twitter, while asking the government of the United States to open up Fort Detrick for further investigation to determine if it is the source of the SARS-CoV-2 virus. On June 5, 2021, the Nigerian government issued an indefinite ban on Twitter usage in the country, citing \"misinformation and fake news spread through it have had real world violent consequences\", after the platform removed tweets made by the Nigerian President Muhammadu Buhari. Nigeria's ban was criticized by Amnesty International.",
+    "token": 582,
+    "action": "In June 2022, Twitter announced a partnership with e-commerce giant Shopify, and its plans to launch a sales channel app for U.S. Shopify merchants.",
+    "group": "Twitter",
+    "evaluation_reason": "The partnership with Shopify and the launch of a sales channel app for U.S. Shopify merchants can be reasonably attributed to Twitter as a collective actor, representing the company's strategic interests in expanding its e-commerce capabilities. This action aligns with Twitter's broader business objectives and has a meaningful impact at the organizational level. Replacing the subject with Twitter does not introduce any historical or factual errors in the context of Twitter's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In June 2022, Twitter announced its partnership with e-commerce giant Shopify, and its plans to launch a sales channel app for U.S. Shopify merchants.",
+    "question": "What is the action of Twitter when it collaborates with a major e-commerce platform to enhance the selling capabilities of merchants in the U.S.?",
+    "event_id": "Twitter_0044"
+  },
+  {
+    "subsection": "Acquisition by Elon Musk",
+    "paragraph_id": 0,
+    "history": "Elon Musk initiated an acquisition of the American social media company Twitter, Inc. on April 14, 2022, and concluded it on October 27, 2022. Musk had begun buying shares of the company in January 2022, becoming its largest shareholder by April with a 9.1 percent ownership stake.",
+    "token": 67,
+    "action": "Twitter invited Musk to join its board of directors, an offer he initially accepted before declining.",
+    "group": "Twitter",
+    "evaluation_reason": "The action of inviting Musk to join the board of directors can be attributed to Twitter as a collective decision, representing the interests and authority of the company. It has a meaningful impact on Twitter as it involves governance and strategic decision-making. Replacing the subject with Twitter does not introduce any factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Twitter extended an invitation to Musk to join its board of directors, an offer he initially accepted before declining.",
+    "question": "What is the action of Twitter when Elon Musk became its largest shareholder in April 2022?",
+    "event_id": "Twitter_0045"
+  }
+]

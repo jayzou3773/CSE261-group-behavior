@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 122)",
+    "chunk_size": 122,
+    "train": 122,
+    "test": 0,
+    "phase_name": "The_Rolling_Stones phase 0"
+  },
+  "phase_1": {
+    "data_range": "[122, 140)",
+    "chunk_size": 18,
+    "train": 122,
+    "test": 18,
+    "phase_name": "The_Rolling_Stones phase 1"
+  },
+  "phase_2": {
+    "data_range": "[140, 158)",
+    "chunk_size": 18,
+    "train": 140,
+    "test": 18,
+    "phase_name": "The_Rolling_Stones phase 2"
+  },
+  "phase_3": {
+    "data_range": "[158, 175)",
+    "chunk_size": 17,
+    "train": 158,
+    "test": 17,
+    "phase_name": "The_Rolling_Stones phase 3"
+  }
+}

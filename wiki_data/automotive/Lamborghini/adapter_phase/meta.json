@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 84)",
+    "chunk_size": 84,
+    "train": 84,
+    "test": 0,
+    "phase_name": "Lamborghini phase 0"
+  },
+  "phase_1": {
+    "data_range": "[84, 97)",
+    "chunk_size": 13,
+    "train": 84,
+    "test": 13,
+    "phase_name": "Lamborghini phase 1"
+  },
+  "phase_2": {
+    "data_range": "[97, 109)",
+    "chunk_size": 12,
+    "train": 97,
+    "test": 12,
+    "phase_name": "Lamborghini phase 2"
+  },
+  "phase_3": {
+    "data_range": "[109, 121)",
+    "chunk_size": 12,
+    "train": 109,
+    "test": 12,
+    "phase_name": "Lamborghini phase 3"
+  }
+}

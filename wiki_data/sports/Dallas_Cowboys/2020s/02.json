@@ -1,0 +1,145 @@
+[
+  {
+    "subsection": "2020",
+    "paragraph_id": 0,
+    "history": "After the Cowboys chose not to renew Jason Garrett's contract, the Cowboys hired former Packers head coach and Super Bowl champion Mike McCarthy to replace Garrett.",
+    "token": 30,
+    "action": "The Cowboys started off with a tough first quarter, losing to teams who would later on make the playoffs that year.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The candidate action of starting off with a tough first quarter and losing to playoff-bound teams can be reasonably attributed to the Dallas Cowboys as a collective actor, as it reflects the team's performance as a whole. It represents the interests and capacity of the Cowboys since it pertains to their competitive performance. The action has a meaningful impact on the Cowboys as it affects their season record and standing. Rewriting the subject as 'Dallas Cowboys' does not introduce a factual error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys started off with a tough first quarter, losing to teams who would later on make the playoffs that year."
+  },
+  {
+    "subsection": "2020",
+    "paragraph_id": 0,
+    "history": "After the Cowboys chose not to renew Jason Garrett's contract, the Cowboys hired former Packers head coach and Super Bowl champion Mike McCarthy to replace Garrett.",
+    "token": 30,
+    "action": "Their only victory in their first four games was a game against the Atlanta Falcons in which they trailed 20–0, 26–7, 29–10, and 39–24 at different points throughout the game, but recovered an onside kick and kicked a game-winning field goal to win 40–39.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The candidate action of winning the game against the Atlanta Falcons can be attributed to the Dallas Cowboys as a collective team effort, satisfying the Attribution Test. The comeback victory represents the interests and capacity of the team, aligning with the Successor Test. The victory has a meaningful impact on the team's performance and season record, meeting the Evaluation Scope. Rewriting the action with the subject as Dallas Cowboys does not introduce any historical or factual errors, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys' only victory in their first four games was a game against the Atlanta Falcons in which they trailed 20–0, 26–7, 29–10, and 39–24 at different points throughout the game, but recovered an onside kick and kicked a game-winning field goal to win 40–39."
+  },
+  {
+    "subsection": "2020",
+    "paragraph_id": 0,
+    "history": "After the Cowboys chose not to renew Jason Garrett's contract, the Cowboys hired former Packers head coach and Super Bowl champion Mike McCarthy to replace Garrett.    Despite the Cowboys beating the New York Giants 37–34, quarterback Dak Prescott suffered a season-ending ankle injury.",
+    "token": 54,
+    "action": "The Cowboys would lose six of their next seven games, with their only victory during that span being an upset over the Minnesota Vikings.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The candidate action describes the performance of the Dallas Cowboys as a team, specifically their losing streak and a single victory over the Minnesota Vikings. This performance can be attributed to the team as a collective actor, represents the interests and capacity of the team, has a meaningful impact at the team level, and does not introduce any factual errors when the subject is rewritten as Dallas Cowboys.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Dallas Cowboys would lose six of their next seven games, with their only victory during that span being an upset over the Minnesota Vikings."
+  },
+  {
+    "subsection": "2020",
+    "paragraph_id": 0,
+    "history": "After the Cowboys chose not to renew Jason Garrett's contract, the Cowboys hired former Packers head coach and Super Bowl champion Mike McCarthy to replace Garrett.    Despite the Cowboys beating the New York Giants 37–34, quarterback Dak Prescott suffered a season-ending ankle injury.",
+    "token": 54,
+    "action": "The Cowboys then won three straight to put them at 6–9 and contending for the division title.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The candidate action of winning three straight games can be attributed to the Dallas Cowboys as a collective team effort, representing the interests and capacity of the team, and has a meaningful impact on the team's standing in the division. Rewriting the subject as 'Dallas Cowboys' does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Dallas Cowboys then won three straight to put them at 6–9 and contending for the division title."
+  },
+  {
+    "subsection": "2020",
+    "paragraph_id": 0,
+    "history": "After the Cowboys chose not to renew Jason Garrett's contract, the Cowboys hired former Packers head coach and Super Bowl champion Mike McCarthy to replace Garrett.    Despite the Cowboys beating the New York Giants 37–34, quarterback Dak Prescott suffered a season-ending ankle injury.",
+    "token": 54,
+    "action": "However, they lost Week 17 to the Giants, which eliminated them from playoff contention for the second straight year.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The action of losing Week 17 to the Giants can be reasonably attributed to the Dallas Cowboys as a collective team effort, not just an individual. It represents the interests and capacity of the team as it affected their playoff contention, and it has a meaningful impact on the team level. Rewriting the subject as 'Dallas Cowboys' does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "However, the Dallas Cowboys lost Week 17 to the Giants, which eliminated them from playoff contention for the second straight year."
+  },
+  {
+    "subsection": "2021",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "With Dak Prescott back healthy and an improved defense, and a 12–5 record, Dallas returned to the playoffs and won the NFC East for the first time in three years and earned the #3 seed of the playoffs.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The action of winning the NFC East and earning the #3 seed in the playoffs is a collective achievement of the Dallas Cowboys as a team. It can be attributed to the team as a whole, represents the interests and authority of the organization, has a meaningful impact on the team level, and does not introduce any factual error when attributed to the Dallas Cowboys.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "With Dak Prescott back healthy and an improved defense, and a 12–5 record, the Dallas Cowboys returned to the playoffs and won the NFC East for the first time in three years and earned the #3 seed of the playoffs."
+  },
+  {
+    "subsection": "2022",
+    "paragraph_id": 0,
+    "history": "The Cowboys started out with a 3–1 record, however Dak Prescott injured his hand during a 19–3 loss to the Tampa Bay Buccaneers in week 1 and was expected to miss 6 to 8 weeks.",
+    "token": 47,
+    "action": "Backup Cooper Rush didn't disappoint and won four of his five starts.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "Cooper Rush's performance as a backup quarterback can be attributed to the Dallas Cowboys as a collective actor since it involves team strategy and management decisions. His success represents the interests and capacity of the Cowboys, as they rely on him to maintain their performance in Prescott's absence. The impact of his performance is significant at the team level, affecting their standings and season outcomes. Rewriting the action as 'Dallas Cowboys won four of their five starts with a backup quarterback' does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys didn't disappoint and won four of their five starts."
+  },
+  {
+    "subsection": "2022",
+    "paragraph_id": 0,
+    "history": "The Cowboys started out with a 3–1 record, however Dak Prescott injured his hand during a 19–3 loss to the Tampa Bay Buccaneers in week 1 and was expected to miss 6 to 8 weeks.",
+    "token": 47,
+    "action": "With Prescott back, the Cowboys maintained the same 12–5 record from last season.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The candidate action of maintaining the same 12–5 record from last season can be attributed to the Dallas Cowboys as a collective team effort, not just an individual. This action represents the team's performance and success, which aligns with the interests and authority of the Dallas Cowboys. It has a meaningful impact on the team as a whole, reflecting their competitive standing in the league. Rewriting the subject as 'Dallas Cowboys' does not introduce any historical or factual error, as it accurately describes the team's performance for the season.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "With Dallas Cowboys back, the Cowboys maintained the same 12–5 record from last season."
+  },
+  {
+    "subsection": "2022",
+    "paragraph_id": 0,
+    "history": "The Cowboys started out with a 3–1 record, however Dak Prescott injured his hand during a 19–3 loss to the Tampa Bay Buccaneers in week 1 and was expected to miss 6 to 8 weeks.   To begin the postseason, they met the Tampa Bay Buccaneers, who defeated them in Week 1.",
+    "token": 69,
+    "action": "The Cowboys got revenge, defeating the Buccaneers, 31–14 in what would be Tom Brady's final NFL game.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The action of defeating the Buccaneers in the postseason can be attributed to the Dallas Cowboys as a team effort, representing the interests and capacity of the team as a whole. It had a meaningful impact on the team's postseason success and does not introduce any factual errors when considered as part of the team's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys got revenge, defeating the Buccaneers, 31–14 in what would be Tom Brady's final NFL game."
+  },
+  {
+    "subsection": "2023",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "The Cowboys had a best 8–0 record at home and they would go on to finish at 12–5 and win the NFC East and the #2 seed of the playoffs.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The action of having a best 8–0 record at home and finishing 12–5 to win the NFC East and the #2 seed of the playoffs can be reasonably attributed to the Dallas Cowboys as a collective team effort. It represents the interests and capacity of the team as a whole, rather than an individual. The action has a meaningful impact on the Dallas Cowboys' season performance and standings. Rewriting the subject as 'Dallas Cowboys' does not introduce any factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys had a best 8–0 record at home and they would go on to finish at 12–5 and win the NFC East and the #2 seed of the playoffs."
+  },
+  {
+    "subsection": "2023",
+    "paragraph_id": 0,
+    "history": "They became very heavy Super Bowl favorites, however, things took a turn for the worse as the Cowboys season would come to an abrupt end as they would lose to the 7th-seeded Green Bay Packers 48–32.",
+    "token": 46,
+    "action": "They would trail by 32 points at one point in the 4th quarter, they could not rally back.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The candidate action of trailing by 32 points in the 4th quarter and failing to rally back can be attributed to the Dallas Cowboys as a collective team performance. It represents the collective outcome of the team's efforts and strategies during the game, not just an individual act. This action has a meaningful impact on the team's performance and season outcome. Rewriting the subject as 'Dallas Cowboys' does not introduce a factual error, as it accurately reflects the team's performance in the game.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys would trail by 32 points at one point in the 4th quarter, they could not rally back."
+  },
+  {
+    "subsection": "2024",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "The Cowboys after a 3–2 start suffered a five game losing streak for the first time since 2015.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The five-game losing streak is a performance outcome that can be attributed to the Dallas Cowboys as a team, not to any individual player or coach. It reflects the collective performance and strategy of the team, satisfying the Attribution Test. The losing streak represents the interests and capacity of the team as it affects their standing and performance in the league, thus passing the Successor Test. The impact of the losing streak is at the team level, affecting their season record and potential playoff chances, meeting the Evaluation Scope. Replacing the subject with 'Dallas Cowboys' does not introduce any factual error, passing the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys, after a 3–2 start, suffered a five-game losing streak for the first time since 2015."
+  },
+  {
+    "subsection": "2024",
+    "paragraph_id": 0,
+    "history": "After a Week 9 loss to the Atlanta Falcons, quarterback Dak Prescott suffered a hamstring injury and missed the rest of the game. It was later revealed that he suffered a partial tendon avulsion that would force him to miss the rest of the season as he would undergo surgery in the process.",
+    "token": 59,
+    "action": "The Cowboys would not only miss the playoffs, they would also suffer their first losing season since 2020 as they finished at 7–10.",
+    "group": "Dallas Cowboys",
+    "evaluation_reason": "The candidate action of missing the playoffs and having a losing season can be attributed to the Dallas Cowboys as a collective result of the team's performance, not just Dak Prescott's injury. The action represents the interests and outcomes of the team as a whole, has a meaningful impact on the team's record and season, and does not introduce a factual error when attributed to the Dallas Cowboys.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Dallas Cowboys would not only miss the playoffs, they would also suffer their first losing season since 2020 as they finished at 7–10."
+  }
+]

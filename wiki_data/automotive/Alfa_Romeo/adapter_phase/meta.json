@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 133)",
+    "chunk_size": 133,
+    "train": 133,
+    "test": 0,
+    "phase_name": "Alfa_Romeo phase 0"
+  },
+  "phase_1": {
+    "data_range": "[133, 153)",
+    "chunk_size": 20,
+    "train": 133,
+    "test": 20,
+    "phase_name": "Alfa_Romeo phase 1"
+  },
+  "phase_2": {
+    "data_range": "[153, 172)",
+    "chunk_size": 19,
+    "train": 153,
+    "test": 19,
+    "phase_name": "Alfa_Romeo phase 2"
+  },
+  "phase_3": {
+    "data_range": "[172, 191)",
+    "chunk_size": 19,
+    "train": 172,
+    "test": 19,
+    "phase_name": "Alfa_Romeo phase 3"
+  }
+}

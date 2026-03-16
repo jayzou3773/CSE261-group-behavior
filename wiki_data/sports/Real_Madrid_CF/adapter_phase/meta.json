@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 76)",
+    "chunk_size": 76,
+    "train": 76,
+    "test": 0,
+    "phase_name": "Real_Madrid_CF phase 0"
+  },
+  "phase_1": {
+    "data_range": "[76, 87)",
+    "chunk_size": 11,
+    "train": 76,
+    "test": 11,
+    "phase_name": "Real_Madrid_CF phase 1"
+  },
+  "phase_2": {
+    "data_range": "[87, 98)",
+    "chunk_size": 11,
+    "train": 87,
+    "test": 11,
+    "phase_name": "Real_Madrid_CF phase 2"
+  },
+  "phase_3": {
+    "data_range": "[98, 109)",
+    "chunk_size": 11,
+    "train": 98,
+    "test": 11,
+    "phase_name": "Real_Madrid_CF phase 3"
+  }
+}

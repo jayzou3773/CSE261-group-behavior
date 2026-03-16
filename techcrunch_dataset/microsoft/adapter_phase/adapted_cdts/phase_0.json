@@ -1,0 +1,75 @@
+{
+  "statements": [
+    "Microsoft aligns financial strategies with long-term business goals.",
+    "Microsoft adjusts strategies to address market dynamics and regulatory issues.",
+    "Microsoft adapts its partnerships and agreements to maintain strategic relationships in the AI industry.",
+    "Microsoft expands its AI capabilities and infrastructure to maintain leadership in AI-driven applications.",
+    "Microsoft integrates AI more deeply into its software and services, such as through the integration of models like DeepSeek's R1 into Azure AI Foundry.",
+    "Microsoft takes measures to protect its services from unauthorized access and security breaches."
+  ],
+  "gates": [
+    "Is Microsoft facing environmental challenges that could prompt investment in carbon offset initiatives?",
+    "Is there a need for Microsoft to enhance its technological infrastructure through partnerships?",
+    "Is there a focus on AI advancements that might lead to expanding data center capabilities?",
+    "Are competitive pressures in the tech industry influencing Microsoft's actions?",
+    "Is there a trend towards forming partnerships with AI developers?",
+    "Are community or environmental concerns prompting Microsoft to focus on sustainable practices?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Microsoft prioritizes carbon offsetting to meet environmental goals.",
+        "Microsoft signed a 25-year deal to buy over 7 million tons of carbon credits from Chestnut Carbon."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft engages in strategic partnerships to boost technological capabilities.",
+        "Microsoft signs agreements with AI developers to secure preferential access to new technologies.",
+        "Microsoft forms partnerships with AI developers to access cutting-edge AI technologies.",
+        "Microsoft signed a new agreement with OpenAI that gives it 'right of first refusal' on new OpenAI cloud computing capacity."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft invests in AI and cloud technologies to maintain competitiveness.",
+        "Microsoft integrates advanced AI models into its cloud platform to enhance service offerings.",
+        "Microsoft earmarked $80 billion in fiscal 2025 to build data centers designed for AI workloads.",
+        "Microsoft is focusing on enhancing its AI capabilities and infrastructure."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft enhances products with AI features to stay competitive.",
+        "Microsoft hires AI leaders to strengthen its competitive position in the AI sector.",
+        "Microsoft intensifies competition with rivals like Google and Amazon in the AI sector.",
+        "Microsoft launched a pay-as-you-go plan for its AI-powered productivity features for Microsoft 365."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft expands AI capabilities across platforms to improve user experience.",
+        "Microsoft forms partnerships with AI developers to access cutting-edge AI technologies.",
+        "Microsoft announced a series of artificial intelligence partnerships across India's core sectors.",
+        "Microsoft partnered with OpenAI."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Microsoft adopts community-focused approaches in response to external pressures."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

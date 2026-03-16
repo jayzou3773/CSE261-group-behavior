@@ -1,0 +1,34 @@
+{
+  "statements": [
+    "Google frequently innovates and expands its capabilities to maintain competitiveness.",
+    "Google consistently updates its features to improve security and user experience.",
+    "Google integrates AI to provide personalized and interactive user experiences.",
+    "Google updates its AI models and features to align with market trends.",
+    "Google prioritizes strategic positioning in competitive markets.",
+    "Google enhances its Android operating system and design language to improve user experience and customization.",
+    "Google focuses on improving accessibility and security across its platforms.",
+    "Google integrates AI capabilities across its products, such as Chrome and Workspace, to enhance user experience and productivity.",
+    "Google responds to competitive pressure by enhancing its AI offerings, such as Gemini and AI Mode.",
+    "Google invests in renewable and alternative energy sources to support the growing computational demands of AI.",
+    "Google collaborates with energy providers to secure sustainable power for its operations.",
+    "Google launches AI models like Gemma and Gemini to compete with other AI open model families.",
+    "Google enhances its AI offerings to improve search capabilities and user interaction.",
+    "Google faces scrutiny over AI safety practices and commits to high standards of AI safety testing and reporting.",
+    "Google is involved in antitrust court cases over its dominance in search and ads.",
+    "Google agreed to pay settlements in response to privacy lawsuits.",
+    "Google expands its AI-based services like NotebookLM to mobile platforms to enhance accessibility and user engagement.",
+    "Google regularly updates its AI products, adding new features and expanding language support to reach a broader audience."
+  ],
+  "gates": [
+    "Is Google involved in partnerships or collaborations to enhance its AI capabilities?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Google forms strategic partnerships to leverage expertise in AI development."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

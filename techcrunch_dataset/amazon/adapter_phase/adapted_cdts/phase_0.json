@@ -1,0 +1,97 @@
+{
+  "statements": [
+    "Amazon expands its infrastructure to support technological needs and market growth.",
+    "Amazon integrates complementary technologies to strengthen its products and services.",
+    "Amazon leverages technology and AI to improve operational efficiency and customer satisfaction.",
+    "Amazon enhances its AI capabilities to remain competitive in the generative AI market.",
+    "Amazon focuses on improving user experience through AI integration."
+  ],
+  "gates": [
+    "Is there a significant increase in demand for cloud services or AI technology that might influence Amazon's next action?",
+    "Are there competitive pressures or existing investments from other tech companies that might trigger Amazon's next action?",
+    "Is Amazon exploring new technologies or innovations that might enhance delivery operations?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Amazon invests in regions with growing demand for cloud and AI services.",
+        "Amazon invests in renewable energy projects to support its infrastructure expansion.",
+        "Amazon buys more renewable power than any other company to support its sustainability goals."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "Amazon actively integrates AI capabilities to improve user engagement.",
+        "Amazon invests in AI infrastructure to strengthen its technological capabilities.",
+        "Amazon enhances its product offerings to remain competitive in the generative AI market.",
+        "Amazon evaluates and discontinues underperforming services to align with market demands.",
+        "Amazon adjusts pricing strategies to remain competitive with market leaders.",
+        "Amazon plans to release a next-gen, AI-powered Alexa experience.",
+        "Amazon launches new AI-powered services like Alexa+ to attract more users.",
+        "Amazon integrates grocery shopping capabilities into its Alexa+ service.",
+        "Amazon discontinues services that do not meet performance expectations, such as its app store on Android and Chime service."
+      ],
+      "gates": [
+        "Are there existing partnerships or opportunities for collaboration that could trigger Amazon's next action?",
+        "Is there a regulatory or environmental challenge that might necessitate Amazon's next action?",
+        "Does the scene involve Amazon addressing competitive pressures in the AI market?",
+        "Is there a focus on improving user experience through AI integration?",
+        "Does the scene highlight Amazon's efforts to support third-party sellers with AI tools?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "Amazon collaborates with other companies to integrate its technology into new products."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon might focus on enhancing its infrastructure to meet regulatory demands.",
+            "Amazon joins initiatives to improve the credibility of voluntary carbon markets.",
+            "Amazon restructures departments to align with regulatory and market changes.",
+            "Amazon eliminates roles in departments such as Communications and Sustainability to streamline operations."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon frequently introduces new AI-driven services to expand its market presence.",
+            "Amazon plans to release a next-gen, AI-powered Alexa experience."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon introduces AI-driven tools to optimize business operations.",
+            "Amazon plans to introduce an upgraded Alexa experience designed to make interactions more natural and intuitive.",
+            "Amazon integrates grocery shopping capabilities into its Alexa+ service."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "Amazon develops AI models to stay competitive in the AI landscape.",
+            "Amazon supports third-party sellers with AI tools to enhance their market competitiveness."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "Amazon explores innovations to enhance delivery efficiency and safety.",
+        "Amazon suspends drone deliveries in regions facing operational challenges."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

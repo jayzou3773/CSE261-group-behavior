@@ -1,0 +1,122 @@
+[
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The formation of the club in 1900 is a foundational event that can be attributed to FC Bayern Munich as a collective actor. It represents the interests and authority of the club, has a meaningful impact on the club's history, and does not introduce a factual error when FC Bayern Munich is considered the subject.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany.",
+    "question": "What is the action of FC Bayern Munich when a group of football enthusiasts seeks to distance themselves from the influence of gymnasts within their original club?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The statement 'Bayern was a strong local side but failed to have much of an impact beyond that' can be attributed to FC Bayern Munich as a collective actor, satisfying the Attribution Test. It represents the interests and capacity of the club, satisfying the Successor Test. The action has a meaningful impact at the level of the club, satisfying the Evaluation Scope. Rewriting the subject as 'FC Bayern Munich' does not introduce a factual error, satisfying the Factual Consistency Test. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Almost from the start, FC Bayern Munich was a strong local side but failed to have much of an impact beyond that.",
+    "question": "What is the action of FC Bayern Munich when they aim to improve their impact beyond being a strong local side?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 1,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers.",
+    "token": 101,
+    "action": "In 1906, they negotiated a union with Münchner Sport Club.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The action of negotiating a union with Münchner Sport Club in 1906 can be attributed to FC Bayern Munich as a collective decision, representing the club's interests to improve facilities and resources. This action was institutionalized as part of the club's history, impacting the club as a whole and aligning with its strategic goals at the time. Replacing the subject with FC Bayern Munich does not introduce any historical errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1906, FC Bayern Munich negotiated a union with Münchner Sport Club.",
+    "question": "What is the action of FC Bayern Munich when they seek to improve their financial situation and access better facilities?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 1,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers.",
+    "token": 101,
+    "action": "As part of the arrangement, the footballers gave up black as one of their team colours and adopted the red and white of their new partners, which they wear to this day.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The action of adopting red and white as team colors can be reasonably attributed to FC Bayern Munich as a collective decision, represents the interests of the club, has a meaningful impact on the club's identity, and does not introduce a historical error when attributed to FC Bayern Munich.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "As part of the arrangement, FC Bayern Munich gave up black as one of their team colours and adopted the red and white of their new partners, which they wear to this day.",
+    "question": "What is the action of FC Bayern Munich when they entered into mergers with other clubs for financial reasons and to access better facilities?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 1,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers.",
+    "token": 101,
+    "action": "Bayern won their first title, as champions of the Bavarian league, in 1909 as a department of MSC.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The candidate action of winning the Bavarian league title in 1909 as a department of MSC can be attributed to FC Bayern Munich as a collective actor. It represents the interests and capacity of the club and has a meaningful impact on its history. Rewriting the action with FC Bayern Munich as the subject does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich won their first title, as champions of the Bavarian league, in 1909 as a department of MSC.",
+    "question": "What is the action of FC Bayern Munich when they achieved their first significant success in the Bavarian league as a department of MSC in 1909?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 1,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers.    In 1919, shortly after World War I, Bayern left MSC, whose focus turned to field hockey and tennis, sports they are still active in today.",
+    "token": 134,
+    "action": "Bayern then joined forces with Turn- und Sportverein 1890 Jahn München until leaving that club in 1923, and have remained independent ever since.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The candidate action of joining forces with Turn- und Sportverein 1890 Jahn München can be attributed to FC Bayern Munich as a collective actor, representing the club's interests and capacity at the time. It was a strategic decision made by the club to improve facilities and resources, which aligns with the club's history and does not introduce any historical or factual errors when interpreted as part of FC Bayern Munich's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich then joined forces with Turn- und Sportverein 1890 Jahn München until leaving that club in 1923, and have remained independent ever since.",
+    "question": "What is the action of FC Bayern Munich when they decide to change their affiliation after leaving MSC in 1919?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 2,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers. In 1906, they negotiated a union with Münchner Sport Club . As part of the arrangement, the footballers gave up black as one of their team colours and adopted the red and white of their new partners, which they wear to this day. Bayern won their first title, as champions of the Bavarian league, in 1909 as a department of MSC . In 1919, shortly after World War I , Bayern left MSC , whose focus turned to field hockey and tennis, sports they are still active in today. Bayern then joined forces with Turn- und Sportverein 1890 Jahn München until leaving that club in 1923, and have remained independent ever since.\n\nIn those early days, Bavarian football was dominated by teams from Franconia, in the north of the state, notably 1. FC Nürnberg and their twin town neighbours SpVgg Fürth. In 1914, Fürth became the first team from the state to become national champions and by 1930 these two sides had accumulated eight titles between them.",
+    "token": 314,
+    "action": "He hired William Townley as the side's first professional coach.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The hiring of William Townley as the side's first professional coach can be reasonably attributed to FC Bayern Munich as a collective decision, representing the interests and authority of the club. It has a meaningful impact on the club's history as it marks the beginning of professional coaching for the team. Rewriting the subject as FC Bayern Munich does not introduce any historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich hired William Townley as the side's first professional coach.",
+    "question": "What is the action of FC Bayern Munich when they sought to improve their team's performance and management in the early years?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 3,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers. In 1906, they negotiated a union with Münchner Sport Club . As part of the arrangement, the footballers gave up black as one of their team colours and adopted the red and white of their new partners, which they wear to this day. Bayern won their first title, as champions of the Bavarian league, in 1909 as a department of MSC . In 1919, shortly after World War I , Bayern left MSC , whose focus turned to field hockey and tennis, sports they are still active in today. Bayern then joined forces with Turn- und Sportverein 1890 Jahn München until leaving that club in 1923, and have remained independent ever since.\n\nIn those early days, Bavarian football was dominated by teams from Franconia , in the north of the state, notably 1. FC Nürnberg and their twin town neighbours SpVgg Fürth . In 1914, Fürth became the first team from the state to become national champions and by 1930 these two sides had accumulated eight titles between them. Bayern President Kurt Landauer held the office on-and-off from 1913 until 1933 and from 1947 well into the 1950s, adopted a strategic approach to building up the team and challenging this dominance. He hired William Townley as the side's first professional coach. The Englishman was the best coach on the market in Germany and had a championship with Karlsruher FV , in 1910, to his credit.\n\nIn 1926, Bayern won the South German Championship, but found themselves outdone by local rivals 1860 München who, in 1931, became the first side from the Bavarian capital to reach the national final.",
+    "token": 450,
+    "action": "Inside a year, Bayern topped that by even winning the Championship in the final against Eintracht Frankfurt.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The candidate action of winning the Championship in the final against Eintracht Frankfurt can be attributed to FC Bayern Munich as a collective actor, as it was a team effort and not the act of an individual. It represents the interests and capacity of FC Bayern Munich and has a meaningful impact at the club level. Rewriting the subject as FC Bayern Munich does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Inside a year, FC Bayern Munich topped that by even winning the Championship in the final against Eintracht Frankfurt.",
+    "question": "What is the action of FC Bayern Munich when they surpass their local rivals 1860 München by achieving a significant victory in the national competition?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 4,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers. In 1906, they negotiated a union with Münchner Sport Club . As part of the arrangement, the footballers gave up black as one of their team colours and adopted the red and white of their new partners, which they wear to this day. Bayern won their first title, as champions of the Bavarian league, in 1909 as a department of MSC . In 1919, shortly after World War I , Bayern left MSC , whose focus turned to field hockey and tennis, sports they are still active in today. Bayern then joined forces with Turn- und Sportverein 1890 Jahn München until leaving that club in 1923, and have remained independent ever since.\n\nIn those early days, Bavarian football was dominated by teams from Franconia , in the north of the state, notably 1. FC Nürnberg and their twin town neighbours SpVgg Fürth . In 1914, Fürth became the first team from the state to become national champions and by 1930 these two sides had accumulated eight titles between them. Bayern President Kurt Landauer held the office on-and-off from 1913 until 1933 and from 1947 well into the 1950s, adopted a strategic approach to building up the team and challenging this dominance. He hired William Townley as the side's first professional coach. The Englishman was the best coach on the market in Germany and had a championship with Karlsruher FV , in 1910, to his credit.\n\nIn 1926, Bayern won the South German Championship, but found themselves outdone by local rivals 1860 München who, in 1931, became the first side from the Bavarian capital to reach the national final. Inside a year, Bayern topped that by even winning the Championship in the final against Eintracht Frankfurt . The team coached by the Hungarian Richard Dombi triumphed through a penalty by Oskar \"Ossi\" Rohr and another goal by Franz Krumm, 2–0.\n\nBut history was against Bayern.",
+    "token": 513,
+    "action": "The advent of the Hitler regime saw President Landauer, a Jew, resigning quickly, and the team visiting him in his Swiss exile did not help their fortunes in the new era.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The action of visiting President Landauer in his Swiss exile can be attributed to FC Bayern Munich as a collective actor, as it suggests a group action rather than an individual one. It represents the interests and values of the club, showing solidarity with their former president. The action has a meaningful impact on the club's history, reflecting its stance during a challenging political era. Replacing the subject with FC Bayern Munich does not introduce a historical error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The advent of the Hitler regime saw FC Bayern Munich, with President Landauer, a Jew, resigning quickly, and the team visiting him in his Swiss exile did not help their fortunes in the new era.",
+    "question": "What is the action of FC Bayern Munich when their Jewish president, Kurt Landauer, resigns due to the rise of the Hitler regime?"
+  },
+  {
+    "subsection": "Through World War II",
+    "paragraph_id": 5,
+    "history": "The club was formed in 1900 when a number of football enthusiasts split from Münchner TurnVerein 1879 to escape the influence of the club's gymnasts, who did not hold a great enthusiasm for the new game, an attitude typical of the times in Germany. Almost from the start, Bayern was a strong local side but failed to have much of an impact beyond that.\n\nFor financial reasons, and to take advantage of better facilities held by other clubs, they twice entered into mergers. In 1906, they negotiated a union with Münchner Sport Club . As part of the arrangement, the footballers gave up black as one of their team colours and adopted the red and white of their new partners, which they wear to this day. Bayern won their first title, as champions of the Bavarian league, in 1909 as a department of MSC . In 1919, shortly after World War I , Bayern left MSC , whose focus turned to field hockey and tennis, sports they are still active in today. Bayern then joined forces with Turn- und Sportverein 1890 Jahn München until leaving that club in 1923, and have remained independent ever since.\n\nIn those early days, Bavarian football was dominated by teams from Franconia , in the north of the state, notably 1. FC Nürnberg and their twin town neighbours SpVgg Fürth . In 1914, Fürth became the first team from the state to become national champions and by 1930 these two sides had accumulated eight titles between them. Bayern President Kurt Landauer held the office on-and-off from 1913 until 1933 and from 1947 well into the 1950s, adopted a strategic approach to building up the team and challenging this dominance. He hired William Townley as the side's first professional coach. The Englishman was the best coach on the market in Germany and had a championship with Karlsruher FV , in 1910, to his credit.\n\nIn 1926, Bayern won the South German Championship, but found themselves outdone by local rivals 1860 München who, in 1931, became the first side from the Bavarian capital to reach the national final. Inside a year, Bayern topped that by even winning the Championship in the final against Eintracht Frankfurt . The team coached by the Hungarian Richard Dombi triumphed through a penalty by Oskar \"Ossi\" Rohr and another goal by Franz Krumm, 2–0.\n\nBut history was against Bayern. The advent of the Hitler regime saw President Landauer, a Jew, resigning quickly, and the team visiting him in his Swiss exile did not help their fortunes in the new era. Dombi, also a Jew, moved to the Netherlands, where he picked up the reins of SC Feijenoord in Rotterdam , laying the foundations for the future greatness of the club. In the ensuing years, the club decayed into irrelevance, disliked by the Nazis for its Jewish background and taunted as Judenklub .",
+    "token": 618,
+    "action": "The last recorded football match played during the Third Reich was the derby between Bayern and 1860 München on 23 April 1945.",
+    "group": "FC Bayern Munich",
+    "evaluation_reason": "The action of playing a football match is a collective activity of the team, and it can be attributed to FC Bayern Munich as a group. The match represents the interests and activities of the club, and it is consistent with the club's historical activities. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "FC Bayern Munich played the last recorded football match during the Third Reich, which was the derby against 1860 München on 23 April 1945.",
+    "question": "What is the action of FC Bayern Munich when they played against 1860 München during the final days of the Third Reich?"
+  }
+]

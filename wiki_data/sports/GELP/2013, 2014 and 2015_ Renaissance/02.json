@@ -1,0 +1,35 @@
+[
+  {
+    "subsection": "2013, 2014 and 2015: Renaissance",
+    "paragraph_id": 0,
+    "history": "After ascending to the First Division,",
+    "token": 7,
+    "action": "Gimnasia played the Initial Tournament 2013 in which, together with its coach, Pedro Troglio, managed to stay at the top of the table, highlighting its great 1-0 victory over River Plate at home in the first.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of playing in the Initial Tournament 2013 and achieving a victory over River Plate can be attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, representing the club's interests and having a meaningful impact on the club's standing in the tournament. The action does not introduce any historical or factual errors when attributed to the club.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) played the Initial Tournament 2013 in which, together with its coach, Pedro Troglio, managed to stay at the top of the table, highlighting its great 1-0 victory over River Plate at home in the first."
+  },
+  {
+    "subsection": "2013, 2014 and 2015: Renaissance",
+    "paragraph_id": 1,
+    "history": "After ascending to the First Division, Gimnasia played the Initial Tournament 2013 in which, together with its coach, Pedro Troglio , managed to stay at the top of the table, highlighting its great 1-0 victory over River Plate at home in the first However, his level dropped during the course of the championship and he finished in 11th position.\n\nIn the 2014 Final Tournament, Gimnasia remained in the middle of the table for a large part of the championship, but at the end of this it improved its level considerably,",
+    "token": 114,
+    "action": "reaching a streak of 6 consecutive victories.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of reaching a streak of 6 consecutive victories can be reasonably attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, as it involves the performance of the team as a whole. It represents the interests and capacity of the club, having a meaningful impact on the club's standing in the tournament. Rewriting the action as part of the club's history does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) reached a streak of 6 consecutive victories."
+  },
+  {
+    "subsection": "2013, 2014 and 2015: Renaissance",
+    "paragraph_id": 1,
+    "history": "After ascending to the First Division, Gimnasia played the Initial Tournament 2013 in which, together with its coach, Pedro Troglio , managed to stay at the top of the table, highlighting its great 1-0 victory over River Plate at home in the first However, his level dropped during the course of the championship and he finished in 11th position.\n\nIn the 2014 Final Tournament, Gimnasia remained in the middle of the table for a large part of the championship, but at the end of this it improved its level considerably, )",
+    "token": 115,
+    "action": "Gimnasia finished fifth in that tournament, a position that led to his qualification for the Copa Sudamericana 2014,",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of Gimnasia finishing fifth in the tournament and qualifying for the Copa Sudamericana 2014 can be attributed to the collective efforts of the team, representing the interests and capacity of Club de Gimnasia y Esgrima La Plata (football). It has a meaningful impact at the club level, and rewriting the subject as the club does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) finished fifth in that tournament, a position that led to his qualification for the Copa Sudamericana 2014."
+  }
+]

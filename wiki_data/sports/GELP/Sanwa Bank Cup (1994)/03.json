@@ -1,0 +1,14 @@
+[
+  {
+    "subsection": "Sanwa Bank Cup (1994)",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In 1994, Gimnasia traveled to Japan to play the Sanwa Bank Cup, which was invited by the J-League to be the champion of the Centennial of the AFA Cup.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of traveling to Japan to play the Sanwa Bank Cup can be attributed to Club de Gimnasia y Esgrima La Plata as a collective actor, as it was an invitation extended to the club due to its achievement in winning the Centennial of the AFA Cup. This action represents the interests and capacity of the club and has a meaningful impact at the club level, as it involves international representation and competition. Replacing the subject with Club de Gimnasia y Esgrima La Plata does not introduce a factual error, as the club's participation in the event is a historical fact.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1994, Club de Gimnasia y Esgrima La Plata (football) traveled to Japan to play the Sanwa Bank Cup, which was invited by the J-League to be the champion of the Centennial of the AFA Cup.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they are invited by the J-League to participate in an international event as a result of winning a national championship?"
+  }
+]

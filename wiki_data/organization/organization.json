@@ -1,0 +1,26 @@
+[
+    {
+        "id": "IWW",
+        "page": "History_of_the_Industrial_Workers_of_the_World",
+        "section": "Eastern Wobblies, western Wobblies;1906 split;1908 split;1924 split;Two IWWs, side by side",
+        "name": "Industrial Workers of the World",
+        "benchmark_count": 50,
+        "category": "organization"
+    },
+    {
+        "id": "the_Texas_Ranger_Division",
+        "page": "History_of_the_Texas_Ranger_Division",
+        "section": "Creation and early days;Mexican–American War;Civil War and late 19th century;Taft-Diaz assassination attempt;Mexican Revolution and early 20th century;Modernization and present day",
+        "name": "the Texas Ranger Division",
+        "benchmark_count": 52,
+        "category": "organization"
+    },
+    {
+        "id": "United_Nations",
+        "page": "United_Nations",
+        "section": "History",
+        "name": "United Nations",
+        "benchmark_count": 77,
+        "category": "organization"
+    }
+]

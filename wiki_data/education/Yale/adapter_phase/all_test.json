@@ -1,0 +1,54 @@
+[
+  {
+    "subsection": "Sports and debate",
+    "paragraph_id": 2,
+    "history": "The Revolutionary War soldier Nathan Hale was the archetype of the Yale ideal in the early 19th century: a manly yet aristocratic scholar, well-versed in knowledge and sports, and a patriot who \"regretted\" that he \"had but one life to lose\" for his country. Western painter Frederic Remington was an artist whose heroes gloried in the combat and tests of strength in the Wild West. The fictional, turn-of-the-20th-century Yale man Frank Merriwell embodied this same heroic ideal without racial prejudice, and his fictional successor Dink Stover in the novel Stover at Yale questioned the business mentality that had become prevalent at the school. The Harvard–Yale football rivalry began in 1875. Between 1892, when Harvard and Yale met in one of the first intercollegiate debates, and in 1909 the rhetoric, symbolism, and metaphors used in athletics were used to frame these debates. Debates were covered on front pages of college newspapers and emphasized in yearbooks, and team members received the equivalent of athletic letters for their jackets. There were rallies to send off teams to matches, but they never attained the broad appeal athletics enjoyed. One reason may be that debates do not have a clear winner, because scoring is subjective. With late 19th-century concerns about the impact of modern life on the body, athletics offered hope that neither the individual nor society was coming apart. In 1909–10, football faced a crisis resulting from the failure of the reforms of 1905–06, which sought to solve the problem of serious injuries. There was a mood of alarm and mistrust, and, while the crisis was developing,",
+    "token": 403,
+    "action": "Presidents Arthur Hadley of Yale, A. Lawrence Lowell of Harvard, and Woodrow Wilson of Princeton worked to develop moderate reforms to reduce injuries.",
+    "group": "Yale University",
+    "evaluation_reason": "The candidate action involves President Arthur Hadley of Yale working with other university presidents to develop reforms for football safety. This action can be attributed to Yale University as it involves the university's president acting in a capacity that represents the institution's interests and authority. The action likely had a meaningful impact at the university level, as it pertains to the safety and regulation of a major sport at Yale. Replacing the subject with 'Yale University' does not introduce a factual error, as the university's leadership was involved in the reform efforts. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Yale University, along with Presidents A. Lawrence Lowell of Harvard and Woodrow Wilson of Princeton, worked to develop moderate reforms to reduce injuries.",
+    "question": "What is the action of Yale University when football faced a crisis in 1909–10 due to the failure of previous reforms aimed at reducing serious injuries?",
+    "event_id": "Yale_0042"
+  },
+  {
+    "subsection": "Women",
+    "paragraph_id": 1,
+    "history": "In 1793, Lucinda Foote passed the entrance exams for Yale College, but was rejected by the president on the basis of her gender. There is a portrait of them in Sterling Memorial Library, painted by Brenda Zlamany.",
+    "token": 125,
+    "action": "In 1966, Yale began discussions with its sister school Vassar College about merging to foster coeducation at the undergraduate level.",
+    "group": "Yale University",
+    "evaluation_reason": "The candidate action of Yale beginning discussions with Vassar College about merging to foster coeducation can be attributed to Yale University as a collective actor, as it involves institutional discussions about significant policy changes. It represents the interests and capacity of Yale University in promoting coeducation, and it has a meaningful impact at the university level. Rewriting the action with Yale University as the subject does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1966, Yale University began discussions with its sister school Vassar College about merging to foster coeducation at the undergraduate level.",
+    "question": "What is the action of Yale University when considering steps to promote coeducation at the undergraduate level in the 1960s?",
+    "event_id": "Yale_0043"
+  },
+  {
+    "subsection": "21st century",
+    "paragraph_id": 1,
+    "history": "In July 2012, the Yale University-PKU Program ended due to weak participation. In 2007 outgoing Yale President Rick Levin characterized Yale's institutional priorities: \"",
+    "token": 71,
+    "action": "First, among the nation's finest research universities, Yale is distinctively committed to excellence in undergraduate education.",
+    "group": "Yale University",
+    "evaluation_reason": "The candidate action of Yale being committed to excellence in undergraduate education meets all the conditions for group behavior. It can be attributed to Yale University as a collective actor (Attribution Test), represents the institutional priorities and interests of Yale University (Successor Test), has a meaningful impact at the university level (Evaluation Scope), and does not introduce a historical or factual error when Yale University is the subject (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "First, among the nation's finest research universities, Yale University is distinctively committed to excellence in undergraduate education.",
+    "question": "What is the action of Yale University when prioritizing its institutional commitments among the nation's top research universities?",
+    "event_id": "Yale_0044"
+  },
+  {
+    "subsection": "Alumni in politics",
+    "paragraph_id": 1,
+    "history": "The Boston Globe wrote in 2002 that \"if there's one school that can lay claim to educating the nation's top national leaders over the past three decades, it's Yale\". Yale alumni were represented on the Democratic or Republican ticket in every U.S. presidential election between 1972 and 2004. Yale-educated presidents since the end of the Vietnam War include Gerald Ford , George H. W. Bush , Bill Clinton , and George W. Bush , and major-party nominees include Hillary Clinton , John Kerry , Joseph Lieberman , and Sargent Shriver . Other alumni who have made serious bids for the presidency include Amy Klobuchar , Tom Steyer , Ben Carson , Howard Dean , Gary Hart , Paul Tsongas , Pat Robertson and Jerry Brown .\n\nSeveral explanations have been offered for Yale's representation since the end of the Vietnam War. Sources note the spirit of campus activism that has existed at Yale since the 1960s, and the intellectual influence of Reverend William Sloane Coffin on future candidates.",
+    "token": 204,
+    "action": "Yale President Levin attributes the run to Yale's focus on creating \"a laboratory for future leaders\", an institutional priority that began during the tenure of Yale Presidents Alfred Whitney Griswold and Kingman Brewster.",
+    "group": "Yale University",
+    "evaluation_reason": "The candidate action of Yale's focus on creating 'a laboratory for future leaders' can be attributed to Yale University as a collective actor, satisfying the Attribution Test. This focus represents the interests and institutional priorities of Yale University, fulfilling the Successor Test. The action has a meaningful impact at the level of Yale University, as it has contributed to the university's reputation for producing national leaders, thus meeting the Evaluation Scope. Rewriting the subject as 'Yale University' does not introduce a historical or factual error, passing the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Yale University attributes the run to its focus on creating \"a laboratory for future leaders\", an institutional priority that began during the tenure of Yale Presidents Alfred Whitney Griswold and Kingman Brewster.",
+    "question": "What is the action of Yale University when explaining the factors contributing to its alumni's significant representation in U.S. presidential elections since the end of the Vietnam War?",
+    "event_id": "Yale_0045"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 117)",
+    "chunk_size": 117,
+    "train": 117,
+    "test": 0,
+    "phase_name": "General_Motors phase 0"
+  },
+  "phase_1": {
+    "data_range": "[117, 134)",
+    "chunk_size": 17,
+    "train": 117,
+    "test": 17,
+    "phase_name": "General_Motors phase 1"
+  },
+  "phase_2": {
+    "data_range": "[134, 151)",
+    "chunk_size": 17,
+    "train": 134,
+    "test": 17,
+    "phase_name": "General_Motors phase 2"
+  },
+  "phase_3": {
+    "data_range": "[151, 168)",
+    "chunk_size": 17,
+    "train": 151,
+    "test": 17,
+    "phase_name": "General_Motors phase 3"
+  }
+}

@@ -1,0 +1,26 @@
+[
+    {
+        "id": "Apple",
+        "page": "History_of_Apple_Inc.",
+        "section": "1971–1985: Jobs and Wozniak;1985–1997: Sculley, Spindler, Amelio;1997–2001: Apple's comeback;2001–2007: iPods, iTunes Store, Intel transition;2007–2011: Apple Inc., iPhone, iOS, iPad;2011–2020: Restructuring and Apple Watch;2020–present: 5G and Apple silicon;Financial history",
+        "name": "Apple Inc.",
+        "benchmark_count": 181,
+        "category": "technology"
+    },
+    {
+        "id": "Google",
+        "page": "History_of_Google",
+        "section": "History",
+        "name": "Google",
+        "benchmark_count": 57,
+        "category": "technology"
+    },
+    {
+        "id": "Microsoft",
+        "page": "History_of_Microsoft",
+        "section": "1975–1985: The founding of Microsoft;1985–1994: Windows and Office;1995–2007: Foray into the Web, Windows 95, Windows XP, and Xbox;2007–2011: Microsoft Azure, Windows Vista, Windows 7, and Microsoft Stores;2011–2014: Windows 8, Xbox One, Outlook.com, and Surface devices;2014–2020: Windows 10, Windows 10 Mobile, Microsoft Edge and HoloLens;2020–present: Acquisitions, Xbox Series X/S, and Windows 11",
+        "name": "Microsoft",
+        "benchmark_count": 138,
+        "category": "technology"
+    }
+]

@@ -1,0 +1,106 @@
+[
+    {
+        "id": "Cornell",
+        "page": "History_of_Cornell_University",
+        "section": "Establishment;Early years;Coeducation;Nonsectarianism and religion on campus;Infrastructure innovations;Giving and alumni involvement;Support from New York State;Medical education;Cornell Aeronautical Laboratory;Race relations;Interdisciplinary studies;Affordability and use of the endowment;COVID-19 Pandemic;Portrayal in fiction",
+        "name": "Cornell University",
+        "benchmark_count": 120,
+        "category": "education"
+    },
+    {
+        "id": "Columbia",
+        "page": "History_of_Columbia_University",
+        "section": "Founding of King's College;King's College (1754–1784);Post-Revolutionary War (1784–1800);College stagnation (1800–1857);Expansion and Madison Avenue campus (1857–1896);Morningside Heights (1896–present)",
+        "name": "Columbia University",
+        "benchmark_count": 124,
+        "category": "education"
+    },
+    {
+        "id": "GaTech",
+        "page": "History_of_the_Georgia_Institute_of_Technology",
+        "section": "Establishment (Before 1888);Early years (1888–1896);Engineering school (1896–1905);World War I (1905–1922);Technological university (1922–1944);Postwar changes and unrest (1944–1956);Integration and expansion (1956–1972);Research expansion (1972–1987);Restructuring controversy (1987–1994);Modern history (1994–present)",
+        "name": "The Georgia Institute of Technology",
+        "benchmark_count": 132,
+        "category": "education"
+    },
+    {
+        "id": "Harvard",
+        "page": "History_of_Harvard_University",
+        "section": "17th century;18th century;19th century;20th century;21st century;Graduate schools",
+        "name": "Harvard University",
+        "benchmark_count": 96,
+        "category": "education"
+    },
+    {
+        "id": "IC",
+        "page": "History_of_Imperial_College_London",
+        "section": "Founding Colleges;20th century;21st century",
+        "name": "Imperial College London",
+        "benchmark_count": 48,
+        "category": "education"
+    },
+    {
+        "id": "MIT",
+        "page": "Massachusetts_Institute_of_Technology",
+        "section": "History",
+        "name": "Massachusetts Institute_of Technology",
+        "benchmark_count": 80,
+        "category": "education"
+    },
+    {
+        "id": "Nankai_University",
+        "page": "History_of_Nankai_University",
+        "section": "Preparation and establishment;Early years (1919–1937);Effects of the Second Sino-Japanese War;National Southwestern Associated University period (1937–1945);Reestablishment in Tianjin (1946–1948);From 1949 to Before the Cultural Revolution (1949–1965);The Cultural Revolution Period (1966–1976);Post-Reform Era (1976–)",
+        "name": "Nankai University",
+        "benchmark_count": 65,
+        "category": "education"
+    },
+    {
+        "id": "Princeton",
+        "page": "History_of_Princeton_University",
+        "section": "College of New Jersey;New location;Princeton University;1960s and 1970s;1980s and 1990s;2000 to present;Student activism post 2000;In service to the nation",
+        "name": "Princeton University",
+        "benchmark_count": 56,
+        "category": "education"
+    },
+    {
+        "id": "Stanford",
+        "page": "History_of_Stanford_University",
+        "section": "Origins and early years (1885–1906);Post-founders (1906–1941);World War II and late 20th century;21st century",
+        "name": "Stanford University",
+        "benchmark_count": 77,
+        "category": "education"
+    },
+    {
+        "id": "THU",
+        "page": "History_of_Tsinghua_University",
+        "section": "Origins;Republican era;Early PRC;During the Cultural Revolution;1990s",
+        "name": "Tsinghua University",
+        "benchmark_count": 48,
+        "category": "education"
+    },
+    {
+        "id": "UCLA",
+        "page": "History_of_the_University_of_California,_Los_Angeles",
+        "section": "Early years;Move to Westwood;Growth of the university;UCLA during World War II;UCLA in the McCarthy era;The California Master Plan;The Charles Young era;A new century",
+        "name": "University of California, Los Angeles",
+        "benchmark_count": 92,
+        "category": "education"
+    },
+    {
+        "id": "UPenn",
+        "page": "History_of_the_University_of_Pennsylvania",
+        "section": "History",
+        "name": "University of Pennsylvania",
+        "benchmark_count": 88,
+        "category": "education"
+    },
+    {
+        "id": "Yale",
+        "page": "Yale_University",
+        "section": "History",
+        "name": "Yale University",
+        "benchmark_count": 96,
+        "category": "education"
+    }
+]

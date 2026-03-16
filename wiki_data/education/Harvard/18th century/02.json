@@ -1,0 +1,35 @@
+[
+  {
+    "subsection": "18th century",
+    "paragraph_id": 0,
+    "history": "The early motto of Harvard was Veritas Christo et Ecclesiae, meaning \"Truth for Christ and the Church\". In the early classes, half the graduates became ministers, which diminished to 15% by the 1760s, and ten of Harvard's first twelve presidents were ministers.",
+    "token": 58,
+    "action": "Systematic theological instruction was inaugurated in 1721.",
+    "group": "Harvard University",
+    "evaluation_reason": "The systematic theological instruction inaugurated in 1721 can be attributed to Harvard University as a collective actor, as it reflects the institution's educational and religious mission at the time. This action aligns with Harvard's historical context of training ministers and its early motto. It represents the interests and authority of Harvard University, and it had a meaningful impact on the university's curriculum and religious instruction. Rewriting the subject as 'Harvard University inaugurated systematic theological instruction in 1721' does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Harvard University inaugurated systematic theological instruction in 1721."
+  },
+  {
+    "subsection": "18th century",
+    "paragraph_id": 0,
+    "history": "The early motto of Harvard was Veritas Christo et Ecclesiae, meaning \"Truth for Christ and the Church\". In the early classes, half the graduates became ministers, which diminished to 15% by the 1760s, and ten of Harvard's first twelve presidents were ministers.",
+    "token": 58,
+    "action": "By 1827, Harvard became a nucleus of theological teaching in New England.",
+    "group": "Harvard University",
+    "evaluation_reason": "The action of Harvard becoming a nucleus of theological teaching in New England can be attributed to Harvard University as a collective institution rather than an individual. This shift likely represents the interests and authority of Harvard University as it aligns with its historical role in theological education. The impact of this action is significant at the institutional level, influencing Harvard's reputation and role in the region. Rewriting the action with Harvard University as the subject does not introduce a historical error, as it aligns with the historical context provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "By 1827, Harvard University became a nucleus of theological teaching in New England."
+  },
+  {
+    "subsection": "18th century",
+    "paragraph_id": 1,
+    "history": "The early motto of Harvard was Veritas Christo et Ecclesiae , meaning \"Truth for Christ and the Church\". In the early classes, half the graduates became ministers, which diminished to 15% by the 1760s, and ten of Harvard's first twelve presidents were ministers. Systematic theological instruction was inaugurated in 1721. By 1827, Harvard became a nucleus of theological teaching in New England .\n\nThe end of Mather's presidency in 1701 marked the start of a long struggle at Harvard between orthodoxy and liberalism.",
+    "token": 113,
+    "action": "In 1708, John Leverett, Harvard's first secular president, was appointed as Harvard's seventh president.",
+    "group": "Harvard University",
+    "evaluation_reason": "The appointment of John Leverett as Harvard's first secular president can be attributed to Harvard University as a collective decision, reflecting a shift in the institution's leadership and direction. This action represents the interests and authority of Harvard University, marking a significant change in its governance structure. The appointment had a meaningful impact on Harvard University as it signified a move away from religious orthodoxy towards a more secular leadership, which aligns with the historical context provided. Replacing the subject with Harvard University does not introduce a factual error, as it was indeed Harvard that appointed Leverett.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1708, Harvard University appointed its first secular president, John Leverett, as its seventh president."
+  }
+]

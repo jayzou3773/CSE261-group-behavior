@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "date_range": "2025-01-02 ~ 2025-04-11",
+    "train": 10,
+    "test": 8,
+    "total": 18,
+    "phase_name": "Xai (2025-01-02 ~ 2025-04-11)"
+  },
+  "phase_1": {
+    "date_range": "2025-04-12 ~ 2025-07-09",
+    "train": 10,
+    "test": 8,
+    "total": 18,
+    "phase_name": "Xai (2025-04-12 ~ 2025-07-09)"
+  },
+  "phase_2": {
+    "date_range": "2025-07-10 ~ 2026-01-02",
+    "train": 10,
+    "test": 8,
+    "total": 18,
+    "phase_name": "Xai (2025-07-10 ~ 2026-01-02)"
+  },
+  "phase_3": {
+    "date_range": "2026-01-06 ~ 2026-02-26",
+    "train": 10,
+    "test": 7,
+    "total": 17,
+    "phase_name": "Xai (2026-01-06 ~ 2026-02-26)"
+  }
+}

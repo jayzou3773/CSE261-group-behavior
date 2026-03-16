@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 142)",
+    "chunk_size": 142,
+    "train": 142,
+    "test": 0,
+    "phase_name": "Dallas_Cowboys phase 0"
+  },
+  "phase_1": {
+    "data_range": "[142, 163)",
+    "chunk_size": 21,
+    "train": 142,
+    "test": 21,
+    "phase_name": "Dallas_Cowboys phase 1"
+  },
+  "phase_2": {
+    "data_range": "[163, 183)",
+    "chunk_size": 20,
+    "train": 163,
+    "test": 20,
+    "phase_name": "Dallas_Cowboys phase 2"
+  },
+  "phase_3": {
+    "data_range": "[183, 203)",
+    "chunk_size": 20,
+    "train": 183,
+    "test": 20,
+    "phase_name": "Dallas_Cowboys phase 3"
+  }
+}

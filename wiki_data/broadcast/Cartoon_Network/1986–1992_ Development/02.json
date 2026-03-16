@@ -1,0 +1,13 @@
+[
+  {
+    "subsection": "1986–1992: Development",
+    "paragraph_id": 1,
+    "history": "On March 25, 1986, Ted Turner 's Turner Broadcasting System acquired Metro-Goldwyn-Mayer / United Artists from Kirk Kerkorian . However, due to concerns over the debt load of his companies, Turner was forced to sell MGM/UA back to Kerkorian on August 26, 1986, after just 75 days of ownership. However, Turner kept much of MGM's film and television library made before May 1986 and formed Turner Entertainment Co. and created Turner Network Television from it The pre-May 1986 MGM library also included animated shorts from United Artists' acquisition of Associated Artists Productions . In 1991, Turner acquired Hanna-Barbera for $320 million, outbidding MCA Inc. and Hallmark Cards .\n\nThrough these acquisitions, Turner gained an expansive animation library.",
+    "token": 163,
+    "action": "Outside of Metro-Goldwyn-Mayer cartoons and Hanna-Barbera productions, the company's catalogue also included pre-1948 Warner Bros. and Popeye cartoons, enabling them to establish its own children's programming-focused network.",
+    "group": "Cartoon Network",
+    "evaluation_reason": "The candidate action of establishing a children's programming-focused network using the acquired animation library can be attributed to Cartoon Network as a collective actor. Turner Broadcasting, through its acquisitions, laid the groundwork for Cartoon Network, which was later established in 1992. The action represents the interests and capacity of Cartoon Network, as it directly aligns with its mission to provide animated programming. This action had a significant impact on Cartoon Network's development and growth. Rewriting the subject as Cartoon Network does not introduce a historical error, as Cartoon Network was indeed created to utilize the animation library acquired by Turner Broadcasting.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Outside of Metro-Goldwyn-Mayer cartoons and Hanna-Barbera productions, Cartoon Network's catalogue also included pre-1948 Warner Bros. and Popeye cartoons, enabling them to establish its own children's programming-focused network."
+  }
+]

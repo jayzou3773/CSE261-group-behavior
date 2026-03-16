@@ -1,0 +1,93 @@
+[
+  {
+    "subsection": "Preparation and establishment",
+    "paragraph_id": 1,
+    "history": "Nankai University was initially part of the Nankai Series of Schools , all of which originated from Yan Xiu's private tutoring school, Yan Family School. Although Yan Xiu grew up receiving traditional education and entered the officialdom through the imperial examination, he and Zhang Boling realized the importance of educational reform. They believed that \"the way to strengthen China lies in education, creating new education, and cultivating new talents,\" and that only through educational innovation could the country's declining fate be changed. In 1898, Yan Xiu, who had served as an education commissioner and advocated the abolition of the imperial examination, resigned and began to establish modern schools. In 1904, Private Nankai School was established, with Yan's family's tutor Zhang Boling serving as the principal. Later, realizing the urgent need for higher education due to social development, Yan Xiu began to work on establishing university education.\n\nIn 1917, after a year of unsuccessful attempts to establish a specialized department and a higher normal class, Yan Xiu sent Zhang Boling to the United States to study university management at Columbia University. In the same year, Yan Xiu also went to the United States to inspect the operations of well-known private universities such as Columbia University, University of Chicago, and University of San Francisco.",
+    "token": 263,
+    "action": "Zhang Boling and Yan Xiu once visited Li Chun, the Jiangsu governor who had donated to Nankai many times, and asked for help in raising funds.",
+    "group": "Nankai University",
+    "evaluation_reason": "The action of Zhang Boling and Yan Xiu visiting Li Chun to raise funds can be attributed to Nankai University as it was part of their efforts to support the institution's development. It represents the interests of Nankai University as they were seeking financial support for its growth. The action has a meaningful impact on Nankai University since securing funds would directly benefit the university's operations and expansion. Replacing the subject with Nankai University does not introduce a factual error, as it aligns with the historical context of the university's efforts to secure funding. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Nankai University once visited Li Chun, the Jiangsu governor who had donated to Nankai many times, and asked for help in raising funds.",
+    "question": "What is the action of Nankai University when they needed financial support for their educational initiatives?",
+    "event_id": "Nankai_University_0053"
+  },
+  {
+    "subsection": "Preparation and establishment",
+    "paragraph_id": 1,
+    "history": "Nankai University was initially part of the Nankai Series of Schools , all of which originated from Yan Xiu's private tutoring school, Yan Family School. Although Yan Xiu grew up receiving traditional education and entered the officialdom through the imperial examination, he and Zhang Boling realized the importance of educational reform. They believed that \"the way to strengthen China lies in education, creating new education, and cultivating new talents,\" and that only through educational innovation could the country's declining fate be changed. In 1898, Yan Xiu, who had served as an education commissioner and advocated the abolition of the imperial examination, resigned and began to establish modern schools. In 1904, Private Nankai School was established, with Yan's family's tutor Zhang Boling serving as the principal. Later, realizing the urgent need for higher education due to social development, Yan Xiu began to work on establishing university education.\n\nIn 1917, after a year of unsuccessful attempts to establish a specialized department and a higher normal class, Yan Xiu sent Zhang Boling to the United States to study university management at Columbia University. In the same year, Yan Xiu also went to the United States to inspect the operations of well-known private universities such as Columbia University, University of Chicago, and University of San Francisco.      In October 1920, before his death, Li Chun left a will, donating a quarter of his estate, equivalent to 500,000 silver yuan, to Nankai University as a permanent fund.",
+    "token": 306,
+    "action": "In commemoration, Nankai University built Xiushan Hall and erected a statue of Li Chun.",
+    "group": "Nankai University",
+    "evaluation_reason": "The action of building Xiushan Hall and erecting a statue of Li Chun can be attributed to Nankai University as a collective actor. It represents the interests and capacity of the university to honor a significant benefactor, and it has a meaningful impact at the university level. Replacing the subject with Nankai University does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Nankai University built Xiushan Hall and erected a statue of Li Chun in commemoration.",
+    "question": "What is the action of Nankai University when they received a significant donation from Li Chun as a permanent fund?",
+    "event_id": "Nankai_University_0054"
+  },
+  {
+    "subsection": "Reestablishment in Tianjin (1946–1948)",
+    "paragraph_id": 0,
+    "history": "Before the Spring Festival in 1942,",
+    "token": 9,
+    "action": "Zhang Boling visited Chiang Kai-shek to discuss the reestablishment of Nankai University.",
+    "group": "Nankai University",
+    "evaluation_reason": "Zhang Boling's visit to Chiang Kai-shek to discuss the reestablishment of Nankai University can be attributed to Nankai University as he was acting in his capacity as a representative of the university. The action represents the interests of Nankai University as it concerns its reestablishment, which is a significant institutional matter. The action has a meaningful impact on the university as it pertains to its continuation and future. Replacing the subject with Nankai University does not introduce a factual error, as the action aligns with the university's interests and historical context.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Nankai University was the subject of a visit to Chiang Kai-shek to discuss its reestablishment.",
+    "question": "What is the action of Nankai University when Chiang Kai-shek visits to discuss its future before the Spring Festival in 1942?",
+    "event_id": "Nankai_University_0055"
+  },
+  {
+    "subsection": "Reestablishment in Tianjin (1946–1948)",
+    "paragraph_id": 0,
+    "history": "Before the Spring Festival in 1942,  After the meeting, at the first meeting of the Nankai Rejuvenation Preparatory Committee on February 17 of the same year,",
+    "token": 38,
+    "action": "Zhang Boling stated that Chiang Kai-shek \"still maintained the promise that as long as China exists, Nankai will exist, and assured that our school will be treated on an equal footing with national universities when it is reestablished.\"",
+    "group": "Nankai University",
+    "evaluation_reason": "The statement made by Zhang Boling reflects a promise made by Chiang Kai-shek regarding the future of Nankai University. This statement can be attributed to Nankai University as it concerns the institution's future and its status. Zhang Boling, as a representative of the university, is conveying information that impacts the university as a whole. The action represents the interests of Nankai University and has a meaningful impact on its future. Replacing the subject with Nankai University does not introduce a factual error, as it would still reflect the university's position and future assurance.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Nankai University stated that Chiang Kai-shek \"still maintained the promise that as long as China exists, Nankai will exist, and assured that our school will be treated on an equal footing with national universities when it is reestablished.\"",
+    "question": "What is the action of Nankai University when Chiang Kai-shek assures that the university will be treated on an equal footing with national universities upon its reestablishment?",
+    "event_id": "Nankai_University_0056"
+  },
+  {
+    "subsection": "Reestablishment in Tianjin (1946–1948)",
+    "paragraph_id": 1,
+    "history": "Before the Spring Festival in 1942, After the meeting, at the first meeting of the Nankai Rejuvenation Preparatory Committee on February 17 of the same year, In January 1946, Nankai University established a reestablishment preparatory office on Chongqing Road in Tianjin, reclaiming 853 acres of land at the Balitai campus and 110 acres of land at Liutai, including the Sino-Japanese Middle School, farm, sports field, and nursery. In April, Chiang Kai-shek personally signed the document converting private Nankai University into a national university. On May 4, 1946, the National Southwestern Associated University held its closing ceremony, and on July 31, it announced its dissolution, with the three universities reopening. The National Government allocated 7 billion yuan for travel expenses and 3 billion yuan for construction expenses, converting private Nankai University into National Nankai University. Due to currency depreciation, the Ministry of Education allocated an additional 300 million yuan for Nankai's reestablishment. The campus had been used as a Japanese military camp for eight years, causing severe damage, which posed great difficulties for the reestablishment efforts.",
+    "token": 316,
+    "action": "While rebuilding teaching and living facilities, Nankai University faculty and students sought to recover looted property from the Japanese.",
+    "group": "Nankai University",
+    "evaluation_reason": "The action of recovering looted property from the Japanese can be attributed to Nankai University as a collective effort involving faculty and students, thus satisfying the Attribution Test. It represents the interests and capacity of Nankai University to restore its resources and infrastructure, meeting the Successor Test. The action has a meaningful impact on the university's ability to rebuild and function, satisfying the Evaluation Scope. Rewriting the action with Nankai University as the subject does not introduce a historical error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "While rebuilding teaching and living facilities, Nankai University sought to recover looted property from the Japanese.",
+    "question": "What is the action of Nankai University when faced with the challenge of reestablishing the campus after it was used as a Japanese military camp for eight years?",
+    "event_id": "Nankai_University_0057"
+  },
+  {
+    "subsection": "Reestablishment in Tianjin (1946–1948)",
+    "paragraph_id": 1,
+    "history": "Before the Spring Festival in 1942, After the meeting, at the first meeting of the Nankai Rejuvenation Preparatory Committee on February 17 of the same year, In January 1946, Nankai University established a reestablishment preparatory office on Chongqing Road in Tianjin, reclaiming 853 acres of land at the Balitai campus and 110 acres of land at Liutai, including the Sino-Japanese Middle School, farm, sports field, and nursery. In April, Chiang Kai-shek personally signed the document converting private Nankai University into a national university. On May 4, 1946, the National Southwestern Associated University held its closing ceremony, and on July 31, it announced its dissolution, with the three universities reopening. The National Government allocated 7 billion yuan for travel expenses and 3 billion yuan for construction expenses, converting private Nankai University into National Nankai University. Due to currency depreciation, the Ministry of Education allocated an additional 300 million yuan for Nankai's reestablishment. The campus had been used as a Japanese military camp for eight years, causing severe damage, which posed great difficulties for the reestablishment efforts. In October,",
+    "token": 320,
+    "action": "Nankai faculty and students returned to the Balitai campus, recovering 194 boxes of books from Japan.",
+    "group": "Nankai University",
+    "evaluation_reason": "The action of Nankai faculty and students returning to the Balitai campus and recovering 194 boxes of books from Japan can be attributed to Nankai University as a collective actor. It represents the interests and capacity of Nankai University as it involves faculty and students working together for the benefit of the institution. The action has a meaningful impact at the level of Nankai University as it aids in the reestablishment of the university's resources and academic capabilities. Rewriting the subject as 'Nankai University' does not introduce a historical or factual error, as the action aligns with the university's efforts to recover and rebuild after the war.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Nankai University returned to the Balitai campus, recovering 194 boxes of books from Japan.",
+    "question": "What is the action of Nankai University when it returned to the Balitai campus after the reestablishment efforts post-World War II?",
+    "event_id": "Nankai_University_0058"
+  },
+  {
+    "subsection": "Reestablishment in Tianjin (1946–1948)",
+    "paragraph_id": 2,
+    "history": "Before the Spring Festival in 1942, After the meeting, at the first meeting of the Nankai Rejuvenation Preparatory Committee on February 17 of the same year, In January 1946, Nankai University established a reestablishment preparatory office on Chongqing Road in Tianjin, reclaiming 853 acres of land at the Balitai campus and 110 acres of land at Liutai, including the Sino-Japanese Middle School, farm, sports field, and nursery. In April, Chiang Kai-shek personally signed the document converting private Nankai University into a national university. On May 4, 1946, the National Southwestern Associated University held its closing ceremony, and on July 31, it announced its dissolution, with the three universities reopening. The National Government allocated 7 billion yuan for travel expenses and 3 billion yuan for construction expenses, converting private Nankai University into National Nankai University. Due to currency depreciation, the Ministry of Education allocated an additional 300 million yuan for Nankai's reestablishment. The campus had been used as a Japanese military camp for eight years, causing severe damage, which posed great difficulties for the reestablishment efforts. In October, A label was placed on the inside cover of each book stating, \"This book was looted by the Japanese invaders in the 26th year of the Republic of China and was recovered from Tokyo after the victory as a commemoration.\" On October 17, 1946, Nankai University held a reestablishment ceremony at the Shengli Building in Balitai, announcing the official start of classes, which began on October 20. October 17 was designated as Nankai's anniversary. In December, the Nankai Institute of Economics moved back to Tianjin from Chongqing. After its reestablishment, National Nankai University comprised the College of Liberal Arts, College of Science, College of Political Economy, and College of Engineering, with a total of 16 departments. Additionally, it established the Institute of Economics, the Institute of Applied Chemistry, and the Institute of Frontier Humanities. Scholars such as Wu Daren, Bian Zhilin, Xiao Caiyu, Fu Zhufu, Gao Zhenheng, Li Guangtian, Luo Da'gang, Wang Dexi, Xie Guozhen, and Zhang Qingchang joined Nankai to teach.",
+    "token": 606,
+    "action": "On January 1, 1947, Nankai University, together with students from Yaohua High School and Nankai High School, held a protest against American military atrocities, joined by students from Peiyang University.",
+    "group": "Nankai University",
+    "evaluation_reason": "The protest against American military atrocities was a collective action involving students from Nankai University, Yaohua High School, Nankai High School, and Peiyang University. It can be reasonably attributed to Nankai University as a collective actor, as it involved a significant portion of its student body. The action plausibly represents the interests and capacity of Nankai University, as it was a coordinated protest involving multiple educational institutions, indicating a broader institutional stance rather than an individual act. The protest had a meaningful impact at the level of Nankai University, as it involved its students and was part of a larger collective action. Rewriting the subject as 'Nankai University' does not introduce a historical or factual error, as the protest is consistent with the university's history of student activism.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On January 1, 1947, Nankai University held a protest against American military atrocities, together with students from Yaohua High School and Nankai High School, joined by students from Peiyang University.",
+    "question": "What is the action of Nankai University when faced with foreign military presence and influence in early 1947?",
+    "event_id": "Nankai_University_0059"
+  }
+]

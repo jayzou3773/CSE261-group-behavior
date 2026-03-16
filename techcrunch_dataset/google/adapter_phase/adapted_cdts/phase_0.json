@@ -1,0 +1,41 @@
+{
+  "statements": [
+    "Google often adjusts its practices in response to legal and regulatory challenges.",
+    "Google invests in technologies that support its goals in AI and sustainability.",
+    "Google frequently innovates and expands its capabilities to maintain competitiveness.",
+    "Google consistently updates its features to improve security and user experience.",
+    "Google integrates AI to provide personalized and interactive user experiences.",
+    "Google updates its AI models and features to align with market trends.",
+    "Google prioritizes strategic positioning in competitive markets.",
+    "Google accelerates AI development by streamlining and consolidating its AI teams.",
+    "Google DeepMind is involved in advancing AI models for real-world simulations and complex problem-solving.",
+    "Google integrates generative AI into its products and services to enhance functionality and user interaction.",
+    "Google enhances its AI assistant, Gemini, with new features for more interactive user experiences.",
+    "Google addresses privacy concerns by introducing features like recall in its AI chatbot.",
+    "Google upgrades productivity tools with advanced AI features for better data analysis and visualization.",
+    "Google implements AI summaries in search results to improve user experience.",
+    "Google develops multimodal AI models to process and generate diverse types of data.",
+    "Google makes significant capital investments to accelerate AI progress.",
+    "Google participates in funding rounds for quantum computing startups to advance computing power.",
+    "Google acquires companies to enhance its position in competitive technology markets.",
+    "Google regularly updates its Pixel devices to enhance user experience and maintain competitiveness in the smartphone market.",
+    "Google introduces additional safeguards and privacy features for minors in response to regulatory pressures.",
+    "Google removes apps from the Play Store that pose security threats to users.",
+    "Google updates its AI principles to align with international law and human rights, emphasizing collaboration with governments."
+  ],
+  "gates": [
+    "Is Google involved in partnerships or collaborations to enhance its AI capabilities?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Google forms strategic partnerships to leverage expertise in AI development.",
+        "Google partners with other companies to enhance its generative AI capabilities.",
+        "Google invests in partnerships to expand the use of its AI platforms globally.",
+        "Google partners with companies like Anthropic to advance generative AI capabilities."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

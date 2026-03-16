@@ -1,0 +1,566 @@
+[
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 0,
+    "paragraph": "miHoYo was founded by three Shanghai Jiao Tong University computer science students- Cai Haoyu , Liu Wei , and Luo Yuhao , who shared a passion for technology and ACG culture. Before formally establishing miHoYo, the team collaborated on several projects. Their first project, an open-source literature community, earned them scholarships worth CNY 200,000 at a competition."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 1,
+    "paragraph": "In 2010, the students developed an isometric tile-based game engine called the \"Misato Engine\" or \"Misato2D\" using Adobe Flash Player . The name was inspired by Katsuragi Misato , a character from the Japanese franchise Neon Genesis Evangelion . Using an upgraded version of the engine, they developed a game called Legend of Saha for a Flash game development competition held during the second China Game Developers Conference in July of that year. The team won a CNY 30,000 cash prize provided by Shanda Games . Shanda Games subsequently outsourced them to develop a mini-game called Bubble Hero ."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 2,
+    "paragraph": "In January 2011, the three students established the miHoYo studio in the D32 university dormitory on their campus. Later that year, Liu Wei , representing the group, participated in the New Entrepreneur Talents competition and won third place. As a result, miHoYo was awarded a 50-square-meter office, located at No. 100 Qinzhou Road, along with a six-month term and a CNY 100,000 interest-free loan from the Eaglet Program of the Shanghai Technology Entrepreneurship Foundation for Graduates . They moved from the dormitory to the office in December. In the new space, each founder had a desk against the wall, while a large table was dedicated to comics and light novels."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 3,
+    "paragraph": "Since none of the founding students possessed artistic ability, they contracted Zhang Qinghua , also known as CiCi, via Tencent social media. At the time, Zhang was an undergraduate student in the Department of Animation at the School of Art and Design at Guangdong University of Technology . He was in the second half of his senior year when he met miHoYo's founders during his internship. The first character he was commissioned to design was Kiana Kaslana, the main character of their game FlyMe2theMoon . As the only artist on the team, he created all the artwork for their early titles. Zhang recounted his experience of working at their dormitory:"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 4,
+    "paragraph": "I stayed in Wei's dormitory for some time. When I went out or fetched water, I had to secretly avoid the dormitory supervisor. When I finished my art work and was about to return to Guangzhou to graduate, the day I walked out of the dormitory with my luggage, the supervisor took the initiative to say goodbye to me. In fact, she knew that I was not a student here, but she did not chase me away. This [was] my first impression of Shanghai, [which was] very good. 当时还在大伟哥宿舍借宿过一段时间，出门或者打水都要偷偷避开宿管。等我做完美术工作要回广州毕业时，提着行李走出宿舍的那天，宿管主动和我打招呼道别，其实她知道我不是这里的学生但也并没有赶我。这是我对上海的最初印象，挺好的。"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 5,
+    "paragraph": "miHoYo launched FlyMe2theMoon on the App Store on 28 September 2011, operating as an independent developer. The game's concept was based on \"Fly me to the moon\", the ending theme of the Neon Genesis Evangelion anime series. The song inspired the team to create a puzzle game centered on a \"magical girl flying [to] the moon.\" The game was developed using the Cocos2D software and the Box2D physics engine. The game's song, titled \"Moon Trip\", featured music composed by VOCALOID music producer Yu Jianliu and lyrics written by Lemonjolly. Yu utilised the Hatsune Miku voicebank for the song."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 6,
+    "paragraph": "FlyMe2theMoon achieved little financial success, leaving the three founders with a monthly income of only CNY 4,000. In search of an investor, Liu Wei represented the team in various university startup contests. Securing funding was challenging due to two factors: the non-mainstream status of anime and gaming culture in China at the time, and the fact that the group consisted solely of recent university graduates. After being rejected in these competitions, they eventually secured an angel investment of CNY 1,000,000 from Hangzhou Skye Network Technology Co., Ltd. . This proved to be miHoYo's only outside funding."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 7,
+    "paragraph": "Shanghai Mihoyo Network Technology Co., Ltd. was officially established on 13 February 2012. A member of the FlyMe2theMoon development team, Jin Zhicheng , left in March to accept a job offer at Cisco Systems Research & Development Co., Ltd. . He transferred his equity shares to Liu Wei and Luo Yuhao. Jin had primarily performed a small amount of program development work and did not participate in company management. [ citation needed ]"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 8,
+    "paragraph": "Zhang Qinghua, who had worked as an artist at 4399 Network Co., Ltd. joined miHoYo Co., Ltd. in February 2012 as an art director and supervisor. [ citation needed ]"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 9,
+    "paragraph": "Cai Haoyu legally represents the company and serves as its chairman and general manager; he is also the controlling shareholder and the actual controller. Liu Wei and Luo Yuhao serve as directors. Cai is the largest shareholder of miHoYo, controlling 41% of miHoYo's shares. Liu and Luo control 22.6% and 21.4%, of the shares respectively. The remaining 15% of the shares belong to Miyi Investment Co., Ltd. ."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 10,
+    "paragraph": "Moving on from FlyMe2theMoon , the miHoYo team aimed to create a more successful game. Inspired by the side-scrolling shooter game Zombie Town and their shared interest in the Japanese anime-manga series Highschool of the Dead , they created their first game since the company's formal founding: Zombiegal Kawaii , also known as Houkai Gakuen ."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 11,
+    "paragraph": "The project began in December 2011. It took the team three months just to create four or five demos for the game. The game was developed using the Unity engine and the Autodesk Maya computer graphics software. Over the next eight months, they expanded the gameplay, adjusted values, and added various game systems. The game's first version was released in November 2012, and the first public testing occurred in December of that year."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 12,
+    "paragraph": "There are many reasons why we made Guns Girl Z . When making this type of game, there was not much thought into the details. We wanted to make a game we want to play so we did it. We discovered that the top-ranking games at the App Store didn't have the types of games we wanted to play, so we made our own. The reason is that simple. 为什么要做《崩坏学园》这款游戏，有很多的理由。做这款游戏当时没有想游戏细分的问题，没有想太多，我们就想做一款自己喜欢玩的游戏，所以我们就做了。我们自己想玩游戏的时候，发现AppStore畅销榜上的游戏没有一款是我们想玩的，于是做款自己想玩的游戏，理由就是这么简单。"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 13,
+    "paragraph": "— Cai Haoyu, 2014"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 14,
+    "paragraph": "Guns Girl Z , also known as Houkai Gakuen 2 , a pick-up-and-play arcade action game, was launched in June 2013. Later in August, the team began working on server architecture design and generation. Work on the peripheral system and game graphics followed in November. Compared to Zombiegal Kawaii , the development time of Guns Girl Z was shorter because it utilised the underlying data, art assets, and core gameplay of the previous game, thus reducing the needed research and development. The core gameplay was further developed by copying and then converting the system of the game Puzzle and Dragons into an action game, a process that took three months. The content taken from Zombiegal Kawaii was expanded with the addition of new characters, weapons, and clothing sets. Testing started on 26 January 2014, and the game was released in March on the Bilibili platform."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 15,
+    "paragraph": "Though the game achieved some financial success, it suffered from many technical problems, such as top-up failure and server downtime, which were difficult for a team composed of only seven people to manage. Consequently, the company began employing its players as staff. Within the same year, the Honkai Impact 3rd project began, concurrent with the company's vision of creating the \"Honkai universe\"."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 16,
+    "paragraph": "The Honkai Impact 3rd project began in June 2014. On 6 July of that year, Cai Haoyu attended the GameLook Game Open Day conference in Shanghai, where he spoke on the development and promotion of Guns Girl Z . In his speech, he mentioned that the team was already working on the third Honkai game and that its core gameplay was currently in progress."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 17,
+    "paragraph": "In March 2015, miHoYo started developing its proprietary engines for the game. They created a physics-based animation system that could simulate the performance of various bodies based on physical formulas, resulting in more realistic character movements and destructive scene effects. This system also corrected abrupt transitions between animations, making them smoother and more natural. In addition, miHoYo developed its technologies for 3D modeling, light mapping, and real-time and pre-rendering systems. Content production for the game began in October 2015."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 18,
+    "paragraph": "The combat gameplay drew creative influences from game series Bayonetta and Devil May Cry . The development team also studied games like Guilty Gear Xrd , which utilized 3D cel-shading. Since no team member had prior experience with 3D projects, transitioning from 2D development presented a significant challenge. Creating the initial artwork, model, and animation Kiana Kaslana took six months. However, after a test run, the team decided to discard that work and restarted from scratch to establish the games' current system."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 19,
+    "paragraph": "Honkai Impact 3rd had its internal iOS beta in March 2016. It launched in September, underwent public testing, and was then officially released in October. Recurring characters such as Kiana Kaslana, Raiden Mei, and Bronya Zaychik appear in a story that differs from previous games in the franchise. The gameplay involves role playing and hack-and-slash action, and it also incorporates gacha mechanics. In addition to the game, it was followed by multiple supplementary media, including an anime series, graphic novels, comics, and promotional videos. Though miHoYo's earlier titles achieved success within Asia, the company did not reach global success until the release of Honkai Impact 3rd ."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 20,
+    "paragraph": "Following its release in Mainland China, subsequent international servers were opened: 22 February 2017, for Japan; 18 May 2017, for Taiwan; 17 October 2017, for South Korea; 1 November 2017, for Southeast Asia; and 28 March 2018, for North America and Europe. After initially being a mobile-exclusive game, Honkai Impact 3rd was made available for PC on 26 December 2019."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 21,
+    "paragraph": "Within two years after the release of Honkai Impact 3rd , the company rapidly expanded from seven-people to approximately 200 employees. Over 100 of these employees were involved in research and development. The team was notably young, with an average age of 29 years old. Employees under the age of thirty accounted for 84% of the total staff. Four years later, the employee count continued its rapid increase, surpassing 1,000."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 22,
+    "paragraph": "On 15 February 2017, miHoYo filed for an initial public offering with the China Securities Regulatory Commission , planning to raise over one billion Yuan. During the filing process, several concerns were highlighted regarding the company's financial stability. A prime concern was the company's significant dependent on a single intellectual property , the Honkai series . At the time on the initial filing, the main source of miHoYo's revenue was Guns Girl Z , accounting for 96.34% of its income. The risk was that the company might not successfully launch new products or update existing game content, potentially leading to a loss of users. Another major issue raised was the possibility that the company could fail to keep up with changing player preferences, causing the Honkai series to lose its appeal. On 19 December, miHoYo submitted an updated prospectus that included Honkai Impact 3rd in its revenue calculation, showing that the Honkai titles combined accounted for 98.82% of the total revenue. Due to unknown reasons, miHoYo ultimately withdrew its IPO application in 2020."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 23,
+    "paragraph": "In November 2018, miHoYo launched its official gamer community Miyoushe , also known as miHoYo BBS. While used to disseminate official game information and event peripherals, it also features practical tools for players, such as calculators and character-building simulations. Crucially, it serves as a content creation platform for players."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 24,
+    "paragraph": "The global counterpart, initially called miHoYo Forums, launched on 16 January 2020. It was announced as the official forum for Genshin Impact . Later, it got rebranded as \"HoYoLAB.\" The HoYoLAB app had begun closed beta testing on 1 June 2021 and officially launched on 15 July."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 25,
+    "paragraph": "In Chinese forums, the mascot Miyouji was revealed on 30 April 2020. Miyouji has different themed costumes following miHoYo's games, such as Guns Girl Z , Honkai Impact 3rd , Tears of Themis , and Genshin Impact . Miyouji is accompanied by a rabbit that appears in the forum's logo. HoYoLAB's mascot is Mimo, who also appears as the logo."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 26,
+    "paragraph": "Tears of Themis is an adventure visual novel game developed and published by miHoYo that combines romance and detective elements. The game released its first PV on 29 July 2019. It started its pre-registration on 29 July 2020, and officially went live on 30 July 2020. The game had a closed beta test for its international version in April and May 2021, and opened its pre-registration in June, reaching over 650,000 pre-registrations. The game received the Pocket Gamer People's Choice Award in 2022. The game takes place in the year 2030, in a sci-fi setting of the fictional city of Stellis. The player plays as a female defense lawyer who works with four male love interests to solve cases."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 27,
+    "paragraph": "When Honkai Impact 3rd went online and achieved a measure of results in September 2016, we began to think—and continued to think for around half a year—about what our next product was going to look like. For most of the first half of 2017, we were very anxious. What sort of product would we find \"exciting\" and \"out of imagination?\" So we returned to the beginning, to the question of \"what sort of game would we want to play?\" During that period, the thing we were playing most was open-world games, and these games all featured huge worlds and exploration experiences that surpassed our expectations. So, since we want to play these games, and are willing to make this sort of game, why don't we just do it? It was with this simple feeling that we began working on this project in 2017. But we realized later on that we had greatly underestimated the difficulty of creating an open world. 2016年9月，《崩坏3》上线並取得一定成绩之后。在接下来半年里，我们一直在思考下一款产品应该做成什么样子。整个 2017 年上半年我们都非常地焦灼，到底做什么样的产品才会让我们自己觉得 exciting、觉得 out of imagination。这又回到了我们的初心，就是我们自己想玩什么东西。那段时间，我们玩最多的是主机的开放世界游戏，这些游戏所带来的都是非常宏大的世界观和超出预期的探索体验。那么既然我们自己想玩这样的游戏，而且又愿意去做这样的游戏，我们就去做吧。就是抱著这样一个非常简单的想法，我们从 2017 年开始做这个项目。但后来我们才发现，我们大大低估了开放世界的制作难度。"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 28,
+    "paragraph": "— Liu Wei , 2020"
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 29,
+    "paragraph": "Genshin Impact began its development in January 2017 with the working title \" 崩坏4 \" . At that time, producer Cai Haoyu considered creating a new project to enhance miHoYo's core research and development capabilities and present products with significant quality improvement to players in the future. The idea of creating an open-world game came out of that. During the next seven months, the team tried several prototypes. After Cai played Nintendo 's The Legend of Zelda: Breath of the Wild , the team took inspiration from the game's world exploration experience. Other inspirations came from the random events of Grand Theft Auto , the strategy in Divinity: Original Sin , and game developer Naughty Dog ."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 30,
+    "paragraph": "The production team initially had 150 people. They underestimated the difficulty of creating an open world, so it grew to 300 people by mid-2019, then 500 by April 2020, and then 700 by February 2021. The research and development cost of the project began with 25 million USD and then exceeded 100 million, which was recouped two weeks after the game's release. Much of the game's budget was invested in music production. Yu-Peng Chen joined the project as a music producer and composed the scores for the Mondstadt and Liyue regions. Zhang Qinghua served as the senior art director."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 31,
+    "paragraph": "Genshin Impact had its first beta testing in June 2019, focused on core gameplay mechanisms and the Mondstadt region. In early 2020, the overseas promotion of the game was affected by the COVID-19 pandemic . Development also got delayed by a month as working from home was almost impossible, and employees could not access office equipment. The second beta testing came in March and featured Liyue , and then the third beta testing came in July. The game was released on 28 September 2020."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 32,
+    "paragraph": "Lumi is a virtual actress and YouTuber created by miHoYo, and is an attempt by miHoYo in another field of anime culture. Lumi uses Unreal Engine and motion capture technology to achieve high-quality cell-shading and rendering, as well as realistic movements, facial expressions, and skin texture. On 14 May 2020, the bilibili account \"VAN0va\" uploaded the first dance video \"N0va LookDev Test\", which was not initially announced as a miHoYo work. Later, miHoYo officially revealed its identity with Lumi on 4 August 2020, when it released the dynamic desktop wallpaper software \"N0va Desktop\". On 15 July 2022, Lumi launched her first live stream on bilibili, which immediately topped the bilibili live stream popularity list. The half-hour live stream attracted a total of 6.6 million viewers. Lumi is part of miHoYo's N0va Desktop project, which allows users to interact with Lumi on their desktop or mobile devices. The N0va Desktop app was released for PC in August 2020, and for Android devices in December 2020. As of mid-2024, N0va Desktop appears to have been discontinued. Its official website has been taken offline, and its X account has shown no recent activity. Products related to HoYoverse website were removed. The associated virtual character, Lumi, also appears inactive, with her last known social media post being a YouTube video uploaded on 30 December 2024."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 33,
+    "paragraph": "On 14 February 2022, miHoYo announced the launch of a new brand \"HoYoverse\" for markets outside Greater China , which would be operated by a Singaporean company Cognosphere Pte., Ltd. established in 2021. Cai Haoyu served as the company's CEO. The official statement said that HoYoverse's goal is \"to create and deliver immersive virtual world experiences for global players\", including technology research in areas such as artificial intelligence, cloud computing, and industrial capability building. On 18 July 2022, HoYoverse announced the opening of its new headquarters in Jurong East , Singapore , which would serve as the base for its metaverse-related operations announced earlier this year. HoYoverse would build a team of hundreds of people at its Jurong East office. HoYoverse has also set up studios in Montreal , Los Angeles , Singapore , Tokyo , Seoul and other places. However, starting from 2022, some of HoYoverse's collaboration events and merchandises outside China in some regional markets still mention miHoYo, or jointly refer to \"miHoYo / HoYoverse\"."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 34,
+    "paragraph": "In September 2023, the board of directors of miHoYo passed a resolution that Cai Haoyu would no longer serve as the legal representative and chairman of miHoYo, and his position would be taken over by Liu Wei . Several media reported that Cai would move to North America , and has been interested in the large language models . miHoYo responded to the press that Cai would \"continue to devote himself to the research and application of cutting-edge technology, the development of new projects, and the connection of domestic and overseas R&D resources.\""
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 35,
+    "paragraph": "Honkai: Star Rail is a turn-based role-playing video game developed and published by miHoYo as part of its Honkai series . The game is set in a space fantasy universe, where the player assumes the role of a Trailblazer who follows the guidance of Akivili, the Aeon of Trailblaze, and travels across various planets using a train called the Astral Express. The game features fantasy elements with myths and legends integrated into a space sci-fi story. The game was first announced on social media on 5 October 2021, and began its \"Origin Test\" phase on 8 October. The game entered its \"Jump Test\" phase on 10 February 2023, for PC, Android and iOS platforms, and launched on 26 April 2023. The game was then ported to PlayStation 5 on 11 October 2023, with the PlayStation 4 version still yet to be announced."
+  },
+  {
+    "section": "History",
+    "subsection": "History",
+    "paragraph_id": 36,
+    "paragraph": "Zenless Zone Zero is an urban fantasy action role-playing game developed and published by miHoYo, set in a futuristic world where a strange natural disaster called the Hollows has taken place. Only one metropolis, New Eridu, managed to withstand the disaster. It leverages vital technology and resources to combat the Hollow threat. Within New Eridu, players assume the role of a Proxy, an expert adept in navigating the perilous Hollow terrains, offering guidance to those who have to enter these dangerous zones. The game released its first trailer on 13 May 2022, and opened for pre-registration and closed beta recruitment. The game had its first closed beta test, known as the \"Tuning Test\", on 5 August 2022. A second closed beta, known as the \"Equalizing Test\", was held on 24 November 2023. A third closed beta, known as the \"Amplifying Test\", was held on 18 April 2024. A technical test for the PS5 was announced on 9 April and was held on 25 April 2024. The game was launched simultaneously on 4 July 2024 for PC, mobile, and PS5 platforms."
+  },
+  {
+    "section": "History",
+    "subsection": "2011–2012: Founding years and first game",
+    "paragraph_id": 0,
+    "paragraph": "miHoYo was founded by three Shanghai Jiao Tong University computer science students- Cai Haoyu , Liu Wei , and Luo Yuhao , who shared a passion for technology and ACG culture. Before formally establishing miHoYo, the team collaborated on several projects. Their first project, an open-source literature community, earned them scholarships worth CNY 200,000 at a competition."
+  },
+  {
+    "section": "History",
+    "subsection": "2011–2012: Founding years and first game",
+    "paragraph_id": 1,
+    "paragraph": "In 2010, the students developed an isometric tile-based game engine called the \"Misato Engine\" or \"Misato2D\" using Adobe Flash Player . The name was inspired by Katsuragi Misato , a character from the Japanese franchise Neon Genesis Evangelion . Using an upgraded version of the engine, they developed a game called Legend of Saha for a Flash game development competition held during the second China Game Developers Conference in July of that year. The team won a CNY 30,000 cash prize provided by Shanda Games . Shanda Games subsequently outsourced them to develop a mini-game called Bubble Hero ."
+  },
+  {
+    "section": "History",
+    "subsection": "2011–2012: Founding years and first game",
+    "paragraph_id": 2,
+    "paragraph": "In January 2011, the three students established the miHoYo studio in the D32 university dormitory on their campus. Later that year, Liu Wei , representing the group, participated in the New Entrepreneur Talents competition and won third place. As a result, miHoYo was awarded a 50-square-meter office, located at No. 100 Qinzhou Road, along with a six-month term and a CNY 100,000 interest-free loan from the Eaglet Program of the Shanghai Technology Entrepreneurship Foundation for Graduates . They moved from the dormitory to the office in December. In the new space, each founder had a desk against the wall, while a large table was dedicated to comics and light novels."
+  },
+  {
+    "section": "History",
+    "subsection": "2011–2012: Founding years and first game",
+    "paragraph_id": 3,
+    "paragraph": "Since none of the founding students possessed artistic ability, they contracted Zhang Qinghua , also known as CiCi, via Tencent social media. At the time, Zhang was an undergraduate student in the Department of Animation at the School of Art and Design at Guangdong University of Technology . He was in the second half of his senior year when he met miHoYo's founders during his internship. The first character he was commissioned to design was Kiana Kaslana, the main character of their game FlyMe2theMoon . As the only artist on the team, he created all the artwork for their early titles. Zhang recounted his experience of working at their dormitory:"
+  },
+  {
+    "section": "History",
+    "subsection": "2011–2012: Founding years and first game",
+    "paragraph_id": 4,
+    "paragraph": "I stayed in Wei's dormitory for some time. When I went out or fetched water, I had to secretly avoid the dormitory supervisor. When I finished my art work and was about to return to Guangzhou to graduate, the day I walked out of the dormitory with my luggage, the supervisor took the initiative to say goodbye to me. In fact, she knew that I was not a student here, but she did not chase me away. This [was] my first impression of Shanghai, [which was] very good. 当时还在大伟哥宿舍借宿过一段时间，出门或者打水都要偷偷避开宿管。等我做完美术工作要回广州毕业时，提着行李走出宿舍的那天，宿管主动和我打招呼道别，其实她知道我不是这里的学生但也并没有赶我。这是我对上海的最初印象，挺好的。"
+  },
+  {
+    "section": "History",
+    "subsection": "2011–2012: Founding years and first game",
+    "paragraph_id": 5,
+    "paragraph": "miHoYo launched FlyMe2theMoon on the App Store on 28 September 2011, operating as an independent developer. The game's concept was based on \"Fly me to the moon\", the ending theme of the Neon Genesis Evangelion anime series. The song inspired the team to create a puzzle game centered on a \"magical girl flying [to] the moon.\" The game was developed using the Cocos2D software and the Box2D physics engine. The game's song, titled \"Moon Trip\", featured music composed by VOCALOID music producer Yu Jianliu and lyrics written by Lemonjolly. Yu utilised the Hatsune Miku voicebank for the song."
+  },
+  {
+    "section": "History",
+    "subsection": "2011–2012: Founding years and first game",
+    "paragraph_id": 6,
+    "paragraph": "FlyMe2theMoon achieved little financial success, leaving the three founders with a monthly income of only CNY 4,000. In search of an investor, Liu Wei represented the team in various university startup contests. Securing funding was challenging due to two factors: the non-mainstream status of anime and gaming culture in China at the time, and the fact that the group consisted solely of recent university graduates. After being rejected in these competitions, they eventually secured an angel investment of CNY 1,000,000 from Hangzhou Skye Network Technology Co., Ltd. . This proved to be miHoYo's only outside funding."
+  },
+  {
+    "section": "History",
+    "subsection": "Studio business",
+    "paragraph_id": 0,
+    "paragraph": "In January 2011, the three students established the miHoYo studio in the D32 university dormitory on their campus. Later that year, Liu Wei , representing the group, participated in the New Entrepreneur Talents competition and won third place. As a result, miHoYo was awarded a 50-square-meter office, located at No. 100 Qinzhou Road, along with a six-month term and a CNY 100,000 interest-free loan from the Eaglet Program of the Shanghai Technology Entrepreneurship Foundation for Graduates . They moved from the dormitory to the office in December. In the new space, each founder had a desk against the wall, while a large table was dedicated to comics and light novels."
+  },
+  {
+    "section": "History",
+    "subsection": "Studio business",
+    "paragraph_id": 1,
+    "paragraph": "Since none of the founding students possessed artistic ability, they contracted Zhang Qinghua , also known as CiCi, via Tencent social media. At the time, Zhang was an undergraduate student in the Department of Animation at the School of Art and Design at Guangdong University of Technology . He was in the second half of his senior year when he met miHoYo's founders during his internship. The first character he was commissioned to design was Kiana Kaslana, the main character of their game FlyMe2theMoon . As the only artist on the team, he created all the artwork for their early titles. Zhang recounted his experience of working at their dormitory:"
+  },
+  {
+    "section": "History",
+    "subsection": "Studio business",
+    "paragraph_id": 2,
+    "paragraph": "I stayed in Wei's dormitory for some time. When I went out or fetched water, I had to secretly avoid the dormitory supervisor. When I finished my art work and was about to return to Guangzhou to graduate, the day I walked out of the dormitory with my luggage, the supervisor took the initiative to say goodbye to me. In fact, she knew that I was not a student here, but she did not chase me away. This [was] my first impression of Shanghai, [which was] very good. 当时还在大伟哥宿舍借宿过一段时间，出门或者打水都要偷偷避开宿管。等我做完美术工作要回广州毕业时，提着行李走出宿舍的那天，宿管主动和我打招呼道别，其实她知道我不是这里的学生但也并没有赶我。这是我对上海的最初印象，挺好的。"
+  },
+  {
+    "section": "History",
+    "subsection": "<i>FlyMe2theMoon</i>",
+    "paragraph_id": 0,
+    "paragraph": "miHoYo launched FlyMe2theMoon on the App Store on 28 September 2011, operating as an independent developer. The game's concept was based on \"Fly me to the moon\", the ending theme of the Neon Genesis Evangelion anime series. The song inspired the team to create a puzzle game centered on a \"magical girl flying [to] the moon.\" The game was developed using the Cocos2D software and the Box2D physics engine. The game's song, titled \"Moon Trip\", featured music composed by VOCALOID music producer Yu Jianliu and lyrics written by Lemonjolly. Yu utilised the Hatsune Miku voicebank for the song."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>FlyMe2theMoon</i>",
+    "paragraph_id": 1,
+    "paragraph": "FlyMe2theMoon achieved little financial success, leaving the three founders with a monthly income of only CNY 4,000. In search of an investor, Liu Wei represented the team in various university startup contests. Securing funding was challenging due to two factors: the non-mainstream status of anime and gaming culture in China at the time, and the fact that the group consisted solely of recent university graduates. After being rejected in these competitions, they eventually secured an angel investment of CNY 1,000,000 from Hangzhou Skye Network Technology Co., Ltd. . This proved to be miHoYo's only outside funding."
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 0,
+    "paragraph": "Shanghai Mihoyo Network Technology Co., Ltd. was officially established on 13 February 2012. A member of the FlyMe2theMoon development team, Jin Zhicheng , left in March to accept a job offer at Cisco Systems Research & Development Co., Ltd. . He transferred his equity shares to Liu Wei and Luo Yuhao. Jin had primarily performed a small amount of program development work and did not participate in company management. [ citation needed ]"
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 1,
+    "paragraph": "Zhang Qinghua, who had worked as an artist at 4399 Network Co., Ltd. joined miHoYo Co., Ltd. in February 2012 as an art director and supervisor. [ citation needed ]"
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 2,
+    "paragraph": "Cai Haoyu legally represents the company and serves as its chairman and general manager; he is also the controlling shareholder and the actual controller. Liu Wei and Luo Yuhao serve as directors. Cai is the largest shareholder of miHoYo, controlling 41% of miHoYo's shares. Liu and Luo control 22.6% and 21.4%, of the shares respectively. The remaining 15% of the shares belong to Miyi Investment Co., Ltd. ."
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 3,
+    "paragraph": "Moving on from FlyMe2theMoon , the miHoYo team aimed to create a more successful game. Inspired by the side-scrolling shooter game Zombie Town and their shared interest in the Japanese anime-manga series Highschool of the Dead , they created their first game since the company's formal founding: Zombiegal Kawaii , also known as Houkai Gakuen ."
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 4,
+    "paragraph": "The project began in December 2011. It took the team three months just to create four or five demos for the game. The game was developed using the Unity engine and the Autodesk Maya computer graphics software. Over the next eight months, they expanded the gameplay, adjusted values, and added various game systems. The game's first version was released in November 2012, and the first public testing occurred in December of that year."
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 5,
+    "paragraph": "There are many reasons why we made Guns Girl Z . When making this type of game, there was not much thought into the details. We wanted to make a game we want to play so we did it. We discovered that the top-ranking games at the App Store didn't have the types of games we wanted to play, so we made our own. The reason is that simple. 为什么要做《崩坏学园》这款游戏，有很多的理由。做这款游戏当时没有想游戏细分的问题，没有想太多，我们就想做一款自己喜欢玩的游戏，所以我们就做了。我们自己想玩游戏的时候，发现AppStore畅销榜上的游戏没有一款是我们想玩的，于是做款自己想玩的游戏，理由就是这么简单。"
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 6,
+    "paragraph": "— Cai Haoyu, 2014"
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 7,
+    "paragraph": "Guns Girl Z , also known as Houkai Gakuen 2 , a pick-up-and-play arcade action game, was launched in June 2013. Later in August, the team began working on server architecture design and generation. Work on the peripheral system and game graphics followed in November. Compared to Zombiegal Kawaii , the development time of Guns Girl Z was shorter because it utilised the underlying data, art assets, and core gameplay of the previous game, thus reducing the needed research and development. The core gameplay was further developed by copying and then converting the system of the game Puzzle and Dragons into an action game, a process that took three months. The content taken from Zombiegal Kawaii was expanded with the addition of new characters, weapons, and clothing sets. Testing started on 26 January 2014, and the game was released in March on the Bilibili platform."
+  },
+  {
+    "section": "History",
+    "subsection": "2012–2016: Company formation and first <i>Honkai</i> titles",
+    "paragraph_id": 8,
+    "paragraph": "Though the game achieved some financial success, it suffered from many technical problems, such as top-up failure and server downtime, which were difficult for a team composed of only seven people to manage. Consequently, the company began employing its players as staff. Within the same year, the Honkai Impact 3rd project began, concurrent with the company's vision of creating the \"Honkai universe\"."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Zombiegal Kawaii</i>",
+    "paragraph_id": 0,
+    "paragraph": "Moving on from FlyMe2theMoon , the miHoYo team aimed to create a more successful game. Inspired by the side-scrolling shooter game Zombie Town and their shared interest in the Japanese anime-manga series Highschool of the Dead , they created their first game since the company's formal founding: Zombiegal Kawaii , also known as Houkai Gakuen ."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Zombiegal Kawaii</i>",
+    "paragraph_id": 1,
+    "paragraph": "The project began in December 2011. It took the team three months just to create four or five demos for the game. The game was developed using the Unity engine and the Autodesk Maya computer graphics software. Over the next eight months, they expanded the gameplay, adjusted values, and added various game systems. The game's first version was released in November 2012, and the first public testing occurred in December of that year."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Guns Girl Z</i>",
+    "paragraph_id": 0,
+    "paragraph": "There are many reasons why we made Guns Girl Z . When making this type of game, there was not much thought into the details. We wanted to make a game we want to play so we did it. We discovered that the top-ranking games at the App Store didn't have the types of games we wanted to play, so we made our own. The reason is that simple. 为什么要做《崩坏学园》这款游戏，有很多的理由。做这款游戏当时没有想游戏细分的问题，没有想太多，我们就想做一款自己喜欢玩的游戏，所以我们就做了。我们自己想玩游戏的时候，发现AppStore畅销榜上的游戏没有一款是我们想玩的，于是做款自己想玩的游戏，理由就是这么简单。"
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Guns Girl Z</i>",
+    "paragraph_id": 1,
+    "paragraph": "— Cai Haoyu, 2014"
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Guns Girl Z</i>",
+    "paragraph_id": 2,
+    "paragraph": "Guns Girl Z , also known as Houkai Gakuen 2 , a pick-up-and-play arcade action game, was launched in June 2013. Later in August, the team began working on server architecture design and generation. Work on the peripheral system and game graphics followed in November. Compared to Zombiegal Kawaii , the development time of Guns Girl Z was shorter because it utilised the underlying data, art assets, and core gameplay of the previous game, thus reducing the needed research and development. The core gameplay was further developed by copying and then converting the system of the game Puzzle and Dragons into an action game, a process that took three months. The content taken from Zombiegal Kawaii was expanded with the addition of new characters, weapons, and clothing sets. Testing started on 26 January 2014, and the game was released in March on the Bilibili platform."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Guns Girl Z</i>",
+    "paragraph_id": 3,
+    "paragraph": "Though the game achieved some financial success, it suffered from many technical problems, such as top-up failure and server downtime, which were difficult for a team composed of only seven people to manage. Consequently, the company began employing its players as staff. Within the same year, the Honkai Impact 3rd project began, concurrent with the company's vision of creating the \"Honkai universe\"."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 0,
+    "paragraph": "The Honkai Impact 3rd project began in June 2014. On 6 July of that year, Cai Haoyu attended the GameLook Game Open Day conference in Shanghai, where he spoke on the development and promotion of Guns Girl Z . In his speech, he mentioned that the team was already working on the third Honkai game and that its core gameplay was currently in progress."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 1,
+    "paragraph": "In March 2015, miHoYo started developing its proprietary engines for the game. They created a physics-based animation system that could simulate the performance of various bodies based on physical formulas, resulting in more realistic character movements and destructive scene effects. This system also corrected abrupt transitions between animations, making them smoother and more natural. In addition, miHoYo developed its technologies for 3D modeling, light mapping, and real-time and pre-rendering systems. Content production for the game began in October 2015."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 2,
+    "paragraph": "The combat gameplay drew creative influences from game series Bayonetta and Devil May Cry . The development team also studied games like Guilty Gear Xrd , which utilized 3D cel-shading. Since no team member had prior experience with 3D projects, transitioning from 2D development presented a significant challenge. Creating the initial artwork, model, and animation Kiana Kaslana took six months. However, after a test run, the team decided to discard that work and restarted from scratch to establish the games' current system."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 3,
+    "paragraph": "Honkai Impact 3rd had its internal iOS beta in March 2016. It launched in September, underwent public testing, and was then officially released in October. Recurring characters such as Kiana Kaslana, Raiden Mei, and Bronya Zaychik appear in a story that differs from previous games in the franchise. The gameplay involves role playing and hack-and-slash action, and it also incorporates gacha mechanics. In addition to the game, it was followed by multiple supplementary media, including an anime series, graphic novels, comics, and promotional videos. Though miHoYo's earlier titles achieved success within Asia, the company did not reach global success until the release of Honkai Impact 3rd ."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 4,
+    "paragraph": "Following its release in Mainland China, subsequent international servers were opened: 22 February 2017, for Japan; 18 May 2017, for Taiwan; 17 October 2017, for South Korea; 1 November 2017, for Southeast Asia; and 28 March 2018, for North America and Europe. After initially being a mobile-exclusive game, Honkai Impact 3rd was made available for PC on 26 December 2019."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 5,
+    "paragraph": "Within two years after the release of Honkai Impact 3rd , the company rapidly expanded from seven-people to approximately 200 employees. Over 100 of these employees were involved in research and development. The team was notably young, with an average age of 29 years old. Employees under the age of thirty accounted for 84% of the total staff. Four years later, the employee count continued its rapid increase, surpassing 1,000."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 6,
+    "paragraph": "On 15 February 2017, miHoYo filed for an initial public offering with the China Securities Regulatory Commission , planning to raise over one billion Yuan. During the filing process, several concerns were highlighted regarding the company's financial stability. A prime concern was the company's significant dependent on a single intellectual property , the Honkai series . At the time on the initial filing, the main source of miHoYo's revenue was Guns Girl Z , accounting for 96.34% of its income. The risk was that the company might not successfully launch new products or update existing game content, potentially leading to a loss of users. Another major issue raised was the possibility that the company could fail to keep up with changing player preferences, causing the Honkai series to lose its appeal. On 19 December, miHoYo submitted an updated prospectus that included Honkai Impact 3rd in its revenue calculation, showing that the Honkai titles combined accounted for 98.82% of the total revenue. Due to unknown reasons, miHoYo ultimately withdrew its IPO application in 2020."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 7,
+    "paragraph": "In November 2018, miHoYo launched its official gamer community Miyoushe , also known as miHoYo BBS. While used to disseminate official game information and event peripherals, it also features practical tools for players, such as calculators and character-building simulations. Crucially, it serves as a content creation platform for players."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 8,
+    "paragraph": "The global counterpart, initially called miHoYo Forums, launched on 16 January 2020. It was announced as the official forum for Genshin Impact . Later, it got rebranded as \"HoYoLAB.\" The HoYoLAB app had begun closed beta testing on 1 June 2021 and officially launched on 15 July."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 9,
+    "paragraph": "In Chinese forums, the mascot Miyouji was revealed on 30 April 2020. Miyouji has different themed costumes following miHoYo's games, such as Guns Girl Z , Honkai Impact 3rd , Tears of Themis , and Genshin Impact . Miyouji is accompanied by a rabbit that appears in the forum's logo. HoYoLAB's mascot is Mimo, who also appears as the logo."
+  },
+  {
+    "section": "History",
+    "subsection": "2016–2020: Breakthrough with <i>Honkai Impact 3rd</i>",
+    "paragraph_id": 10,
+    "paragraph": "Tears of Themis is an adventure visual novel game developed and published by miHoYo that combines romance and detective elements. The game released its first PV on 29 July 2019. It started its pre-registration on 29 July 2020, and officially went live on 30 July 2020. The game had a closed beta test for its international version in April and May 2021, and opened its pre-registration in June, reaching over 650,000 pre-registrations. The game received the Pocket Gamer People's Choice Award in 2022. The game takes place in the year 2030, in a sci-fi setting of the fictional city of Stellis. The player plays as a female defense lawyer who works with four male love interests to solve cases."
+  },
+  {
+    "section": "History",
+    "subsection": "Company growth and risks",
+    "paragraph_id": 0,
+    "paragraph": "Within two years after the release of Honkai Impact 3rd , the company rapidly expanded from seven-people to approximately 200 employees. Over 100 of these employees were involved in research and development. The team was notably young, with an average age of 29 years old. Employees under the age of thirty accounted for 84% of the total staff. Four years later, the employee count continued its rapid increase, surpassing 1,000."
+  },
+  {
+    "section": "History",
+    "subsection": "Company growth and risks",
+    "paragraph_id": 1,
+    "paragraph": "On 15 February 2017, miHoYo filed for an initial public offering with the China Securities Regulatory Commission , planning to raise over one billion Yuan. During the filing process, several concerns were highlighted regarding the company's financial stability. A prime concern was the company's significant dependent on a single intellectual property , the Honkai series . At the time on the initial filing, the main source of miHoYo's revenue was Guns Girl Z , accounting for 96.34% of its income. The risk was that the company might not successfully launch new products or update existing game content, potentially leading to a loss of users. Another major issue raised was the possibility that the company could fail to keep up with changing player preferences, causing the Honkai series to lose its appeal. On 19 December, miHoYo submitted an updated prospectus that included Honkai Impact 3rd in its revenue calculation, showing that the Honkai titles combined accounted for 98.82% of the total revenue. Due to unknown reasons, miHoYo ultimately withdrew its IPO application in 2020."
+  },
+  {
+    "section": "History",
+    "subsection": "Official gamer forums",
+    "paragraph_id": 0,
+    "paragraph": "In November 2018, miHoYo launched its official gamer community Miyoushe , also known as miHoYo BBS. While used to disseminate official game information and event peripherals, it also features practical tools for players, such as calculators and character-building simulations. Crucially, it serves as a content creation platform for players."
+  },
+  {
+    "section": "History",
+    "subsection": "Official gamer forums",
+    "paragraph_id": 1,
+    "paragraph": "The global counterpart, initially called miHoYo Forums, launched on 16 January 2020. It was announced as the official forum for Genshin Impact . Later, it got rebranded as \"HoYoLAB.\" The HoYoLAB app had begun closed beta testing on 1 June 2021 and officially launched on 15 July."
+  },
+  {
+    "section": "History",
+    "subsection": "Official gamer forums",
+    "paragraph_id": 2,
+    "paragraph": "In Chinese forums, the mascot Miyouji was revealed on 30 April 2020. Miyouji has different themed costumes following miHoYo's games, such as Guns Girl Z , Honkai Impact 3rd , Tears of Themis , and Genshin Impact . Miyouji is accompanied by a rabbit that appears in the forum's logo. HoYoLAB's mascot is Mimo, who also appears as the logo."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Tears of Themis</i>",
+    "paragraph_id": 0,
+    "paragraph": "Tears of Themis is an adventure visual novel game developed and published by miHoYo that combines romance and detective elements. The game released its first PV on 29 July 2019. It started its pre-registration on 29 July 2020, and officially went live on 30 July 2020. The game had a closed beta test for its international version in April and May 2021, and opened its pre-registration in June, reaching over 650,000 pre-registrations. The game received the Pocket Gamer People's Choice Award in 2022. The game takes place in the year 2030, in a sci-fi setting of the fictional city of Stellis. The player plays as a female defense lawyer who works with four male love interests to solve cases."
+  },
+  {
+    "section": "History",
+    "subsection": "2020–2022: Rise to global prominence with <i>Genshin Impact</i>",
+    "paragraph_id": 0,
+    "paragraph": "When Honkai Impact 3rd went online and achieved a measure of results in September 2016, we began to think—and continued to think for around half a year—about what our next product was going to look like. For most of the first half of 2017, we were very anxious. What sort of product would we find \"exciting\" and \"out of imagination?\" So we returned to the beginning, to the question of \"what sort of game would we want to play?\" During that period, the thing we were playing most was open-world games, and these games all featured huge worlds and exploration experiences that surpassed our expectations. So, since we want to play these games, and are willing to make this sort of game, why don't we just do it? It was with this simple feeling that we began working on this project in 2017. But we realized later on that we had greatly underestimated the difficulty of creating an open world. 2016年9月，《崩坏3》上线並取得一定成绩之后。在接下来半年里，我们一直在思考下一款产品应该做成什么样子。整个 2017 年上半年我们都非常地焦灼，到底做什么样的产品才会让我们自己觉得 exciting、觉得 out of imagination。这又回到了我们的初心，就是我们自己想玩什么东西。那段时间，我们玩最多的是主机的开放世界游戏，这些游戏所带来的都是非常宏大的世界观和超出预期的探索体验。那么既然我们自己想玩这样的游戏，而且又愿意去做这样的游戏，我们就去做吧。就是抱著这样一个非常简单的想法，我们从 2017 年开始做这个项目。但后来我们才发现，我们大大低估了开放世界的制作难度。"
+  },
+  {
+    "section": "History",
+    "subsection": "2020–2022: Rise to global prominence with <i>Genshin Impact</i>",
+    "paragraph_id": 1,
+    "paragraph": "— Liu Wei , 2020"
+  },
+  {
+    "section": "History",
+    "subsection": "2020–2022: Rise to global prominence with <i>Genshin Impact</i>",
+    "paragraph_id": 2,
+    "paragraph": "Genshin Impact began its development in January 2017 with the working title \" 崩坏4 \" . At that time, producer Cai Haoyu considered creating a new project to enhance miHoYo's core research and development capabilities and present products with significant quality improvement to players in the future. The idea of creating an open-world game came out of that. During the next seven months, the team tried several prototypes. After Cai played Nintendo 's The Legend of Zelda: Breath of the Wild , the team took inspiration from the game's world exploration experience. Other inspirations came from the random events of Grand Theft Auto , the strategy in Divinity: Original Sin , and game developer Naughty Dog ."
+  },
+  {
+    "section": "History",
+    "subsection": "2020–2022: Rise to global prominence with <i>Genshin Impact</i>",
+    "paragraph_id": 3,
+    "paragraph": "The production team initially had 150 people. They underestimated the difficulty of creating an open world, so it grew to 300 people by mid-2019, then 500 by April 2020, and then 700 by February 2021. The research and development cost of the project began with 25 million USD and then exceeded 100 million, which was recouped two weeks after the game's release. Much of the game's budget was invested in music production. Yu-Peng Chen joined the project as a music producer and composed the scores for the Mondstadt and Liyue regions. Zhang Qinghua served as the senior art director."
+  },
+  {
+    "section": "History",
+    "subsection": "2020–2022: Rise to global prominence with <i>Genshin Impact</i>",
+    "paragraph_id": 4,
+    "paragraph": "Genshin Impact had its first beta testing in June 2019, focused on core gameplay mechanisms and the Mondstadt region. In early 2020, the overseas promotion of the game was affected by the COVID-19 pandemic . Development also got delayed by a month as working from home was almost impossible, and employees could not access office equipment. The second beta testing came in March and featured Liyue , and then the third beta testing came in July. The game was released on 28 September 2020."
+  },
+  {
+    "section": "History",
+    "subsection": "2020–2022: Rise to global prominence with <i>Genshin Impact</i>",
+    "paragraph_id": 5,
+    "paragraph": "Lumi is a virtual actress and YouTuber created by miHoYo, and is an attempt by miHoYo in another field of anime culture. Lumi uses Unreal Engine and motion capture technology to achieve high-quality cell-shading and rendering, as well as realistic movements, facial expressions, and skin texture. On 14 May 2020, the bilibili account \"VAN0va\" uploaded the first dance video \"N0va LookDev Test\", which was not initially announced as a miHoYo work. Later, miHoYo officially revealed its identity with Lumi on 4 August 2020, when it released the dynamic desktop wallpaper software \"N0va Desktop\". On 15 July 2022, Lumi launched her first live stream on bilibili, which immediately topped the bilibili live stream popularity list. The half-hour live stream attracted a total of 6.6 million viewers. Lumi is part of miHoYo's N0va Desktop project, which allows users to interact with Lumi on their desktop or mobile devices. The N0va Desktop app was released for PC in August 2020, and for Android devices in December 2020. As of mid-2024, N0va Desktop appears to have been discontinued. Its official website has been taken offline, and its X account has shown no recent activity. Products related to HoYoverse website were removed. The associated virtual character, Lumi, also appears inactive, with her last known social media post being a YouTube video uploaded on 30 December 2024."
+  },
+  {
+    "section": "History",
+    "subsection": "Lumi and <i>N0va Desktop</i>",
+    "paragraph_id": 0,
+    "paragraph": "Lumi is a virtual actress and YouTuber created by miHoYo, and is an attempt by miHoYo in another field of anime culture. Lumi uses Unreal Engine and motion capture technology to achieve high-quality cell-shading and rendering, as well as realistic movements, facial expressions, and skin texture. On 14 May 2020, the bilibili account \"VAN0va\" uploaded the first dance video \"N0va LookDev Test\", which was not initially announced as a miHoYo work. Later, miHoYo officially revealed its identity with Lumi on 4 August 2020, when it released the dynamic desktop wallpaper software \"N0va Desktop\". On 15 July 2022, Lumi launched her first live stream on bilibili, which immediately topped the bilibili live stream popularity list. The half-hour live stream attracted a total of 6.6 million viewers. Lumi is part of miHoYo's N0va Desktop project, which allows users to interact with Lumi on their desktop or mobile devices. The N0va Desktop app was released for PC in August 2020, and for Android devices in December 2020. As of mid-2024, N0va Desktop appears to have been discontinued. Its official website has been taken offline, and its X account has shown no recent activity. Products related to HoYoverse website were removed. The associated virtual character, Lumi, also appears inactive, with her last known social media post being a YouTube video uploaded on 30 December 2024."
+  },
+  {
+    "section": "History",
+    "subsection": "2022–present: HoYoverse rebranding and expansion",
+    "paragraph_id": 0,
+    "paragraph": "On 14 February 2022, miHoYo announced the launch of a new brand \"HoYoverse\" for markets outside Greater China , which would be operated by a Singaporean company Cognosphere Pte., Ltd. established in 2021. Cai Haoyu served as the company's CEO. The official statement said that HoYoverse's goal is \"to create and deliver immersive virtual world experiences for global players\", including technology research in areas such as artificial intelligence, cloud computing, and industrial capability building. On 18 July 2022, HoYoverse announced the opening of its new headquarters in Jurong East , Singapore , which would serve as the base for its metaverse-related operations announced earlier this year. HoYoverse would build a team of hundreds of people at its Jurong East office. HoYoverse has also set up studios in Montreal , Los Angeles , Singapore , Tokyo , Seoul and other places. However, starting from 2022, some of HoYoverse's collaboration events and merchandises outside China in some regional markets still mention miHoYo, or jointly refer to \"miHoYo / HoYoverse\"."
+  },
+  {
+    "section": "History",
+    "subsection": "2022–present: HoYoverse rebranding and expansion",
+    "paragraph_id": 1,
+    "paragraph": "In September 2023, the board of directors of miHoYo passed a resolution that Cai Haoyu would no longer serve as the legal representative and chairman of miHoYo, and his position would be taken over by Liu Wei . Several media reported that Cai would move to North America , and has been interested in the large language models . miHoYo responded to the press that Cai would \"continue to devote himself to the research and application of cutting-edge technology, the development of new projects, and the connection of domestic and overseas R&D resources.\""
+  },
+  {
+    "section": "History",
+    "subsection": "2022–present: HoYoverse rebranding and expansion",
+    "paragraph_id": 2,
+    "paragraph": "Honkai: Star Rail is a turn-based role-playing video game developed and published by miHoYo as part of its Honkai series . The game is set in a space fantasy universe, where the player assumes the role of a Trailblazer who follows the guidance of Akivili, the Aeon of Trailblaze, and travels across various planets using a train called the Astral Express. The game features fantasy elements with myths and legends integrated into a space sci-fi story. The game was first announced on social media on 5 October 2021, and began its \"Origin Test\" phase on 8 October. The game entered its \"Jump Test\" phase on 10 February 2023, for PC, Android and iOS platforms, and launched on 26 April 2023. The game was then ported to PlayStation 5 on 11 October 2023, with the PlayStation 4 version still yet to be announced."
+  },
+  {
+    "section": "History",
+    "subsection": "2022–present: HoYoverse rebranding and expansion",
+    "paragraph_id": 3,
+    "paragraph": "Zenless Zone Zero is an urban fantasy action role-playing game developed and published by miHoYo, set in a futuristic world where a strange natural disaster called the Hollows has taken place. Only one metropolis, New Eridu, managed to withstand the disaster. It leverages vital technology and resources to combat the Hollow threat. Within New Eridu, players assume the role of a Proxy, an expert adept in navigating the perilous Hollow terrains, offering guidance to those who have to enter these dangerous zones. The game released its first trailer on 13 May 2022, and opened for pre-registration and closed beta recruitment. The game had its first closed beta test, known as the \"Tuning Test\", on 5 August 2022. A second closed beta, known as the \"Equalizing Test\", was held on 24 November 2023. A third closed beta, known as the \"Amplifying Test\", was held on 18 April 2024. A technical test for the PS5 was announced on 9 April and was held on 25 April 2024. The game was launched simultaneously on 4 July 2024 for PC, mobile, and PS5 platforms."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Honkai: Star Rail</i>",
+    "paragraph_id": 0,
+    "paragraph": "Honkai: Star Rail is a turn-based role-playing video game developed and published by miHoYo as part of its Honkai series . The game is set in a space fantasy universe, where the player assumes the role of a Trailblazer who follows the guidance of Akivili, the Aeon of Trailblaze, and travels across various planets using a train called the Astral Express. The game features fantasy elements with myths and legends integrated into a space sci-fi story. The game was first announced on social media on 5 October 2021, and began its \"Origin Test\" phase on 8 October. The game entered its \"Jump Test\" phase on 10 February 2023, for PC, Android and iOS platforms, and launched on 26 April 2023. The game was then ported to PlayStation 5 on 11 October 2023, with the PlayStation 4 version still yet to be announced."
+  },
+  {
+    "section": "History",
+    "subsection": "<i>Zenless Zone Zero</i>",
+    "paragraph_id": 0,
+    "paragraph": "Zenless Zone Zero is an urban fantasy action role-playing game developed and published by miHoYo, set in a futuristic world where a strange natural disaster called the Hollows has taken place. Only one metropolis, New Eridu, managed to withstand the disaster. It leverages vital technology and resources to combat the Hollow threat. Within New Eridu, players assume the role of a Proxy, an expert adept in navigating the perilous Hollow terrains, offering guidance to those who have to enter these dangerous zones. The game released its first trailer on 13 May 2022, and opened for pre-registration and closed beta recruitment. The game had its first closed beta test, known as the \"Tuning Test\", on 5 August 2022. A second closed beta, known as the \"Equalizing Test\", was held on 24 November 2023. A third closed beta, known as the \"Amplifying Test\", was held on 18 April 2024. A technical test for the PS5 was announced on 9 April and was held on 25 April 2024. The game was launched simultaneously on 4 July 2024 for PC, mobile, and PS5 platforms."
+  }
+]

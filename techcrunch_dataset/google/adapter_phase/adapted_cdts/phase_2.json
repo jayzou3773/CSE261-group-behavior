@@ -1,0 +1,29 @@
+{
+  "statements": [
+    "Google frequently hosts events to unveil new hardware and software innovations, enhancing its product lineup.",
+    "Google integrates AI into its devices to differentiate its products and enhance user experience.",
+    "Google consistently updates its features to improve security and user experience.",
+    "Google enhances user experience by offering AI-powered tools for complex queries and in-depth research.",
+    "Google expands AI Mode globally and adds new agentic features.",
+    "Google prioritizes strategic positioning in competitive markets, often timing product launches around major competitors' events.",
+    "Google invests in technologies that support its goals in AI and sustainability.",
+    "Google focuses on enhancing its Workspace suite by integrating AI-powered tools to streamline video production and editing.",
+    "Google is continuously exploring ways to enhance its search engine capabilities through AI experiments and features.",
+    "Google responds to regulatory challenges and legal actions by adjusting its practices and settling disputes.",
+    "Google collaborates with governmental and international bodies to align with new AI regulations and guidelines."
+  ],
+  "gates": [
+    "Is Google involved in partnerships or collaborations to enhance its AI capabilities?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "Google forms strategic partnerships to leverage expertise in AI development.",
+        "Google partners with industry leaders to expand its AI capabilities and market reach.",
+        "Google collaborates with major tech companies to develop national-scale AI infrastructures."
+      ],
+      "gates": [],
+      "children": []
+    }
+  ]
+}

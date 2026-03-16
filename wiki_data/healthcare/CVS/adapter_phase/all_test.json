@@ -1,0 +1,54 @@
+[
+  {
+    "subsection": "History",
+    "paragraph_id": 10,
+    "history": "Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States. HealthHUB stores dedicate at least 20% of their floor space to health care services such as yoga classes and enlarged Minute Clinic spaces to offer more health assessments. To accommodate HealthHUB, CVS locations will reduce the floor space currently devoted to slower-selling merchandise, such as greeting cards. The store conversions to the HealthHUB format was paused in March 2020, due to the COVID-19 pandemic. The closures would represent approximately 10 percent of stores in the US. On November 23, 2021, federal jury found that CVS, along with Walgreens and Walmart, \"had substantially contributed to\" the opioid crisis.",
+    "token": 923,
+    "action": "On December 2, 2021, CVS announced a strategic partnership with Microsoft to improve personalized care and digital health.",
+    "group": "CVS Health",
+    "evaluation_reason": "The strategic partnership with Microsoft to improve personalized care and digital health can be reasonably attributed to CVS Health as a collective actor, representing the company's interests and authority. The action has a meaningful impact at the corporate level, aligning with CVS Health's focus on expanding its health care services. Rewriting the subject as CVS Health does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On December 2, 2021, CVS Health announced a strategic partnership with Microsoft to improve personalized care and digital health.",
+    "question": "What is the action of CVS Health when they aim to enhance personalized care and digital health capabilities through a strategic collaboration?",
+    "event_id": "CVS_0039"
+  },
+  {
+    "subsection": "History",
+    "paragraph_id": 10,
+    "history": "Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States. HealthHUB stores dedicate at least 20% of their floor space to health care services such as yoga classes and enlarged Minute Clinic spaces to offer more health assessments. To accommodate HealthHUB, CVS locations will reduce the floor space currently devoted to slower-selling merchandise, such as greeting cards. The store conversions to the HealthHUB format was paused in March 2020, due to the COVID-19 pandemic. The closures would represent approximately 10 percent of stores in the US. On November 23, 2021, federal jury found that CVS, along with Walgreens and Walmart, \"had substantially contributed to\" the opioid crisis.",
+    "token": 923,
+    "action": "In September 2022, CVS Health announced that it reached an agreement to buy at-home health company Signify Health for roughly $8 billion.",
+    "group": "CVS Health",
+    "evaluation_reason": "The acquisition of Signify Health for roughly $8 billion is a strategic business decision made by CVS Health, aligning with its history of acquiring companies to expand its healthcare services. This action can be attributed to CVS Health as a collective actor, represents the interests and capacity of the company, has a meaningful impact at the corporate level, and fits consistently within the historical context of CVS Health's actions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In September 2022, CVS Health announced that CVS Health reached an agreement to buy at-home health company Signify Health for roughly $8 billion.",
+    "question": "What is the action of CVS Health when it decides to make a significant investment in expanding its healthcare services by acquiring a company in the at-home health sector?",
+    "event_id": "CVS_0040"
+  },
+  {
+    "subsection": "History",
+    "paragraph_id": 10,
+    "history": "Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States. HealthHUB stores dedicate at least 20% of their floor space to health care services such as yoga classes and enlarged Minute Clinic spaces to offer more health assessments. To accommodate HealthHUB, CVS locations will reduce the floor space currently devoted to slower-selling merchandise, such as greeting cards. The store conversions to the HealthHUB format was paused in March 2020, due to the COVID-19 pandemic. The closures would represent approximately 10 percent of stores in the US. On November 23, 2021, federal jury found that CVS, along with Walgreens and Walmart, \"had substantially contributed to\" the opioid crisis. It came one month after it announced a plan to move into primary care by the end of the year.",
+    "token": 944,
+    "action": "On February 8, 2023, the company announced it has entered into a definitive agreement to acquire Oak Street Health in an all-cash transaction at $39 per share, representing an enterprise value of approximately $10.6 billion.",
+    "group": "CVS Health",
+    "evaluation_reason": "The acquisition of Oak Street Health is a strategic decision made by CVS Health as a collective entity, aligning with its history of acquiring companies to expand its healthcare services. This action represents CVS Health's interests and capacity, has a meaningful impact on the company, and fits consistently within its historical pattern of acquisitions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On February 8, 2023, CVS Health announced it has entered into a definitive agreement to acquire Oak Street Health in an all-cash transaction at $39 per share, representing an enterprise value of approximately $10.6 billion.",
+    "question": "What is the action of CVS Health when it seeks to expand its healthcare services and capabilities through strategic acquisitions, following its history of acquiring companies like MinuteClinic, Coram, Navarro Discount Pharmacy, Omnicare, and Aetna?",
+    "event_id": "CVS_0041"
+  },
+  {
+    "subsection": "2020s",
+    "paragraph_id": 1,
+    "history": "The closures would represent approximately 10 percent of stores in the US. On November 23, 2021, federal jury found that CVS, along with Walgreens and Walmart, \"had substantially contributed to\" the opioid crisis. It came one month after it announced a plan to move into primary care by the end of the year.",
+    "token": 141,
+    "action": "The merger was completed in May 2023.",
+    "group": "CVS Health",
+    "evaluation_reason": "The merger completed in May 2023 can be reasonably attributed to CVS Health as a collective actor, representing the interests and strategic direction of the company. It likely has a meaningful impact on CVS Health at the organizational level, and rewriting the action with CVS Health as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "CVS Health completed the merger in May 2023.",
+    "question": "What is the action of CVS Health when it completes a significant business transaction in 2023?",
+    "event_id": "CVS_0042"
+  }
+]

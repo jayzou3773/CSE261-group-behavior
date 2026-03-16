@@ -1,0 +1,46 @@
+[
+  {
+    "subsection": "Interdisciplinary studies",
+    "paragraph_id": 0,
+    "history": "Historically, Cornell's colleges have operated with great autonomy, each with a separate admissions policy, separate faculty, separate fundraising staff and in many cases, separate tuition structure.",
+    "token": 34,
+    "action": "However, the university has taken steps to encourage collaboration between related academic fields within the university and with outside organizations.",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action of encouraging collaboration between related academic fields within the university and with outside organizations can be attributed to Cornell University as a collective actor. It represents the interests and capacity of the university as a whole, rather than an individual. This action has a meaningful impact at the university level, as it involves multiple colleges and departments working together, and does not introduce a historical or factual error when attributed to Cornell University. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "However, Cornell University has taken steps to encourage collaboration between related academic fields within the university and with outside organizations."
+  },
+  {
+    "subsection": "Interdisciplinary studies",
+    "paragraph_id": 0,
+    "history": "Historically, Cornell's colleges have operated with great autonomy, each with a separate admissions policy, separate faculty, separate fundraising staff and in many cases, separate tuition structure.",
+    "token": 34,
+    "action": "In the 1960s, the university created a Division of Biological Sciences to unify related programs in the Art and Agriculture colleges.",
+    "group": "Cornell University",
+    "evaluation_reason": "The creation of the Division of Biological Sciences to unify related programs in the Art and Agriculture colleges can be reasonably attributed to Cornell University as a collective actor, as it represents a structural change impacting multiple colleges within the university. This action likely reflects the interests and authority of Cornell University as it involves a reorganization of academic programs across different colleges, which would require institutional approval and resources. The action has a meaningful impact at the university level, as it affects the structure and administration of biological sciences education across colleges. Rewriting the subject of the action as 'Cornell University created a Division of Biological Sciences' does not introduce a historical or factual error, as it aligns with the university's history of operating with autonomous colleges but making collective decisions for overarching academic organization.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In the 1960s, Cornell University created a Division of Biological Sciences to unify related programs in the Art and Agriculture colleges."
+  },
+  {
+    "subsection": "Interdisciplinary studies",
+    "paragraph_id": 1,
+    "history": "Historically, Cornell's colleges have operated with great autonomy, each with a separate admissions policy, separate faculty, separate fundraising staff and in many cases, separate tuition structure. However, the university has taken steps to encourage collaboration between related academic fields within the university and with outside organizations. In the 1960s, the university created a Division of Biological Sciences to unify related programs in the Art and Agriculture colleges. Although a success, the structure was ultimately dropped in 1999 due to difficulty with funding.",
+    "token": 101,
+    "action": "The Faculty of Computing and Information Science was established in 1999 to unify computer science efforts throughout the university.",
+    "group": "Cornell University",
+    "evaluation_reason": "The establishment of the Faculty of Computing and Information Science in 1999 can be attributed to Cornell University as a collective actor, representing the interests and authority of the university. It was institutionalized by Cornell and had a meaningful impact at the university level, aligning with the historical pattern of creating unified academic structures. Replacing the subject with Cornell University does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Cornell University established the Faculty of Computing and Information Science in 1999 to unify computer science efforts throughout the university."
+  },
+  {
+    "subsection": "Interdisciplinary studies",
+    "paragraph_id": 1,
+    "history": "Historically, Cornell's colleges have operated with great autonomy, each with a separate admissions policy, separate faculty, separate fundraising staff and in many cases, separate tuition structure. However, the university has taken steps to encourage collaboration between related academic fields within the university and with outside organizations. In the 1960s, the university created a Division of Biological Sciences to unify related programs in the Art and Agriculture colleges. Although a success, the structure was ultimately dropped in 1999 due to difficulty with funding.\n\nStudents still enrolled in one of the existing colleges. For its first ten years, Robert Constable served as its dean.",
+    "token": 125,
+    "action": "In 2020, it became the Ann S. Bowers College of Computing and Information Science.",
+    "group": "Cornell University",
+    "evaluation_reason": "The candidate action of becoming the Ann S. Bowers College of Computing and Information Science can be attributed to Cornell University as a collective decision, representing the interests and authority of the university. This action has a meaningful impact at the university level, as it involves the establishment of a new college within the university structure. Replacing the subject with Cornell University does not introduce any historical or factual error, as it aligns with the university's history of creating and restructuring academic units.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 2020, Cornell University became the Ann S. Bowers College of Computing and Information Science."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "phase_0": {
+    "data_range": "[0, 126)",
+    "chunk_size": 126,
+    "train": 126,
+    "test": 0,
+    "phase_name": "Apple phase 0"
+  },
+  "phase_1": {
+    "data_range": "[126, 145)",
+    "chunk_size": 19,
+    "train": 126,
+    "test": 19,
+    "phase_name": "Apple phase 1"
+  },
+  "phase_2": {
+    "data_range": "[145, 163)",
+    "chunk_size": 18,
+    "train": 145,
+    "test": 18,
+    "phase_name": "Apple phase 2"
+  },
+  "phase_3": {
+    "data_range": "[163, 181)",
+    "chunk_size": 18,
+    "train": 163,
+    "test": 18,
+    "phase_name": "Apple phase 3"
+  }
+}

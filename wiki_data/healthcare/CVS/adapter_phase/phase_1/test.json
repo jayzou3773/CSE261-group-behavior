@@ -1,0 +1,67 @@
+[
+  {
+    "subsection": "History",
+    "paragraph_id": 8,
+    "history": "The first Consumer Value Store, selling health and beauty products, was founded in 1963, in Lowell, Massachusetts, by brothers Stanley and Sidney Goldstein and Ralph Hoagland. CVS was sold to Melville Corporation in 1969. By 1970, CVS was operating 100 stores in New England and the Northeast. CVS became a standalone company trading on the New York Stock Exchange under the \"CVS\" ticker in 1996. Stanley Goldstein was the company's first chairman. Within a year, 30 million customers enrolled to earn rewards and receive discounts. The purchase expanded the company's footprint in Texas, Florida and other southern states. Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States.",
+    "token": 896,
+    "action": "If approved, it would allow CVS to provide a broad range of health services to Aetna's 22 million medical members.",
+    "group": "CVS Health",
+    "evaluation_reason": "The candidate action involves CVS Health providing a broad range of health services to Aetna's 22 million medical members. This action can be reasonably attributed to CVS Health as a collective actor, representing the interests and capacity of the company. It is consistent with CVS Health's history of expanding its healthcare services and partnerships, such as its acquisition of Caremark and Coram. Therefore, the action satisfies all conditions for being considered a group behavior of CVS Health.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "If approved, CVS Health would be allowed to provide a broad range of health services to Aetna's 22 million medical members.",
+    "question": "What is the action of CVS Health when it seeks approval to offer a wide array of health services to Aetna's 22 million medical members?",
+    "event_id": "CVS_0030"
+  },
+  {
+    "subsection": "History",
+    "paragraph_id": 8,
+    "history": "The first Consumer Value Store, selling health and beauty products, was founded in 1963, in Lowell, Massachusetts, by brothers Stanley and Sidney Goldstein and Ralph Hoagland. CVS was sold to Melville Corporation in 1969. By 1970, CVS was operating 100 stores in New England and the Northeast. CVS became a standalone company trading on the New York Stock Exchange under the \"CVS\" ticker in 1996. Stanley Goldstein was the company's first chairman. Within a year, 30 million customers enrolled to earn rewards and receive discounts. The purchase expanded the company's footprint in Texas, Florida and other southern states. Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States.",
+    "token": 896,
+    "action": "On December 5, 2017, The Wall Street Journal reported that there was still a $69 billion deal pending between CVS and Aetna, so long as it received government approval.",
+    "group": "CVS Health",
+    "evaluation_reason": "The candidate action, a $69 billion deal between CVS and Aetna, can be reasonably attributed to CVS Health as a collective actor, as it involves a major corporate acquisition. It represents the interests and authority of CVS Health, aligning with its history of strategic acquisitions to expand its healthcare services. The action has a significant impact on CVS Health, potentially transforming its business operations and market position. Rewriting the subject as CVS Health does not introduce any historical or factual errors, as it fits within the company's pattern of large-scale acquisitions and strategic growth initiatives.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On December 5, 2017, CVS Health reported that there was still a $69 billion deal pending between CVS and Aetna, so long as it received government approval.",
+    "question": "What is the action of CVS Health when there is a pending $69 billion deal with Aetna, contingent upon government approval?",
+    "event_id": "CVS_0031"
+  },
+  {
+    "subsection": "History",
+    "paragraph_id": 8,
+    "history": "The first Consumer Value Store, selling health and beauty products, was founded in 1963, in Lowell, Massachusetts, by brothers Stanley and Sidney Goldstein and Ralph Hoagland. CVS was sold to Melville Corporation in 1969. By 1970, CVS was operating 100 stores in New England and the Northeast. CVS became a standalone company trading on the New York Stock Exchange under the \"CVS\" ticker in 1996. Stanley Goldstein was the company's first chairman. Within a year, 30 million customers enrolled to earn rewards and receive discounts. The purchase expanded the company's footprint in Texas, Florida and other southern states. Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States.",
+    "token": 896,
+    "action": "CVS CEO Larry Merlo had been named to run the combined company.",
+    "group": "CVS Health",
+    "evaluation_reason": "The candidate action of Larry Merlo being named to run the combined company can be reasonably attributed to CVS Health as a collective actor, as it involves the appointment of a CEO, which is a decision made by the company's board or leadership. This action represents the interests and authority of CVS Health, as the CEO position is integral to the company's operations and strategy. The action has a meaningful impact at the level of CVS Health, as the CEO leads the company and influences its direction. Rewriting the subject as CVS Health does not introduce a historical or factual error, as it is consistent with the company's history of leadership changes.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "CVS Health had been named to run the combined company.",
+    "question": "What is the action of CVS Health when it is named to manage the operations of a newly formed combined company?",
+    "event_id": "CVS_0032"
+  },
+  {
+    "subsection": "History",
+    "paragraph_id": 8,
+    "history": "The first Consumer Value Store, selling health and beauty products, was founded in 1963, in Lowell, Massachusetts, by brothers Stanley and Sidney Goldstein and Ralph Hoagland. CVS was sold to Melville Corporation in 1969. By 1970, CVS was operating 100 stores in New England and the Northeast. CVS became a standalone company trading on the New York Stock Exchange under the \"CVS\" ticker in 1996. Stanley Goldstein was the company's first chairman. Within a year, 30 million customers enrolled to earn rewards and receive discounts. The purchase expanded the company's footprint in Texas, Florida and other southern states. Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States.",
+    "token": 896,
+    "action": "In November 2018, CEO Larry Merlo told USA Today that the drugstore chain plans to renovate its stores to focus more on health care and less on retail following its merger with the health insurance company Aetna.",
+    "group": "CVS Health",
+    "evaluation_reason": "The candidate action of renovating stores to focus more on health care following the merger with Aetna can be reasonably attributed to CVS Health as a collective actor. It represents the interests and strategic direction of CVS Health, as it aligns with the company's broader health care commitment. The action has a meaningful impact at the level of CVS Health, as it involves a strategic shift in the company's operations and focus. Rewriting the subject as CVS Health does not introduce a historical or factual error, as it fits within the company's history of strategic acquisitions and shifts towards health care services.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In November 2018, CVS Health told USA Today that the drugstore chain plans to renovate its stores to focus more on health care and less on retail following its merger with the health insurance company Aetna.",
+    "question": "What is the action of CVS Health when they plan to adjust their store strategy following the merger with a health insurance company?",
+    "event_id": "CVS_0033"
+  },
+  {
+    "subsection": "History",
+    "paragraph_id": 8,
+    "history": "The first Consumer Value Store, selling health and beauty products, was founded in 1963, in Lowell, Massachusetts, by brothers Stanley and Sidney Goldstein and Ralph Hoagland. CVS was sold to Melville Corporation in 1969. By 1970, CVS was operating 100 stores in New England and the Northeast. CVS became a standalone company trading on the New York Stock Exchange under the \"CVS\" ticker in 1996. Stanley Goldstein was the company's first chairman. Within a year, 30 million customers enrolled to earn rewards and receive discounts. The purchase expanded the company's footprint in Texas, Florida and other southern states. Tom Ryan, the chairman and CEO of CVS remained president and CEO of CVS Caremark Corporation, while Caremark's Edwin Crawford became the chairman of the board. 2011 saw Larry Merlo succeeding Tom Ryan as president and CEO of CVS Caremark. Merlo joined CVS/pharmacy in 1990, through the acquisition of Peoples Drug. That same year, the company acquired 33 Miami-based Navarro Discount Pharmacy stores, the largest Hispanic-owned drugstore chain the United States.",
+    "token": 896,
+    "action": "The new strategy is to offer medical services along with prescription drugs, among other products.",
+    "group": "CVS Health",
+    "evaluation_reason": "The candidate action to offer medical services along with prescription drugs aligns with CVS Health's historical strategy of expanding its healthcare services, such as the acquisition of MinuteClinic and the rebranding to CVS Health to reflect a broader healthcare commitment. This action can be attributed to CVS Health as a collective actor, represents the interests and authority of CVS Health, has a meaningful impact on the company, and does not introduce a factual error when interpreted as part of CVS Health's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "CVS Health's new strategy is to offer medical services along with prescription drugs, among other products.",
+    "question": "What is the action of CVS Health when considering its strategy to expand beyond selling prescription drugs and other products, as indicated by its historical acquisitions and changes?",
+    "event_id": "CVS_0034"
+  }
+]

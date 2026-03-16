@@ -1,0 +1,26 @@
+[
+    {
+        "id": "Nintendo",
+        "page": "History_of_Nintendo",
+        "section": "1889–1949: <i>Hanafuda</i> cards;1949–1966: Disney partnership and public listing;1966–1972: Toy company and new ventures;1972–1983: Arcade, Color TV-Game, and Game & Watch;1983–1989: Famicom and Nintendo Entertainment System;1989–1996: Game Boy, Super Nintendo Entertainment System, and Virtual Boy;1996–2001: Nintendo 64 and Game Boy Color;2001–2004: Game Boy Advance and GameCube;2004–2011: Nintendo DS and Wii;2011–2017: Nintendo 3DS and Wii U;2017–2025: Nintendo Switch;2025—present: Nintendo Switch 2",
+        "name": "Nintendo",
+        "benchmark_count": 320,
+        "category": "game"
+    },
+    {
+        "id": "MiHoYo",
+        "page": "MiHoYo",
+        "section": "History",
+        "name": "MiHoYo",
+        "benchmark_count": 211,
+        "category": "game"
+    },
+    {
+        "id": "Blizzard",
+        "page": "Blizzard_Entertainment",
+        "section": "History",
+        "name": "Blizzard Entertainment",
+        "benchmark_count": 128,
+        "category": "game"
+    }
+]

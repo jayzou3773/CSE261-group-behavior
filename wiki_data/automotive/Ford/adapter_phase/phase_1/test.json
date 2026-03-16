@@ -1,0 +1,93 @@
+[
+  {
+    "subsection": "Post-World War I developments",
+    "paragraph_id": 15,
+    "history": "In May 1929 the Soviet Union signed an agreement with the Ford Motor Company. Many American engineers and skilled auto workers moved to the Soviet Union to work on the plant and its production lines, which was named Gorkovsky Avtomobilny Zavod, or Gorki Automotive Plant in 1932. A few American workers stayed on after the plant's completion, and eventually became victims of Stalin's Great Terror, either shot or exiled to Soviet gulags. In 1933, the Soviets completed construction on a production line for the Ford Model-A passenger car, called the GAZ-A, and a light truck, the GAZ-AA. Both these Ford models were immediately adopted for military use. By the late 1930s production at Gorki was 80,000-90,000 \"Russian Ford\" vehicles per year. With its original Ford-designed vehicles supplemented by imports and domestic copies of imported equipment, the Gorki operations eventually produced a range of automobiles, trucks, and military vehicles. [ citation needed ] During the first 27 months of World War II, when the U.S. was neutral, Ford insisted that peaceful trade was the best way to avoid war. Ford had a subsidiary in Germany. In 1936, a Ford executive visiting Germany was informed by a Nazi official that Ford's Cologne plant manager was a Jew, prompting discussions at Ford offices in both Germany and the U.S. The manager was replaced by Robert Schmidt, who would play an important role in Germany's war effort. Henry Ford had said war was a waste of time, and did not want to profit from it. He was concerned the Nazis during the 1930s might nationalize Ford factories in Germany. Ford's outspoken antisemitism, including his newspaper, The Dearborn Independent, which published The Protocols of the Elders of Zion, also lent credence to the view that he sympathized with the Nazis. In the spring of 1939, the Nazi government assumed day-to-day control of many foreign-owned factories in Germany. During this same period, Henry, aged 76 and early senile, played a minor role even though he had 55% ownership of the company stock. It ranked third among corporations in the value of wartime production contracts. The U.S. Treasury Department investigated Ford for alleged collaboration with German-run Ford plants in occupied France, but did not find conclusive evidence. By 1998, Ford's business dealings with Nazi Germany and alleged profiteering from Nazi Germany became the subject of lawsuits.",
+    "token": 980,
+    "action": "In the United Kingdom, Ford built a new factory in Trafford Park, Manchester during WWII where over 34,000 Rolls-Royce Merlin aero engines were completed by a workforce trained from scratch.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The construction of a new factory in Trafford Park, Manchester during WWII for the production of Rolls-Royce Merlin aero engines can be attributed to Ford Motor Company as a collective actor. This action represents the interests and capacity of Ford Motor Company, as it aligns with their involvement in wartime production efforts. The action had a meaningful impact at the company level, contributing to the war effort. Rewriting the subject as Ford Motor Company does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In the United Kingdom, Ford Motor Company built a new factory in Trafford Park, Manchester during WWII where over 34,000 Rolls-Royce Merlin aero engines were completed by a workforce trained from scratch.",
+    "question": "What is the action of Ford Motor Company when establishing new manufacturing capabilities in response to wartime demands during World War II?",
+    "event_id": "Ford_0047"
+  },
+  {
+    "subsection": "Fordlândia",
+    "paragraph_id": 0,
+    "history": "After considerable labor unrest, social experimentation, failure to produce rubber, and the invention of synthetic rubber,",
+    "token": 20,
+    "action": "the settlement was sold in 1945 and abandoned.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The sale and abandonment of the settlement in 1945 can be attributed to Ford Motor Company as it was a decision made by the company regarding its operations in the Amazon. This action represents the interests and authority of Ford Motor Company, as it was a strategic decision to cease operations in the area after the failure to produce rubber and the invention of synthetic rubber. The decision had a meaningful impact on the company, marking the end of its venture in the Amazon. Rewriting the action with Ford Motor Company as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Ford Motor Company sold the settlement in 1945 and abandoned it.",
+    "question": "What is the action of Ford Motor Company when faced with labor unrest, social experimentation, failure to produce rubber, and the invention of synthetic rubber?",
+    "event_id": "Ford_0048"
+  },
+  {
+    "subsection": "The Great Depression",
+    "paragraph_id": 1,
+    "history": "By 1932, the unemployment rate in Detroit had risen to 30% with thousands of families facing real hardship. Although Ford did assist a small number of distressed families with loans and parcels of land to work, the majority of the thousands of unskilled workers who were laid off were left to cope on their own. However, Henry Ford angered many by making public statements that the unemployed should do more to find work for themselves. This led to Detroit's Unemployed Council organizing the Ford Hunger March. On March 7, 1932, some 3,000–5,000 unemployed workers assembled in West Detroit to march on Ford's River Rouge plant to deliver a petition demanding more support. As the march moved up Miller Road and approached Gate 3 the protest turned ugly. When the protesters responded by throwing rocks, the violence escalated rapidly and culminated in",
+    "token": 213,
+    "action": "the police and plant security guards firing live rounds through the gates of the plant at the unarmed protesters.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The action of firing live rounds at the protesters can be reasonably attributed to Ford Motor Company as it involved plant security guards, who are representatives of the company. This action likely represents the interests and authority of Ford Motor Company, as it occurred on company property and involved its security personnel. The action had a meaningful impact at the level of Ford Motor Company as it was a response to a protest against the company's policies during the Great Depression. Rewriting the action with Ford Motor Company as the subject does not introduce a clear historical or factual error, as it aligns with the context of the protest at the Ford plant.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Ford Motor Company firing live rounds through the gates of the plant at the unarmed protesters.",
+    "question": "What is the action of Ford Motor Company when the protest at the River Rouge plant escalates after rocks are thrown by the protesters?",
+    "event_id": "Ford_0049"
+  },
+  {
+    "subsection": "Era of neutrality",
+    "paragraph_id": 0,
+    "history": "During the first 27 months of World War II, when the U.S. was neutral,   Ford had a subsidiary in Germany. In 1936, a Ford executive visiting Germany was informed by a Nazi official that Ford's Cologne plant manager was a Jew, prompting discussions at Ford offices in both Germany and the U.S.",
+    "token": 66,
+    "action": "Heinrich Albert, Ford's Germany-U.S. liaison, insisted that the manager be fired.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The action of insisting that the manager be fired was carried out by Heinrich Albert, who acted as a liaison between Ford Germany and the U.S. This suggests that the action could be attributed to Ford Motor Company as a collective actor, satisfying the Attribution Test. The Successor Test is satisfied because the action represents the interests of Ford Motor Company, given the context of the time and the company's operations in Germany. The Evaluation Scope is met as the action impacts Ford Motor Company's operations and policies in Germany. Lastly, the Factual Consistency is maintained if the subject is replaced with Ford Motor Company, as it aligns with the historical context of Ford's operations during that period. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Ford Motor Company insisted that the manager be fired.",
+    "question": "What is the action of Ford Motor Company when informed by a Nazi official that their Cologne plant manager was a Jew during the first 27 months of World War II?",
+    "event_id": "Ford_0050"
+  },
+  {
+    "subsection": "Era of neutrality",
+    "paragraph_id": 1,
+    "history": "During the first 27 months of World War II, when the U.S. was neutral, Ford insisted that peaceful trade was the best way to avoid war. Ford had a subsidiary in Germany. In 1936, a Ford executive visiting Germany was informed by a Nazi official that Ford's Cologne plant manager was a Jew, prompting discussions at Ford offices in both Germany and the U.S. The manager was replaced by Robert Schmidt, who would play an important role in Germany's war effort. Henry Ford had said war was a waste of time, and did not want to profit from it. He was concerned the Nazis during the 1930s might nationalize Ford factories in Germany. Ford's outspoken antisemitism, including his newspaper, The Dearborn Independent, which published The Protocols of the Elders of Zion, also lent credence to the view that he sympathized with the Nazis. In the spring of 1939, the Nazi government assumed day-to-day control of many foreign-owned factories in Germany.",
+    "token": 234,
+    "action": "However, Ford's Dearborn headquarters continued to maintain a 52% ownership over its German factories but with no voice or control or financial reward.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The candidate action of maintaining a 52% ownership over its German factories can be attributed to Ford Motor Company as a collective actor, as it involves corporate ownership and decision-making. It represents the interests and authority of Ford Motor Company, as maintaining ownership aligns with corporate interests in retaining assets. The action has a meaningful impact at the corporate level, as it pertains to the company's international operations and assets. Rewriting the subject as Ford Motor Company does not introduce a factual error, as the company did maintain ownership despite the lack of control. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "However, Ford Motor Company continued to maintain a 52% ownership over its German factories but with no voice or control or financial reward.",
+    "question": "What is the action of Ford Motor Company when the Nazi government assumes day-to-day control of foreign-owned factories in Germany, while Ford maintains ownership?",
+    "event_id": "Ford_0051"
+  },
+  {
+    "subsection": "Era of neutrality",
+    "paragraph_id": 1,
+    "history": "During the first 27 months of World War II, when the U.S. was neutral, Ford insisted that peaceful trade was the best way to avoid war. Ford had a subsidiary in Germany. In 1936, a Ford executive visiting Germany was informed by a Nazi official that Ford's Cologne plant manager was a Jew, prompting discussions at Ford offices in both Germany and the U.S. The manager was replaced by Robert Schmidt, who would play an important role in Germany's war effort. Henry Ford had said war was a waste of time, and did not want to profit from it. He was concerned the Nazis during the 1930s might nationalize Ford factories in Germany. Ford's outspoken antisemitism, including his newspaper, The Dearborn Independent, which published The Protocols of the Elders of Zion, also lent credence to the view that he sympathized with the Nazis. In the spring of 1939, the Nazi government assumed day-to-day control of many foreign-owned factories in Germany. During this same period,",
+    "token": 251,
+    "action": "In June 1940, after France had fallen to the Wehrmacht, Henry Ford personally vetoed a plan to build airplane engines for the Allies.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The action of vetoing a plan to build airplane engines for the Allies can be attributed to Henry Ford, who was the founder and a key decision-maker of Ford Motor Company. Given his significant influence, this decision likely represented the interests and authority of Ford Motor Company at the time. The action had a meaningful impact on the company's operations and its stance during World War II. Rewriting the action as 'Ford Motor Company vetoed a plan to build airplane engines for the Allies' does not introduce a historical or factual error, as the decision aligns with the company's documented hesitance to participate in the Allied military effort during that period.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In June 1940, after France had fallen to the Wehrmacht, Ford Motor Company personally vetoed a plan to build airplane engines for the Allies.",
+    "question": "What is the action of Ford Motor Company when faced with a proposal to contribute to the Allied military effort after the fall of France in June 1940?",
+    "event_id": "Ford_0052"
+  },
+  {
+    "subsection": "Wartime",
+    "paragraph_id": 0,
+    "history": "Henry, aged 76 and early senile, played a minor role even though he had 55% ownership of the company stock.",
+    "token": 27,
+    "action": "His son Edsel Ford, the company president and owner of 42% of the stock, had never been a pacifist like his father and now made all the decisions.",
+    "group": "Ford Motor Company",
+    "evaluation_reason": "The action of Edsel Ford making all the decisions can be attributed to Ford Motor Company as he was the company president and held significant ownership. It represents the interests and authority of the company, and it impacts the company at a meaningful level. Replacing Edsel Ford with Ford Motor Company in the context does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Ford Motor Company, with Edsel Ford as the company president and owner of 42% of the stock, had never been pacifist like his father and now made all the decisions.",
+    "question": "What is the action of Ford Motor Company when Edsel Ford, who owns 42% of the stock, is the company president and makes all the decisions, despite Henry's 55% ownership and minor role?",
+    "event_id": "Ford_0053"
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "statements": [
+    "OpenAI actively seeks substantial funding and makes financial investments to maintain its competitive edge.",
+    "OpenAI develops new AI models and features to enhance user interaction and address industry challenges.",
+    "OpenAI negotiates agreements to align with its commercial and technological expansion goals.",
+    "OpenAI engages in research and development to enhance AI models and address ethical issues.",
+    "OpenAI explores new avenues to obtain unique, real-time data for training its AI models."
+  ],
+  "gates": [
+    "Is OpenAI's next action influenced by the need to address infrastructure or capacity constraints?",
+    "Does OpenAI's next action involve responding to competitive pressures or market expansion opportunities?",
+    "Does the scene involve OpenAI facing public or regulatory pressures that might influence its next action?",
+    "Is OpenAI exploring integration with external platforms or tools?"
+  ],
+  "children": [
+    {
+      "statements": [
+        "OpenAI often enhances user experience and addresses industry needs through targeted AI solutions.",
+        "OpenAI accelerates development and release of new models to address competitive threats.",
+        "OpenAI collaborates with major partners to enhance infrastructure capabilities.",
+        "OpenAI scales operations to meet increasing demand and maintain competitive advantage.",
+        "OpenAI seeks to diversify its resource base to reduce dependency on single providers."
+      ],
+      "gates": [
+        "Does OpenAI's next action involve launching a new product or feature in response to market competition?",
+        "Does OpenAI's next action focus on improving safety and ethical handling in response to public concerns?",
+        "Is OpenAI's next action driven by the need to address capacity constraints?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "OpenAI releases new features or products to respond to market trends and user engagement.",
+            "OpenAI plans to release open AI models to align with industry trends and competitive pressures.",
+            "OpenAI upgrades ChatGPT with new features such as 'Memory with Search' to enhance user experience.",
+            "OpenAI launches new models like GPT-4.1 to maintain competitive positioning."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "OpenAI integrates advanced features to address safety and ethical concerns.",
+            "OpenAI collaborates with external partners to assess the safety and capabilities of its AI models before deployment.",
+            "OpenAI faces scrutiny over its safety practices and transparency commitments.",
+            "OpenAI tunes future models to not take an editorial stance and to offer multiple perspectives on controversial subjects."
+          ],
+          "gates": [],
+          "children": []
+        },
+        {
+          "statements": [
+            "OpenAI invests in infrastructure projects to overcome capacity limitations.",
+            "OpenAI delays releases or disables features temporarily to manage capacity challenges."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    },
+    {
+      "statements": [
+        "OpenAI frequently collaborates with partners and expands its global reach to adapt to diverse markets.",
+        "OpenAI plans to release open language models to address competitive pressures.",
+        "OpenAI pursues acquisitions of AI startups to enhance its offerings and market position.",
+        "OpenAI advocates for looser restrictions on developing models using copyrighted data."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "OpenAI adjusts its strategies and transparency policies in response to public and regulatory concerns.",
+        "OpenAI faces scrutiny over its transparency and testing practices, prompting strategic adjustments.",
+        "OpenAI engages in dialogue with regulatory bodies and stakeholders to align its corporate structure with its mission.",
+        "OpenAI publishes information on ChatGPT search usage to comply with the EU's Digital Services Act."
+      ],
+      "gates": [],
+      "children": []
+    },
+    {
+      "statements": [
+        "OpenAI forms strategic partnerships to enhance its market presence.",
+        "OpenAI tailors its solutions to meet specific sector or regional needs.",
+        "OpenAI seeks to expand influence through competitive pricing and unique access.",
+        "OpenAI broadens its ecosystem by inviting external developer contributions.",
+        "OpenAI introduces capabilities to support developers in building AI applications.",
+        "OpenAI diversifies partnerships to mitigate risks of over-reliance on a single partner.",
+        "OpenAI announced the first connector for ChatGPT deep research, linking it to GitHub."
+      ],
+      "gates": [
+        "Is OpenAI's next action motivated by enhancing user productivity and interactivity?"
+      ],
+      "children": [
+        {
+          "statements": [
+            "OpenAI launches features that improve interactivity and functionality of its models."
+          ],
+          "gates": [],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

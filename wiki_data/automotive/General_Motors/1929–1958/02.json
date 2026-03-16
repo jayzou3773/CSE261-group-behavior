@@ -1,0 +1,200 @@
+[
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "In 1930, GM entered aircraft design and manufacturing by buying Fokker Aircraft Corp of America and Berliner-Joyce Aircraft, merging them into General Aviation Manufacturing Corporation.",
+    "group": "General Motors",
+    "evaluation_reason": "The action of entering aircraft design and manufacturing by acquiring Fokker Aircraft Corp of America and Berliner-Joyce Aircraft and merging them into General Aviation Manufacturing Corporation can be reasonably attributed to General Motors as a collective actor. It represents the interests and capacity of General Motors as it was a strategic business decision to diversify into the aviation industry. The action had a meaningful impact at the corporate level of General Motors, as it expanded their business operations into a new sector. Rewriting the subject as General Motors does not introduce any historical or factual error, as this action is part of GM's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1930, General Motors entered aircraft design and manufacturing by buying Fokker Aircraft Corp of America and Berliner-Joyce Aircraft, merging them into General Aviation Manufacturing Corporation."
+  },
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "Through a stock exchange GM took controlling interest in North American Aviation and merged it with its General Aviation division in 1933, but retaining the name North American Aviation.",
+    "group": "General Motors",
+    "evaluation_reason": "The action of taking a controlling interest in North American Aviation and merging it with General Motors' General Aviation division can be reasonably attributed to General Motors as a collective entity. It represents the interests and authority of General Motors, having a significant impact on the company as a whole. Replacing the subject with General Motors does not introduce any historical or factual errors, as it aligns with the company's strategic business decisions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Through a stock exchange General Motors took controlling interest in North American Aviation and merged it with its General Aviation division in 1933, but retained the name North American Aviation."
+  },
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 0,
+    "history": "In 1948, GM divested NAA as a public company, never to have a major interest in the aircraft manufacturing industry again.",
+    "token": 28,
+    "action": "GM did, however, establish their own air transportation, with the creation of the General Motors Air Transport Section.",
+    "group": "General Motors",
+    "evaluation_reason": "The creation of the General Motors Air Transport Section can be reasonably attributed to General Motors as a collective actor, satisfying the Attribution Test. The action represents the interests and capacity of General Motors, meeting the Successor Test. The establishment of an air transport section has a meaningful impact at the corporate level, fulfilling the Evaluation Scope. Rewriting the subject as General Motors does not introduce a factual error, passing the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors did, however, establish its own air transportation, with the creation of the General Motors Air Transport Section."
+  },
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 1,
+    "history": "In 1930, GM entered aircraft design and manufacturing by buying Fokker Aircraft Corp of America and Berliner-Joyce Aircraft , merging them into General Aviation Manufacturing Corporation. Through a stock exchange GM took controlling interest in North American Aviation and merged it with its General Aviation division in 1933, but retaining the name North American Aviation. In 1948, GM divested NAA as a public company, never to have a major interest in the aircraft manufacturing industry again. GM did, however, establish their own air transportation, with the creation of the General Motors Air Transport Section .",
+    "token": 118,
+    "action": "General Motors bought the internal combustion engined railcar builder Electro-Motive Corporation and its engine supplier Winton Engine in 1930, renaming both as the General Motors Electro-Motive Division.",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action of General Motors buying Electro-Motive Corporation and Winton Engine and renaming them as the General Motors Electro-Motive Division satisfies all conditions: it can be attributed to General Motors as a collective actor, it represents the interests and capacity of General Motors, it has a meaningful impact at the corporate level, and replacing the subject with General Motors does not introduce a factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors bought the internal combustion engined railcar builder Electro-Motive Corporation and its engine supplier Winton Engine in 1930, renaming both as the General Motors Electro-Motive Division."
+  },
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 2,
+    "history": "In 1930, GM entered aircraft design and manufacturing by buying Fokker Aircraft Corp of America and Berliner-Joyce Aircraft , merging them into General Aviation Manufacturing Corporation. Through a stock exchange GM took controlling interest in North American Aviation and merged it with its General Aviation division in 1933, but retaining the name North American Aviation. In 1948, GM divested NAA as a public company, never to have a major interest in the aircraft manufacturing industry again. GM did, however, establish their own air transportation, with the creation of the General Motors Air Transport Section .\n\nGeneral Motors bought the internal combustion engined railcar builder Electro-Motive Corporation and its engine supplier Winton Engine in 1930, renaming both as the General Motors Electro-Motive Division .",
+    "token": 157,
+    "action": "In 1931, after purchasing remaining stake – General Motors took over the full control of Opel, making the company a wholly owned subsidiary,",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action of General Motors taking full control of Opel by purchasing the remaining stake in 1931 satisfies all conditions. It can be attributed to General Motors as a collective actor (Attribution Test), represents the interests and authority of General Motors (Successor Test), has a meaningful impact at the level of General Motors by expanding its operations in the automotive industry (Evaluation Scope), and does not introduce a historical or factual error when rewritten with General Motors as the subject (Factual Consistency).",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1931, General Motors took over the full control of Opel after purchasing the remaining stake, making the company a wholly owned subsidiary."
+  },
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 3,
+    "history": "In 1930, GM entered aircraft design and manufacturing by buying Fokker Aircraft Corp of America and Berliner-Joyce Aircraft , merging them into General Aviation Manufacturing Corporation. Through a stock exchange GM took controlling interest in North American Aviation and merged it with its General Aviation division in 1933, but retaining the name North American Aviation. In 1948, GM divested NAA as a public company, never to have a major interest in the aircraft manufacturing industry again. GM did, however, establish their own air transportation, with the creation of the General Motors Air Transport Section .\n\nGeneral Motors bought the internal combustion engined railcar builder Electro-Motive Corporation and its engine supplier Winton Engine in 1930, renaming both as the General Motors Electro-Motive Division .\n\nIn 1931, after purchasing remaining stake – General Motors took over the full control of Opel, making the company a wholly owned subsidiary, and over the next twenty years, diesel-powered locomotives—the majority built by GM—largely replaced other forms of traction on American railroads. Electro-Motive was sold in early 2005.",
+    "token": 226,
+    "action": "In 1932, GM formed a new subsidiary—United Cities Motor Transport—to finance the conversion of streetcar systems to buses in small cities.",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action of forming United Cities Motor Transport to finance the conversion of streetcar systems to buses can be reasonably attributed to General Motors as a collective actor and represents the interests and authority of the company. It has a meaningful impact at the level of General Motors, as it aligns with their strategic interests in transportation. Replacing the subject with General Motors does not introduce a factual error in the historical context.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "In 1932, General Motors formed a new subsidiary—United Cities Motor Transport—to finance the conversion of streetcar systems to buses in small cities."
+  },
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 3,
+    "history": "In 1930, GM entered aircraft design and manufacturing by buying Fokker Aircraft Corp of America and Berliner-Joyce Aircraft , merging them into General Aviation Manufacturing Corporation. Through a stock exchange GM took controlling interest in North American Aviation and merged it with its General Aviation division in 1933, but retaining the name North American Aviation. In 1948, GM divested NAA as a public company, never to have a major interest in the aircraft manufacturing industry again. GM did, however, establish their own air transportation, with the creation of the General Motors Air Transport Section .\n\nGeneral Motors bought the internal combustion engined railcar builder Electro-Motive Corporation and its engine supplier Winton Engine in 1930, renaming both as the General Motors Electro-Motive Division .\n\nIn 1931, after purchasing remaining stake – General Motors took over the full control of Opel, making the company a wholly owned subsidiary, and over the next twenty years, diesel-powered locomotives—the majority built by GM—largely replaced other forms of traction on American railroads. Electro-Motive was sold in early 2005.",
+    "token": 226,
+    "action": "From 1936 the company was involved in an unpublicized project, with others, in what became known as the General Motors streetcar conspiracy to buy out streetcar and intercity train transport operators using subsidiary companies, and convert their operations to use buses.",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action, known as the General Motors streetcar conspiracy, can be reasonably attributed to General Motors as a collective actor. It involved the company's strategic interests in transitioning transportation systems to buses, which aligns with GM's business goals. The action represents the interests and authority of General Motors, as it was part of a broader strategy to influence transportation infrastructure. The action had a meaningful impact at the level of General Motors, as it involved significant changes in transportation systems. Rewriting the subject as General Motors does not introduce a historical or factual error, as the action is consistent with GM's historical activities in transportation. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "From 1936 General Motors was involved in an unpublicized project, with others, in what became known as the General Motors streetcar conspiracy to buy out streetcar and intercity train transport operators using subsidiary companies, and convert their operations to use buses."
+  },
+  {
+    "subsection": "The 1930s",
+    "paragraph_id": 4,
+    "history": "In 1930, GM entered aircraft design and manufacturing by buying Fokker Aircraft Corp of America and Berliner-Joyce Aircraft , merging them into General Aviation Manufacturing Corporation. Through a stock exchange GM took controlling interest in North American Aviation and merged it with its General Aviation division in 1933, but retaining the name North American Aviation. In 1948, GM divested NAA as a public company, never to have a major interest in the aircraft manufacturing industry again. GM did, however, establish their own air transportation, with the creation of the General Motors Air Transport Section .\n\nGeneral Motors bought the internal combustion engined railcar builder Electro-Motive Corporation and its engine supplier Winton Engine in 1930, renaming both as the General Motors Electro-Motive Division .\n\nIn 1931, after purchasing remaining stake – General Motors took over the full control of Opel, making the company a wholly owned subsidiary, and over the next twenty years, diesel-powered locomotives—the majority built by GM—largely replaced other forms of traction on American railroads. Electro-Motive was sold in early 2005.\n\nIn 1932, GM formed a new subsidiary—United Cities Motor Transport —to finance the conversion of streetcar systems to buses in small cities. From 1936 the company was involved in an unpublicized project, with others, in what became known as the General Motors streetcar conspiracy to buy out streetcar and intercity train transport operators using subsidiary companies, and convert their operations to use buses.\n\nIn 1935, the United Auto Workers labor union was formed, and in 1936 the UAW organized the Flint Sit-Down Strike, which initially idled two key plants in Flint, but later spread to half-a-dozen other plants including Janesville, Wisconsin and Fort Wayne, Indiana. In Flint, police attempted to enter the plant to arrest strikers, leading to violence; in other cities the plants were shuttered peacefully.",
+    "token": 398,
+    "action": "The strike was resolved February 11, 1937, when GM recognized the UAW as the exclusive bargaining representative for its workers.",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action of resolving the strike by recognizing the UAW as the exclusive bargaining representative for its workers can be attributed to General Motors as a collective actor. It represents the interests and authority of GM and had a meaningful impact on the company. Rewriting the action with General Motors as the subject does not introduce a historical or factual error.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors resolved the strike on February 11, 1937, by recognizing the UAW as the exclusive bargaining representative for its workers."
+  },
+  {
+    "subsection": "World War II",
+    "paragraph_id": 0,
+    "history": "",
+    "token": 0,
+    "action": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II.",
+    "group": "General Motors",
+    "evaluation_reason": "The production of armaments, vehicles, and aircraft for the Allied war effort during World War II can be reasonably attributed to General Motors as a collective actor. This action represents the interests and capacity of General Motors as it was a significant part of their operations during that time. The action had a meaningful impact on General Motors as a company, contributing to their role in the war effort. Rewriting the subject as General Motors does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II."
+  },
+  {
+    "subsection": "World War II",
+    "paragraph_id": 1,
+    "history": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II. Its multinational interests were split up by the combating powers during the war such that the American, Canadian and British parts of the corporation served the Allied war effort and Adam Opel AG served the Axis war effort. By the spring of 1939, the German Government had assumed day-to-day control of American owned factories in Germany, but decided against nationalizing them completely . Soon after the war broke out, the nationalization came.",
+    "token": 107,
+    "action": "General Motors ranked first among United States corporations in the value of wartime production contracts.",
+    "group": "General Motors",
+    "evaluation_reason": "The action of General Motors ranking first among United States corporations in the value of wartime production contracts satisfies all conditions: it can be attributed to General Motors as a collective actor, represents the interests and capacity of the corporation, has a meaningful impact at the level of General Motors, and does not introduce a historical or factual error when interpreted as part of the history provided.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors ranked first among United States corporations in the value of wartime production contracts."
+  },
+  {
+    "subsection": "World War II",
+    "paragraph_id": 1,
+    "history": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II. Its multinational interests were split up by the combating powers during the war such that the American, Canadian and British parts of the corporation served the Allied war effort and Adam Opel AG served the Axis war effort. By the spring of 1939, the German Government had assumed day-to-day control of American owned factories in Germany, but decided against nationalizing them completely . Soon after the war broke out, the nationalization came.",
+    "token": 107,
+    "action": "The General Motors UK division, Vauxhall Motors, manufactured the Churchill tank series for the Allies.",
+    "group": "General Motors",
+    "evaluation_reason": "The manufacturing of the Churchill tank series by Vauxhall Motors, a division of General Motors UK, can be reasonably attributed to General Motors as a collective actor. This action represents the interests and capacity of General Motors during World War II, as it was part of the company's contribution to the Allied war effort. The action had a meaningful impact at the level of General Motors, as it was part of the corporation's broader involvement in wartime production. Rewriting the action with General Motors as the subject does not introduce a historical or factual error, as it aligns with the company's documented activities during the war.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors manufactured the Churchill tank series for the Allies."
+  },
+  {
+    "subsection": "World War II",
+    "paragraph_id": 1,
+    "history": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II. Its multinational interests were split up by the combating powers during the war such that the American, Canadian and British parts of the corporation served the Allied war effort and Adam Opel AG served the Axis war effort. By the spring of 1939, the German Government had assumed day-to-day control of American owned factories in Germany, but decided against nationalizing them completely . Soon after the war broke out, the nationalization came.\n\nThe Vauxhall Churchill tanks were instrumental in the UK campaigns in North Africa.",
+    "token": 123,
+    "action": "Bedford Vehicles and GM of Canada, CMP manufactured 500,000 logistics vehicles for the UK military, all important in the UK's land campaigns.",
+    "group": "General Motors",
+    "evaluation_reason": "The action of manufacturing 500,000 logistics vehicles for the UK military can be attributed to General Motors as a collective entity. Bedford Vehicles and GM of Canada were subsidiaries of General Motors, and their production efforts were part of the broader war effort supported by the corporation. This action represents the interests and capacity of General Motors during World War II, and it had a significant impact on the company's role in the war. Replacing the subject with General Motors does not introduce any factual errors, as the company was indeed involved in producing military vehicles for the Allies.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors manufactured 500,000 logistics vehicles for the UK military, all important in the UK's land campaigns."
+  },
+  {
+    "subsection": "World War II",
+    "paragraph_id": 1,
+    "history": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II. Its multinational interests were split up by the combating powers during the war such that the American, Canadian and British parts of the corporation served the Allied war effort and Adam Opel AG served the Axis war effort. By the spring of 1939, the German Government had assumed day-to-day control of American owned factories in Germany, but decided against nationalizing them completely . Soon after the war broke out, the nationalization came.\n\nThe Vauxhall Churchill tanks were instrumental in the UK campaigns in North Africa.  In addition to the obvious manufacture of motor vehicles for the Allied cause,",
+    "token": 138,
+    "action": "GM was also a major manufacturer of aircraft, setting up the Eastern Aircraft Division with five plants to assemble Grumman-designed aircraft for the allied navies.",
+    "group": "General Motors",
+    "evaluation_reason": "The action of setting up the Eastern Aircraft Division to assemble Grumman-designed aircraft for the allied navies can be reasonably attributed to General Motors as a collective actor. It represents the interests and capacity of General Motors during World War II, as the company was heavily involved in manufacturing for the Allied war effort. The action had a meaningful impact at the level of General Motors, as it was part of their contribution to the war effort. Rewriting the subject of the action as General Motors does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors was also a major manufacturer of aircraft, setting up the Eastern Aircraft Division with five plants to assemble Grumman-designed aircraft for the allied navies."
+  },
+  {
+    "subsection": "World War II",
+    "paragraph_id": 2,
+    "history": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II. Its multinational interests were split up by the combating powers during the war such that the American, Canadian and British parts of the corporation served the Allied war effort and Adam Opel AG served the Axis war effort. By the spring of 1939, the German Government had assumed day-to-day control of American owned factories in Germany, but decided against nationalizing them completely . Soon after the war broke out, the nationalization came.\n\nGeneral Motors ranked first among United States corporations in the value of wartime production contracts. GM's William S. Knudsen served as head of U.S. wartime production for President Franklin Roosevelt . The General Motors UK division, Vauxhall Motors , manufactured the Churchill tank series for the Allies. The Vauxhall Churchill tanks were instrumental in the UK campaigns in North Africa. Bedford Vehicles and GM of Canada, CMP manufactured 500,000 logistics vehicles for the UK military, all important in the UK's land campaigns. In addition to the obvious manufacture of motor vehicles for the Allied cause, GM was also a major manufacturer of aircraft, setting up the Eastern Aircraft Division with five plants to assemble Grumman -designed aircraft for the allied navies.\n\nBy mainstream accounts, General Motors' German subsidiary was outside the control of the American parent corporation during World War II. Some historians posit that GM profiteered on both sides, but Alfred Sloan's memoir presents a description of lost control. However, GM found criticism for its tax avoidance around the Opel topic.",
+    "token": 318,
+    "action": "During the war, GM declared it had abandoned its German subsidiary, and took a complete tax write-off worth \"approximately $22.7 million\",",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action of GM declaring it had abandoned its German subsidiary and taking a tax write-off can be reasonably attributed to General Motors as a collective actor (Attribution Test). The action likely represents the interests and authority of General Motors, as it involves significant financial and strategic decisions (Successor Test). The action has a meaningful impact on General Motors as it involves a substantial tax write-off and relates to its operations during wartime (Evaluation Scope). Rewriting the action with General Motors as the subject does not introduce a historical or factual error (Factual Consistency). Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "During the war, General Motors declared it had abandoned its German subsidiary, and took a complete tax write-off worth \"approximately $22.7 million\"."
+  },
+  {
+    "subsection": "World War II",
+    "paragraph_id": 2,
+    "history": "General Motors produced vast quantities of armaments, vehicles, and aircraft for the Allied war effort during World War II. Its multinational interests were split up by the combating powers during the war such that the American, Canadian and British parts of the corporation served the Allied war effort and Adam Opel AG served the Axis war effort. By the spring of 1939, the German Government had assumed day-to-day control of American owned factories in Germany, but decided against nationalizing them completely . Soon after the war broke out, the nationalization came.\n\nGeneral Motors ranked first among United States corporations in the value of wartime production contracts. GM's William S. Knudsen served as head of U.S. wartime production for President Franklin Roosevelt . The General Motors UK division, Vauxhall Motors , manufactured the Churchill tank series for the Allies. The Vauxhall Churchill tanks were instrumental in the UK campaigns in North Africa. Bedford Vehicles and GM of Canada, CMP manufactured 500,000 logistics vehicles for the UK military, all important in the UK's land campaigns. In addition to the obvious manufacture of motor vehicles for the Allied cause, GM was also a major manufacturer of aircraft, setting up the Eastern Aircraft Division with five plants to assemble Grumman -designed aircraft for the allied navies.\n\nBy mainstream accounts, General Motors' German subsidiary was outside the control of the American parent corporation during World War II. Some historians posit that GM profiteered on both sides, but Alfred Sloan's memoir presents a description of lost control. However, GM found criticism for its tax avoidance around the Opel topic.  yet after the war,",
+    "token": 324,
+    "action": "GM collected some $33 million in \"war reparations\" because the Allies had bombed its German facilities.",
+    "group": "General Motors",
+    "evaluation_reason": "The action of collecting war reparations for bombed facilities in Germany can be reasonably attributed to General Motors as a collective actor, as it would involve corporate-level decisions and legal actions. It represents the interests and authority of General Motors as a corporation, and the impact of receiving $33 million in reparations is significant at the corporate level. Rewriting the subject as General Motors does not introduce a historical or factual error, as it aligns with the corporation's activities post-war. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors collected some $33 million in \"war reparations\" because the Allies had bombed its German facilities."
+  },
+  {
+    "subsection": "Post-war growth",
+    "paragraph_id": 1,
+    "history": "At one point GM had become the largest corporation registered in the United States, in terms of its revenues as a percent of GDP . In 1953, Charles Erwin Wilson , then GM president, was named by Eisenhower as Secretary of Defense . When he was asked during the hearings before the Senate Armed Services Committee if as secretary of defense he could make a decision adverse to the interests of General Motors, Wilson answered affirmatively but added that he could not conceive of such a situation \"because for years I thought what was good for the country was good for General Motors and vice versa\". Later this statement was often misquoted, suggesting that Wilson had said simply, \"What's good for General Motors is good for the country.\"\n\nAt the time, GM was one of the largest employers in the world—only Soviet state industries employed more people.",
+    "token": 167,
+    "action": "In 1955, General Motors became the first American corporation to pay taxes of over $1 billion.",
+    "group": "General Motors",
+    "evaluation_reason": "The action of General Motors paying over $1 billion in taxes in 1955 can be attributed to General Motors as a collective entity, as it reflects the company's financial performance and tax obligations, not the actions of an individual. This action represents the interests and capacity of General Motors as a corporation and has a meaningful impact at the level of the company, as it signifies its economic scale and contribution to the national economy. Rewriting the subject as General Motors does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors, in 1955, became the first American corporation to pay taxes of over $1 billion."
+  },
+  {
+    "subsection": "Post-war growth",
+    "paragraph_id": 2,
+    "history": "At one point GM had become the largest corporation registered in the United States, in terms of its revenues as a percent of GDP . In 1953, Charles Erwin Wilson , then GM president, was named by Eisenhower as Secretary of Defense . When he was asked during the hearings before the Senate Armed Services Committee if as secretary of defense he could make a decision adverse to the interests of General Motors, Wilson answered affirmatively but added that he could not conceive of such a situation \"because for years I thought what was good for the country was good for General Motors and vice versa\". Later this statement was often misquoted, suggesting that Wilson had said simply, \"What's good for General Motors is good for the country.\"\n\nAt the time, GM was one of the largest employers in the world—only Soviet state industries employed more people. In 1955, General Motors became the first American corporation to pay taxes of over $1 billion.",
+    "token": 188,
+    "action": "GM operated six divisions at this time, one of which only sold trucks.",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action states that GM operated six divisions, one of which only sold trucks. This action can be attributed to General Motors as a collective actor, as it involves the company's organizational structure and business operations. It represents the interests and capacity of General Motors, as it reflects the company's strategic decision to diversify its product offerings. The action has a meaningful impact at the level of General Motors, affecting its overall business operations and market presence. Rewriting the subject as General Motors does not introduce a historical or factual error, as it accurately reflects the company's operations during the time period described.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors operated six divisions at this time, one of which only sold trucks."
+  },
+  {
+    "subsection": "Post-war growth",
+    "paragraph_id": 2,
+    "history": "At one point GM had become the largest corporation registered in the United States, in terms of its revenues as a percent of GDP . In 1953, Charles Erwin Wilson , then GM president, was named by Eisenhower as Secretary of Defense . When he was asked during the hearings before the Senate Armed Services Committee if as secretary of defense he could make a decision adverse to the interests of General Motors, Wilson answered affirmatively but added that he could not conceive of such a situation \"because for years I thought what was good for the country was good for General Motors and vice versa\". Later this statement was often misquoted, suggesting that Wilson had said simply, \"What's good for General Motors is good for the country.\"\n\nAt the time, GM was one of the largest employers in the world—only Soviet state industries employed more people. In 1955, General Motors became the first American corporation to pay taxes of over $1 billion.",
+    "token": 188,
+    "action": "The other five settled into a hierarchy, which consisted, from most- to least-prestigious, Cadillac, Buick, Oldsmobile, Pontiac and Chevrolet.",
+    "group": "General Motors",
+    "evaluation_reason": "The candidate action describes a hierarchy of car brands under General Motors, which is a strategic decision made by the company as a whole. This action can be attributed to General Motors as a collective actor, represents the interests and authority of the company, has a meaningful impact on the company's operations, and does not introduce any historical or factual errors when General Motors is considered the subject.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "General Motors settled into a hierarchy, which consisted, from most- to least-prestigious, Cadillac, Buick, Oldsmobile, Pontiac, and Chevrolet."
+  }
+]

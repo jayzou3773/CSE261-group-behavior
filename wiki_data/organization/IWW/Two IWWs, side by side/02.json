@@ -1,0 +1,35 @@
+[
+  {
+    "subsection": "Decline of the IWW after 1924",
+    "paragraph_id": 0,
+    "history": "Archie Green attributed the decline of the IWW to the 1924 split, which was exacerbated by government persecution, and the defection of many members to the Communist Party.",
+    "token": 37,
+    "action": "At the 1925 convention, there were only eleven delegates.",
+    "group": "Industrial Workers of the World",
+    "evaluation_reason": "The candidate action of having only eleven delegates at the 1925 convention can be attributed to the Industrial Workers of the World as a collective actor, satisfying the Attribution Test. It represents the organization's diminished capacity and interest, satisfying the Successor Test. The low attendance reflects the organization's decline, which is a meaningful impact at the group level, satisfying the Evaluation Scope. Rewriting the subject as Industrial Workers of the World does not introduce a factual error, satisfying the Factual Consistency Test.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "At the 1925 convention, the Industrial Workers of the World had only eleven delegates."
+  },
+  {
+    "subsection": "Decline of the IWW after 1924",
+    "paragraph_id": 0,
+    "history": "Archie Green attributed the decline of the IWW to the 1924 split, which was exacerbated by government persecution, and the defection of many members to the Communist Party.  There were no conventions in 1926 and 1927.",
+    "token": 51,
+    "action": "During this period, in some parts of the country, there were two IWW halls, some of them very near to each other, each following one faction or the other.",
+    "group": "Industrial Workers of the World",
+    "evaluation_reason": "The existence of two IWW halls in close proximity, each following a different faction, can be attributed to the collective actions of the Industrial Workers of the World during the period of internal division. This situation reflects the broader organizational split and factionalism within the IWW, rather than being the result of individual actions. It represents the interests and authority of the IWW factions and had a meaningful impact on the organization as a whole. Replacing the subject with 'Industrial Workers of the World' does not introduce a historical or factual error, as it accurately reflects the split within the IWW.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "During this period, in some parts of the country, the Industrial Workers of the World had two halls, some of them very near to each other, each following one faction or the other."
+  },
+  {
+    "subsection": "Decline of the IWW after 1924",
+    "paragraph_id": 1,
+    "history": "Archie Green attributed the decline of the IWW to the 1924 split, which was exacerbated by government persecution, and the defection of many members to the Communist Party. At the 1925 convention, there were only eleven delegates. There were no conventions in 1926 and 1927. During this period, in some parts of the country, there were two IWW halls, some of them very near to each other, each following one faction or the other. By 1930, Rowan's separatist movement was bankrupt and had about two hundred followers. By 1931 the E-P, which had been the smaller of the two factions, ceased to exist. Presumably, many in the E-P group began to drift back into the main IWW faction. However, a significant number of members \"dropped out the middle\" during the period of infighting.\n\nIn the 2009 book Labor, industry, and regulation during the progressive era, Daniel Earl Saros concluded that however one characterizes its successes and failures,",
+    "token": 212,
+    "action": "the IWW \"demonstrates that strong challenges were being made to the ideology of social responsibility and that the defenders of that ideology had much to gain from the suppression of radical alternatives.\"",
+    "group": "Industrial Workers of the World",
+    "evaluation_reason": "The candidate action refers to the IWW demonstrating strong challenges to the ideology of social responsibility, which can be attributed to the collective actions and ideology of the IWW as a group. This action represents the interests and capacity of the IWW, as it aligns with their historical role as a radical labor organization challenging mainstream ideologies. The action has a meaningful impact at the level of the IWW, as it reflects their broader mission and activities. Replacing the subject with 'Industrial Workers of the World' does not introduce a historical or factual error, as it accurately represents the group's activities during the period in question.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The Industrial Workers of the World \"demonstrates that strong challenges were being made to the ideology of social responsibility and that the defenders of that ideology had much to gain from the suppression of radical alternatives.\""
+  }
+]

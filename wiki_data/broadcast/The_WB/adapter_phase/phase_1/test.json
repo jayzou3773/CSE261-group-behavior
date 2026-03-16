@@ -1,0 +1,41 @@
+[
+  {
+    "subsection": "2000s",
+    "paragraph_id": 1,
+    "history": "The WB began broadcasting in high-definition in September 2002, offering a total of five hours of prime time shows in the format for the 2002–03 season. The initial lineup of shows presented in HD included Family Affair , Everwood , Reba and Smallville .\n\nMichigan J. Frog was the official mascot of the network from its inception in 1995 until 2005.",
+    "token": 79,
+    "action": "The camera then panned over to Chuck Jones drawing Michigan on an easel; when Jones finished, Michigan leapt from the drawing to formally launch The WB.",
+    "group": "The WB",
+    "evaluation_reason": "The action of Chuck Jones drawing Michigan J. Frog and the frog leaping from the drawing to launch The WB can be reasonably attributed to The WB as a collective actor, as it was part of the network's branding and launch strategy. It represents the interests and authority of The WB, as Michigan J. Frog was the network's mascot. The action had a meaningful impact on The WB's identity and branding. Rewriting the subject as 'The WB' does not introduce a factual error, as it was part of the network's launch. Therefore, all conditions are satisfied.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The WB then panned over to Chuck Jones drawing Michigan on an easel; when Jones finished, Michigan leapt from the drawing to formally launch The WB.",
+    "question": "What is the action of The WB when introducing their official mascot, Michigan J. Frog, during the network's launch?",
+    "event_id": "The_WB_0018"
+  },
+  {
+    "subsection": "2000s",
+    "paragraph_id": 2,
+    "history": "The WB began broadcasting in high-definition in September 2002, offering a total of five hours of prime time shows in the format for the 2002–03 season. The initial lineup of shows presented in HD included Family Affair, Everwood, Reba and Smallville. Michigan J. Frog was the official mascot of the network from its inception in 1995 until 2005.",
+    "token": 150,
+    "action": "Michigan also would usually appear before the opening of shows, informing the viewer of the TV rating.",
+    "group": "The WB",
+    "evaluation_reason": "The action of Michigan J. Frog appearing before the opening of shows to inform viewers of the TV rating can be attributed to The WB as a collective actor, as it was part of the network's branding and presentation strategy. This action represents the interests and authority of The WB, as it was a consistent practice institutionalized by the network. The action has a meaningful impact at the level of The WB, as it was part of the network's identity and presentation to its audience. Rewriting the subject as The WB does not introduce a factual error, as it aligns with the network's use of its mascot for branding purposes.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "The WB also would usually appear before the opening of shows, informing the viewer of the TV rating.",
+    "question": "What is the action of The WB when it begins broadcasting a show?",
+    "event_id": "The_WB_0019"
+  },
+  {
+    "subsection": "2000s",
+    "paragraph_id": 3,
+    "history": "The WB began broadcasting in high-definition in September 2002, offering a total of five hours of prime time shows in the format for the 2002–03 season. The initial lineup of shows presented in HD included Family Affair, Everwood, Reba and Smallville. Michigan J. Frog was the official mascot of the network from its inception in 1995 until 2005. Before the beginning of Savannah, for example, the frog would sing a short monologue suggesting that \"[t]here's more comedy for the family Wednesday nights\" and that kids should go to bed, meaning that the show coming on would be for mature audiences only. In later shows like Buffy the Vampire Slayer and Angel, the announcer would present a TV-PG disclaimer, though the frog still appeared as a neon sign.",
+    "token": 254,
+    "action": "On July 22, 2005, Michigan's \"death\" was announced by WB Chairman Garth Ancier at a fall season preview with the terse statement \"The frog is dead and buried.\"",
+    "group": "The WB",
+    "evaluation_reason": "The announcement of Michigan J. Frog's 'death' was made by WB Chairman Garth Ancier, indicating that it was a decision made by the network's leadership and not just an individual. This action reflects the interests and authority of The WB, as it involved a change in the network's branding strategy. The decision had a meaningful impact on The WB as it marked the end of an era for the network's mascot, which was a significant part of its identity. Rewriting the action as 'The WB announced Michigan J. Frog's 'death'' does not introduce a factual error, as it aligns with the network's history of branding decisions.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "On July 22, 2005, The WB's \"death\" was announced by WB Chairman Garth Ancier at a fall season preview with the terse statement \"The frog is dead and buried.\"",
+    "question": "What is the action of The WB when the network decides to make a significant change to its branding or mascot?",
+    "event_id": "The_WB_0020"
+  }
+]

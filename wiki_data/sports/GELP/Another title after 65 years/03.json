@@ -1,0 +1,38 @@
+[
+  {
+    "subsection": "Another title after 65 years",
+    "paragraph_id": 0,
+    "history": "The AFA organized in 1993 a cup-style tournament named \"Copa Centenario de la AFA\", to celebrate its hundredth anniversary. Each first division team played its derby rival in two rounds in a double elimination system.",
+    "token": 47,
+    "action": "Gimnasia y Esgrima eliminated its classic rival Estudiantes 1–0 with a goal by Guillermo Barros Schelotto, and qualified for the next round after a 0–0 tie in the return match.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of eliminating Estudiantes and qualifying for the next round can be attributed to Club de Gimnasia y Esgrima La Plata as a collective effort in a competitive tournament. The success in the match represents the interests and capacity of the club as a whole, not just an individual player. The action has a meaningful impact on the club's progress in the tournament. Rewriting the subject as Club de Gimnasia y Esgrima La Plata does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) eliminated its classic rival Estudiantes 1–0 with a goal by Guillermo Barros Schelotto, and qualified for the next round after a 0–0 tie in the return match.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they face their classic rival Estudiantes in the Copa Centenario de la AFA and the first match ends with a 1-0 score?"
+  },
+  {
+    "subsection": "Another title after 65 years",
+    "paragraph_id": 0,
+    "history": "The AFA organized in 1993 a cup-style tournament named \"Copa Centenario de la AFA\", to celebrate its hundredth anniversary. Each first division team played its derby rival in two rounds in a double elimination system. )",
+    "token": 48,
+    "action": "Then, Gimnasia successively eliminated Newell's Old Boys, Argentinos Juniors and Belgrano de Córdoba to win the \"round of winners\".",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The action of Gimnasia successively eliminating Newell's Old Boys, Argentinos Juniors, and Belgrano de Córdoba in the Copa Centenario de la AFA can be attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor. This action represents the interests and capacity of the club, has a meaningful impact on the club's history, and does not introduce any historical or factual errors when rewritten as part of the club's history.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Then, Club de Gimnasia y Esgrima La Plata (football) successively eliminated Newell's Old Boys, Argentinos Juniors, and Belgrano de Córdoba to win the \"round of winners\".",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they participate in the Copa Centenario de la AFA and face teams like Newell's Old Boys, Argentinos Juniors, and Belgrano de Córdoba in the tournament?"
+  },
+  {
+    "subsection": "Another title after 65 years",
+    "paragraph_id": 2,
+    "history": "The AFA organized in 1993 a cup-style tournament named \" Copa Centenario de la AFA \" , to celebrate its hundredth anniversary. Each first division team played its derby rival in two rounds in a double elimination system. Gimnasia y Esgrima eliminated its classic rival Estudiantes 1–0 with a goal by Guillermo Barros Schelotto , and qualified for the next round after a 0–0 tie in the return match. Then, Gimnasia successively eliminated Newell's Old Boys , Argentinos Juniors and Belgrano de Córdoba to win the \"round of winners\".\n\nRiver Plate won the \"round of losers\" and qualified for the final, with Gimnasia having home court advantage.",
+    "token": 149,
+    "action": "Gimnasia won the final 3–1 with goals by Hugo Guerra, Pablo Fernández and Guillermo Barros Schelotto.",
+    "group": "Club de Gimnasia y Esgrima La Plata (football",
+    "evaluation_reason": "The candidate action of winning the final 3–1 can be attributed to Club de Gimnasia y Esgrima La Plata (football) as a collective actor, as it was a team effort involving multiple players. It represents the interests and capacity of the club, as winning a tournament is a significant achievement for the team. The action has a meaningful impact on the club's history, as it involves winning a tournament. Rewriting the action with the club as the subject does not introduce any historical or factual errors.",
+    "is_group_behavior": "yes",
+    "rewritten_action": "Club de Gimnasia y Esgrima La Plata (football) won the final 3–1 with goals by Hugo Guerra, Pablo Fernández, and Guillermo Barros Schelotto.",
+    "question": "What is the action of Club de Gimnasia y Esgrima La Plata (football) when they face River Plate in the final of the Copa Centenario de la AFA with home court advantage?"
+  }
+]
